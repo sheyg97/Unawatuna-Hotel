@@ -1,0 +1,2412 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Unawatuna Boutique Hotel — Full Blueprint Review &amp; Concept</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+
+*{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --ink:#1C1C1A;
+  --sand:#E8DFD0;
+  --sand-light:#F4EEE4;
+  --brass:#B8976A;
+  --brass-light:#D4B98A;
+  --teal:#3D7A7A;
+  --teal-light:#6BA8A8;
+  --terra:#C4603C;
+  --terra-light:#D4845E;
+  --surface:#FAFAF8;
+  --muted:#6B6860;
+  --rule:rgba(184,151,106,0.3);
+  /* zone colors */
+  --z-room:#4A7FA8;
+  --z-suite:#1E4D7A;
+  --z-pool:#3D7A7A;
+  --z-garden:#5A8A5A;
+  --z-lobby:#C4A84A;
+  --z-fb:#C4603C;
+  --z-boh:#8A4A4A;
+  --z-wellness:#7A5A9A;
+  --z-bath:#8A7A6A;
+  --z-circ:#C8C4BC;
+  --z-parking:#5A5A5A;
+}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',sans-serif;background:var(--surface);color:var(--ink);line-height:1.6;font-size:15px}
+
+/* ── HEADER ── */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:var(--ink);
+  border-bottom:1px solid var(--brass);
+  padding:0 1.5rem;
+  display:flex;align-items:center;justify-content:space-between;
+  height:52px;
+}
+.site-header h1{
+  font-family:'Cormorant Garamond',serif;
+  font-weight:300;font-size:1.1rem;
+  color:var(--sand);letter-spacing:0.04em;
+}
+.site-header .badge{
+  font-size:10px;font-weight:500;letter-spacing:0.1em;text-transform:uppercase;
+  color:var(--brass);border:1px solid var(--brass);
+  padding:3px 8px;border-radius:2px;
+}
+.nav-pills{display:flex;gap:4px;overflow-x:auto;padding:0.5rem 0;scrollbar-width:none}
+.nav-pills::-webkit-scrollbar{display:none}
+
+/* ── HERO ── */
+.hero{
+  background:var(--ink);
+  padding:4rem 2rem 3rem;
+  position:relative;overflow:hidden;
+}
+.hero::before{
+  content:'';position:absolute;inset:0;
+  background:repeating-linear-gradient(0deg,transparent,transparent 39px,rgba(184,151,106,0.08) 39px,rgba(184,151,106,0.08) 40px),
+             repeating-linear-gradient(90deg,transparent,transparent 39px,rgba(184,151,106,0.08) 39px,rgba(184,151,106,0.08) 40px);
+  pointer-events:none;
+}
+.hero-inner{max-width:860px;margin:0 auto;position:relative}
+.hero-eyebrow{font-size:11px;letter-spacing:0.15em;text-transform:uppercase;color:var(--brass);margin-bottom:1rem}
+.hero h2{
+  font-family:'Cormorant Garamond',serif;font-weight:300;
+  font-size:clamp(2rem,5vw,3.5rem);line-height:1.15;
+  color:var(--sand);margin-bottom:1.25rem;
+}
+.hero h2 em{font-style:italic;color:var(--brass-light)}
+.hero p{color:rgba(232,223,208,0.7);max-width:560px;font-size:0.95rem;margin-bottom:2rem}
+.hero-stats{display:flex;gap:2rem;flex-wrap:wrap}
+.stat{border-left:1px solid var(--brass);padding-left:1rem}
+.stat-num{font-family:'Cormorant Garamond',serif;font-size:1.8rem;font-weight:300;color:var(--sand)}
+.stat-label{font-size:11px;color:var(--brass);letter-spacing:0.08em;text-transform:uppercase}
+
+/* ── SECTION WRAPPER ── */
+.section{padding:3rem 1.5rem;max-width:1100px;margin:0 auto}
+.section-title{
+  font-family:'Cormorant Garamond',serif;font-weight:300;
+  font-size:clamp(1.6rem,3vw,2.2rem);color:var(--ink);
+  margin-bottom:0.25rem;
+}
+.section-rule{width:40px;height:1px;background:var(--brass);margin:0.75rem 0 1.5rem}
+.section-sub{color:var(--muted);font-size:0.9rem;max-width:640px;margin-bottom:2rem}
+
+/* ── FLOOR SELECTOR ── */
+.floor-section{background:var(--ink);padding:2rem 0 0}
+.floor-tabs{
+  display:flex;gap:0;overflow-x:auto;scrollbar-width:none;
+  padding:0 1.5rem;border-bottom:1px solid rgba(184,151,106,0.2);
+}
+.floor-tabs::-webkit-scrollbar{display:none}
+.floor-tab{
+  padding:0.75rem 1.25rem;font-size:12px;font-weight:500;
+  letter-spacing:0.06em;text-transform:uppercase;
+  border:none;background:transparent;cursor:pointer;
+  color:rgba(232,223,208,0.45);white-space:nowrap;
+  border-bottom:2px solid transparent;margin-bottom:-1px;
+  transition:all 0.18s cubic-bezier(0.23,1,0.32,1);
+}
+.floor-tab:hover{color:var(--sand)}
+.floor-tab.active{color:var(--brass);border-bottom-color:var(--brass)}
+
+/* ── FLOOR WORKSPACE ── */
+.floor-workspace{
+  display:grid;grid-template-columns:1fr 320px;
+  min-height:520px;
+}
+@media(max-width:800px){.floor-workspace{grid-template-columns:1fr}}
+.plan-area{
+  padding:1.5rem;overflow-x:auto;
+  border-right:1px solid rgba(184,151,106,0.15);
+}
+.plan-area svg{max-width:100%;height:auto}
+.info-panel{
+  background:rgba(232,223,208,0.04);
+  padding:1.5rem;overflow-y:auto;max-height:520px;
+}
+@media(max-width:800px){
+  .info-panel{max-height:none;border-top:1px solid rgba(184,151,106,0.15)}
+}
+.floor-title{
+  font-family:'Cormorant Garamond',serif;font-size:1.5rem;font-weight:300;
+  color:var(--sand);margin-bottom:0.25rem;
+}
+.floor-meta{font-size:11px;color:var(--brass);letter-spacing:0.06em;text-transform:uppercase;margin-bottom:1.25rem}
+.zone-default{padding:1.5rem;text-align:center;color:rgba(232,223,208,0.35);font-size:13px;margin-top:2rem}
+
+/* zone info cards */
+.zone-card{animation:fadeIn 0.2s cubic-bezier(0.23,1,0.32,1) both}
+@keyframes fadeIn{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:translateY(0)}}
+.zone-name{font-family:'Cormorant Garamond',serif;font-size:1.25rem;font-weight:400;color:var(--sand);margin-bottom:0.5rem}
+.zone-tag{display:inline-block;font-size:10px;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;padding:2px 8px;border-radius:2px;margin-bottom:1rem}
+.zone-tag.good{background:rgba(90,138,90,0.2);color:#7AC47A}
+.zone-tag.warn{background:rgba(196,96,60,0.2);color:#E0886A}
+.zone-tag.crit{background:rgba(196,60,60,0.2);color:#E07070}
+.zone-tag.opp{background:rgba(61,122,122,0.2);color:#6AB8B8}
+
+.info-block{margin-bottom:1rem;padding-bottom:1rem;border-bottom:1px solid rgba(184,151,106,0.12)}
+.info-block:last-child{border-bottom:none}
+.info-label{font-size:10px;letter-spacing:0.1em;text-transform:uppercase;color:var(--brass);margin-bottom:0.35rem}
+.info-text{font-size:13px;color:rgba(232,223,208,0.75);line-height:1.6}
+.info-text strong{color:var(--sand);font-weight:500}
+
+/* priority badge */
+.priority{display:inline-block;font-size:10px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;padding:2px 7px;border-radius:2px}
+.priority.high{background:rgba(196,60,60,0.25);color:#E07070}
+.priority.med{background:rgba(196,165,60,0.25);color:#D4B85A}
+.priority.low{background:rgba(90,138,90,0.25);color:#7AC47A}
+
+/* legend */
+.legend{display:flex;flex-wrap:wrap;gap:8px;padding:0.75rem 1.5rem;background:rgba(0,0,0,0.2);border-top:1px solid rgba(184,151,106,0.1)}
+.legend-item{display:flex;align-items:center;gap:5px;font-size:10px;color:rgba(232,223,208,0.5);letter-spacing:0.04em}
+.legend-dot{width:10px;height:10px;border-radius:1px;flex-shrink:0}
+
+/* SVG zone interaction */
+.zone-clickable{cursor:pointer;transition:opacity 0.15s}
+.zone-clickable:hover{opacity:0.85}
+.zone-clickable.selected{filter:brightness(1.3)}
+
+/* ── ROOM TYPES ── */
+.rooms-section{padding:3rem 1.5rem;background:var(--sand-light)}
+.room-tabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:2rem}
+.room-tab{
+  padding:0.5rem 1rem;font-size:12px;font-weight:500;letter-spacing:0.05em;
+  border:1px solid rgba(28,28,26,0.2);border-radius:2px;cursor:pointer;
+  background:white;color:var(--muted);text-transform:uppercase;
+  transition:all 0.18s cubic-bezier(0.23,1,0.32,1);
+}
+.room-tab.active{background:var(--ink);color:var(--sand);border-color:var(--ink)}
+.room-panel{display:none}
+.room-panel.active{display:grid;grid-template-columns:1fr 1fr;gap:2rem;animation:fadeIn 0.25s both}
+@media(max-width:700px){.room-panel.active{grid-template-columns:1fr}}
+.room-svg-wrap{background:white;border:1px solid rgba(28,28,26,0.1);border-radius:4px;padding:1rem;overflow-x:auto}
+.room-notes{}
+.room-notes h4{font-family:'Cormorant Garamond',serif;font-size:1.3rem;font-weight:400;color:var(--ink);margin-bottom:0.5rem}
+.room-note-item{display:flex;gap:0.75rem;margin-bottom:0.75rem;font-size:13px;color:var(--muted);padding-bottom:0.75rem;border-bottom:1px solid rgba(28,28,26,0.06)}
+.room-note-item:last-child{border-bottom:none}
+.rni-label{font-weight:600;color:var(--brass);min-width:70px;font-size:11px;letter-spacing:0.04em;text-transform:uppercase;padding-top:2px}
+
+/* ── JOURNEY ── */
+.journey-section{padding:3rem 1.5rem;max-width:1100px;margin:0 auto}
+.journey-steps{display:flex;gap:0;overflow-x:auto;scrollbar-width:none;margin-bottom:2rem}
+.journey-steps::-webkit-scrollbar{display:none}
+.journey-step-btn{
+  padding:0.6rem 1rem;font-size:11px;font-weight:500;letter-spacing:0.05em;text-transform:uppercase;
+  border:none;border-bottom:2px solid transparent;background:transparent;cursor:pointer;
+  color:var(--muted);white-space:nowrap;transition:all 0.18s;
+}
+.journey-step-btn:hover{color:var(--ink)}
+.journey-step-btn.active{color:var(--terra);border-bottom-color:var(--terra)}
+.journey-content{display:none}
+.journey-content.active{display:grid;grid-template-columns:1fr 1fr;gap:2rem;animation:fadeIn 0.25s both}
+@media(max-width:700px){.journey-content.active{grid-template-columns:1fr}}
+.journey-box{background:white;border:1px solid rgba(28,28,26,0.1);border-radius:4px;padding:1.25rem}
+.journey-box h4{font-family:'Cormorant Garamond',serif;font-size:1.1rem;font-weight:400;color:var(--ink);margin-bottom:0.75rem}
+.journey-box p{font-size:13px;color:var(--muted);line-height:1.7;margin-bottom:0.5rem}
+.wow-moment{margin-top:1rem;padding:0.75rem;background:rgba(196,96,60,0.06);border-left:2px solid var(--terra);font-size:13px;color:var(--ink)}
+.wow-moment strong{color:var(--terra);font-size:11px;letter-spacing:0.06em;text-transform:uppercase;display:block;margin-bottom:4px}
+
+/* ── RECOMMENDATIONS TABLE ── */
+.reco-table-wrap{overflow-x:auto}
+table.reco{width:100%;border-collapse:collapse;font-size:13px}
+table.reco th{text-align:left;font-size:10px;letter-spacing:0.1em;text-transform:uppercase;color:var(--brass);padding:0.6rem 0.75rem;border-bottom:1px solid var(--rule);font-weight:500}
+table.reco td{padding:0.75rem;border-bottom:1px solid rgba(28,28,26,0.05);vertical-align:top;color:var(--muted);line-height:1.5}
+table.reco td:first-child{font-weight:500;color:var(--ink)}
+table.reco tr:hover td{background:rgba(184,151,106,0.04)}
+
+/* ── DESIGN PALETTE ── */
+.palette-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:12px;margin-bottom:2rem}
+.palette-swatch{border-radius:4px;overflow:hidden}
+.swatch-color{height:80px}
+.swatch-info{padding:0.5rem 0.75rem;background:white;border:1px solid rgba(28,28,26,0.08);border-top:none}
+.swatch-name{font-size:12px;font-weight:500;color:var(--ink)}
+.swatch-note{font-size:11px;color:var(--muted)}
+
+/* ── PRIORITY ACTION ── */
+.action-list{display:flex;flex-direction:column;gap:1px}
+.action-item{
+  display:flex;gap:1.25rem;align-items:flex-start;
+  padding:1rem 1.25rem;background:white;
+  border-left:3px solid transparent;
+  transition:all 0.18s;
+}
+.action-item:hover{background:#FAFAF8}
+.action-item.a-crit{border-left-color:var(--terra)}
+.action-item.a-major{border-left-color:var(--brass)}
+.action-item.a-nice{border-left-color:var(--teal)}
+.action-num{font-family:'Cormorant Garamond',serif;font-size:1.5rem;font-weight:300;color:rgba(28,28,26,0.2);min-width:28px}
+.action-body h4{font-size:14px;font-weight:500;color:var(--ink);margin-bottom:4px}
+.action-body p{font-size:13px;color:var(--muted);line-height:1.5}
+.action-timing{font-size:10px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;margin-top:4px}
+.action-item.a-crit .action-timing{color:var(--terra)}
+.action-item.a-major .action-timing{color:var(--brass)}
+.action-item.a-nice .action-timing{color:var(--teal)}
+
+/* ── FOOTER ── */
+footer{background:var(--ink);padding:2rem 1.5rem;text-align:center;border-top:1px solid rgba(184,151,106,0.2)}
+footer p{font-size:12px;color:rgba(232,223,208,0.4);letter-spacing:0.04em}
+footer strong{color:var(--brass)}
+
+/* ── COMMERCIAL VERDICT ── */
+.verdict-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-bottom:2rem}
+@media(max-width:600px){.verdict-grid{grid-template-columns:1fr}}
+.verdict-card{padding:1.5rem;border-radius:4px}
+.verdict-card.v-now{background:rgba(196,96,60,0.08);border:1px solid rgba(196,96,60,0.2)}
+.verdict-card.v-potential{background:rgba(61,122,122,0.08);border:1px solid rgba(61,122,122,0.2)}
+.verdict-card h4{font-family:'Cormorant Garamond',serif;font-size:1.1rem;font-weight:400;margin-bottom:0.75rem}
+.verdict-card.v-now h4{color:var(--terra)}
+.verdict-card.v-potential h4{color:var(--teal)}
+.verdict-card p{font-size:13px;color:var(--muted);line-height:1.6}
+
+/* ── ASSUMPTIONS BOX ── */
+.assumptions{background:var(--sand-light);border:1px solid rgba(184,151,106,0.3);border-radius:4px;padding:1.5rem;margin-bottom:2rem}
+.assumptions h3{font-family:'Cormorant Garamond',serif;font-size:1.1rem;font-weight:400;color:var(--ink);margin-bottom:0.75rem}
+.assumptions li{font-size:13px;color:var(--muted);margin-bottom:0.4rem;margin-left:1.25rem;line-height:1.5}
+
+@media(max-width:600px){
+  .hero{padding:2.5rem 1.25rem 2rem}
+  .hero-stats{gap:1.25rem}
+  .floor-tab{padding:0.6rem 0.9rem;font-size:11px}
+  .legend{padding:0.6rem 1rem}
+}
+
+
+.nav-sidebar{position:fixed;left:0;top:0;height:100vh;width:196px;background:var(--ink);border-right:1px solid rgba(184,151,106,0.2);z-index:200;overflow-y:auto;padding:0.75rem 0;transform:translateX(0);transition:transform 0.25s cubic-bezier(0.23,1,0.32,1)}
+.nav-sidebar.hidden{transform:translateX(-196px)}
+.nav-toggle{position:fixed;left:204px;top:12px;z-index:201;background:var(--ink);border:1px solid rgba(184,151,106,0.5);color:var(--brass);width:26px;height:26px;border-radius:50%;cursor:pointer;font-size:11px;display:flex;align-items:center;justify-content:center;transition:left 0.25s cubic-bezier(0.23,1,0.32,1);line-height:1}
+.nav-toggle.at-edge{left:6px}
+.main-wrap{margin-left:196px;transition:margin-left 0.25s cubic-bezier(0.23,1,0.32,1)}
+.main-wrap.full-width{margin-left:0}
+@media(max-width:900px){.nav-sidebar{transform:translateX(-196px)}.main-wrap{margin-left:0}.nav-toggle{left:6px!important}}
+.nav-logo{padding:0.75rem 1rem 0.75rem;border-bottom:1px solid rgba(184,151,106,0.12);margin-bottom:0.35rem}
+.nav-logo-title{font-family:'Cormorant Garamond',serif;font-size:0.85rem;font-weight:300;color:var(--sand);line-height:1.3;margin-bottom:2px}
+.nav-logo-sub{font-size:9px;color:var(--brass);letter-spacing:0.08em;text-transform:uppercase}
+.nav-section-label{padding:0.5rem 1rem 0.2rem;font-size:9px;letter-spacing:0.12em;text-transform:uppercase;color:rgba(184,151,106,0.4)}
+.nav-link{display:block;padding:0.32rem 1rem;font-size:11px;color:rgba(232,223,208,0.45);cursor:pointer;border:none;background:none;width:100%;text-align:left;border-left:2px solid transparent;transition:all 0.14s;text-decoration:none;line-height:1.4}
+.nav-link:hover,.nav-link.active{color:var(--sand);border-left-color:var(--brass);background:rgba(184,151,106,0.05)}
+.an-section{padding:2.5rem 2rem;max-width:940px;margin:0 auto}
+.an-section h2{font-family:'Cormorant Garamond',serif;font-size:clamp(1.7rem,3vw,2.4rem);font-weight:300;color:var(--ink);margin-bottom:0.2rem}
+.an-section h3{font-family:'Cormorant Garamond',serif;font-size:1.35rem;font-weight:400;color:var(--ink);margin:1.6rem 0 0.4rem}
+.an-section h4{font-size:13px;font-weight:600;color:var(--ink);margin:1.2rem 0 0.35rem}
+.brass-rule{width:36px;height:1px;background:var(--brass);margin:0.5rem 0 1.1rem}
+.an-section p{font-size:13.5px;color:var(--muted);line-height:1.75;margin-bottom:0.65rem}
+.an-section ul{margin:0 0 0.75rem 1.25rem}
+.an-section li{font-size:13px;color:var(--muted);line-height:1.65;margin-bottom:0.3rem}
+.an-section strong{color:var(--ink);font-weight:500}
+.score-band{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:1.25rem 0}
+@media(max-width:580px){.score-band{grid-template-columns:1fr 1fr}}
+.score-tile{background:var(--sand-light);border-radius:4px;padding:0.875rem;text-align:center}
+.score-tile .s-num{font-family:'Cormorant Garamond',serif;font-size:1.9rem;font-weight:300;line-height:1}
+.score-tile .s-lbl{font-size:10px;color:var(--muted);margin-top:3px;letter-spacing:0.04em}
+.score-tile .s-note{font-size:9px;color:rgba(107,104,96,0.65);margin-top:2px}
+.c-amber{color:#BA7517}.c-red{color:#A32D2D}.c-green{color:#3B6D11}.c-blue{color:#185FA5}
+.gap-card{border:1px solid rgba(28,28,26,0.08);border-radius:4px;background:white;margin-bottom:8px;display:flex;gap:0;overflow:hidden}
+.gap-sev{width:4px;flex-shrink:0}
+.gap-sev.crit{background:#E24B4A}.gap-sev.maj{background:#EF9F27}.gap-sev.min-sev{background:#1D9E75}
+.gap-inner{padding:0.875rem 1rem;flex:1}
+.gap-inner h5{font-size:13px;font-weight:500;color:var(--ink);margin-bottom:3px}
+.gap-inner p{font-size:12px;color:var(--muted);line-height:1.55;margin:0 0 5px}
+.gap-fix{font-size:11px;color:var(--muted);padding-top:5px;border-top:1px solid rgba(28,28,26,0.06)}
+.gap-fix strong{color:var(--brass)}
+.str-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:1rem 0}
+@media(max-width:580px){.str-grid{grid-template-columns:1fr}}
+.str-card{background:white;border:1px solid rgba(28,28,26,0.07);border-radius:4px;padding:0.875rem}
+.str-card.pos{border-left:3px solid #3B6D11}
+.str-card.neg{border-left:3px solid #A32D2D}
+.str-card h5{font-size:12px;font-weight:600;color:var(--ink);margin-bottom:4px}
+.str-card p{font-size:12px;color:var(--muted);line-height:1.55;margin:0}
+.concept-box{background:var(--ink);border-radius:6px;padding:1.75rem;margin:1.75rem 0}
+.concept-name{font-family:'Cormorant Garamond',serif;font-size:1.8rem;font-weight:300;color:var(--brass-light);margin-bottom:4px}
+.concept-tag{font-size:12px;color:rgba(232,223,208,0.55);font-style:italic;margin-bottom:1.25rem}
+.concept-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+@media(max-width:580px){.concept-grid{grid-template-columns:1fr}}
+.ci-label{font-size:9px;letter-spacing:0.1em;text-transform:uppercase;color:var(--brass);margin-bottom:3px}
+.ci-value{font-size:12px;color:rgba(232,223,208,0.75);line-height:1.6}
+.rate-table{width:100%;border-collapse:collapse;font-size:12.5px;margin:1rem 0}
+.rate-table th{text-align:left;font-size:9px;letter-spacing:0.1em;text-transform:uppercase;color:var(--brass);padding:0.55rem 0.7rem;border-bottom:2px solid var(--rule);font-weight:500}
+.rate-table td{padding:0.65rem 0.7rem;border-bottom:1px solid rgba(28,28,26,0.05);color:var(--muted);vertical-align:top;line-height:1.5}
+.rate-table td:first-child{font-weight:500;color:var(--ink)}
+.rate-table tr:hover td{background:rgba(184,151,106,0.03)}
+.divider-line{height:1px;background:var(--rule);margin:2.5rem 0}
+.verdict-pair{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:1.25rem 0}
+@media(max-width:600px){.verdict-pair{grid-template-columns:1fr}}
+.vc{border-radius:4px;padding:1.25rem}
+.vc.vc-bad{background:rgba(196,96,60,0.07);border:1px solid rgba(196,96,60,0.18)}
+.vc.vc-good{background:rgba(61,122,122,0.07);border:1px solid rgba(61,122,122,0.18)}
+.vc h4{font-family:'Cormorant Garamond',serif;font-size:1.05rem;font-weight:400;margin-bottom:0.6rem}
+.vc.vc-bad h4{color:var(--terra)}
+.vc.vc-good h4{color:var(--teal)}
+.vc p{font-size:12px;color:var(--muted);line-height:1.65;margin:0}
+.sust-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin:1rem 0}
+@media(max-width:680px){.sust-grid{grid-template-columns:1fr}}
+.sust-card{border-radius:4px;padding:1rem}
+.sust-card.must{background:rgba(61,122,122,0.07);border:1px solid rgba(61,122,122,0.18)}
+.sust-card.nice{background:rgba(184,151,106,0.07);border:1px solid rgba(184,151,106,0.18)}
+.sust-card.lux{background:rgba(122,90,154,0.07);border:1px solid rgba(122,90,154,0.18)}
+.sust-card h5{font-size:10px;font-weight:600;letter-spacing:0.07em;text-transform:uppercase;margin-bottom:0.65rem}
+.sust-card.must h5{color:var(--teal)}
+.sust-card.nice h5{color:var(--brass)}
+.sust-card.lux h5{color:#9A7ABA}
+.sust-card li{font-size:11.5px;color:var(--muted);margin-bottom:0.35rem;margin-left:1rem;line-height:1.5}
+.mockup-section{padding:2rem 1.5rem;background:var(--ink)}
+.mockup-tabs{display:flex;gap:6px;margin-bottom:1.25rem;flex-wrap:wrap}
+.mockup-tab{padding:0.45rem 1.1rem;font-size:11px;font-weight:500;letter-spacing:0.05em;text-transform:uppercase;border:1px solid rgba(184,151,106,0.25);border-radius:2px;cursor:pointer;background:transparent;color:rgba(232,223,208,0.45);transition:all 0.18s}
+.mockup-tab.active{background:var(--brass);color:var(--ink);border-color:var(--brass)}
+.mockup-panel{display:none}
+.mockup-panel.active{display:block;animation:fadeIn 0.25s both}
+.mockup-wrap{border-radius:6px;overflow:hidden;border:1px solid rgba(184,151,106,0.12)}
+.mockup-caption{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:8px;margin-top:1.1rem}
+.cap-item{padding:0.65rem 0.875rem;background:rgba(232,223,208,0.03);border:1px solid rgba(184,151,106,0.1);border-radius:4px}
+.cap-label{font-size:9px;letter-spacing:0.1em;text-transform:uppercase;color:var(--brass);margin-bottom:3px}
+.cap-text{font-size:11.5px;color:rgba(232,223,208,0.6);line-height:1.5}
+.page-sep{height:2px;background:linear-gradient(90deg,transparent,var(--brass),transparent);margin:0;opacity:0.4}
+
+.anchor-label{font-size:9px;letter-spacing:0.12em;text-transform:uppercase;color:var(--brass);margin-bottom:0.3rem}
+</style>
+</head>
+<body>
+
+<nav class="nav-sidebar" id="sideNav">
+  <div class="nav-logo">
+    <div class="nav-logo-title">Unawatuna Boutique Hotel</div>
+    <div class="nav-logo-sub">Blueprint Review &amp; Concept</div>
+  </div>
+  <div class="nav-section-label">Overview</div>
+  <a class="nav-link" onclick="scrollTo('sec-hero')">Introduction</a>
+  <a class="nav-link" onclick="scrollTo('sec-analysis')">Executive summary</a>
+  <a class="nav-link" onclick="scrollTo('sec-strengths')">Strengths &amp; weaknesses</a>
+  <a class="nav-link" onclick="scrollTo('sec-gaps')">Critical gaps</a>
+  <div class="nav-section-label">Design</div>
+  <a class="nav-link" onclick="scrollTo('sec-arch')">Architectural strategy</a>
+  <a class="nav-link" onclick="scrollTo('sec-mockups')">Realistic mockups</a>
+  <div class="nav-section-label">Interactive</div>
+  <a class="nav-link" onclick="scrollTo('sec-floors')">Floor-by-floor plans</a>
+  <a class="nav-link" onclick="scrollTo('sec-rooms')">Room type layouts</a>
+  <a class="nav-link" onclick="scrollTo('sec-journey')">Guest journey</a>
+  <div class="nav-section-label">Commercial</div>
+  <a class="nav-link" onclick="scrollTo('sec-revenue')">Revenue opportunities</a>
+  <a class="nav-link" onclick="scrollTo('sec-sust')">Sustainability</a>
+  <a class="nav-link" onclick="scrollTo('sec-concept')">Final concept: Vela</a>
+  <a class="nav-link" onclick="scrollTo('sec-actions')">Priority action plan</a>
+</nav>
+<button class="nav-toggle" id="navToggle" onclick="toggleNav()" title="Toggle navigation">&#9776;</button>
+
+<div class="main-wrap" id="mainWrap">
+<div id="sec-hero">
+
+
+<!-- HEADER -->
+<header class="site-header">
+  <h1>Unawatuna Boutique Hotel &mdash; Blueprint Review</h1>
+  <span class="badge">Confidential</span>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-inner">
+    <p class="hero-eyebrow">No. 18/6 Paraduwawatta, Unawatuna, Galle &mdash; Preliminary Planning Clearance 2017</p>
+    <h2>A building with<br>real <em>potential.</em><br>A design that needs<br>a lot of <em>work.</em></h2>
+    <p>This walkthrough translates the technical blueprints into a clear picture of what this project is, what it could become, and every gap standing between those two things.</p>
+    <div class="hero-stats">
+      <div class="stat"><div class="stat-num">8</div><div class="stat-label">Levels incl. roof</div></div>
+      <div class="stat"><div class="stat-num">~42</div><div class="stat-label">Rooms (unresolved)</div></div>
+      <div class="stat"><div class="stat-num">805m²</div><div class="stat-label">Rooftop terrace</div></div>
+      <div class="stat"><div class="stat-num">4,613m²</div><div class="stat-label">Total area</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ASSUMPTIONS -->
+<div class="section" style="padding-bottom:0">
+  <div class="assumptions">
+    <h3>Design assumptions</h3>
+    <ul>
+      <li>Drawings are at Preliminary Planning Clearance stage (2017) &mdash; zoning application, not construction documents.</li>
+      <li>2nd floor room count (19 rooms / 693 m²) flagged as a likely drafting error &mdash; 25–28 m² net rooms are below boutique standard.</li>
+      <li>No site survey, solar study, or wind rose data available &mdash; orientation assumptions are based on Unawatuna's coastal geography.</li>
+      <li>Rooftop level (+24,300mm) contains 4 rooms &mdash; treated here as potential rooftop villas, not standard rooms.</li>
+      <li>All room layouts are concept-level; exact internal dimensions require full room-by-room design development.</li>
+      <li>No pool plant room shown on any floor &mdash; must be added. No fire egress strategy shown &mdash; fire consultant required before structural design is finalised.</li>
+    </ul>
+  </div>
+</div>
+
+<!-- FLOOR PLANS -->
+<div id="floors" class="floor-section">
+  <div style="padding:1.25rem 1.5rem 0">
+    <p style="font-size:11px;letter-spacing:0.1em;text-transform:uppercase;color:var(--brass);margin-bottom:0.75rem">Interactive floor plans — click any zone</p>
+    <div class="floor-tabs" id="floorTabs">
+      <button class="floor-tab active" onclick="switchFloor('basement',this)">Basement</button>
+      <button class="floor-tab" onclick="switchFloor('ground',this)">Ground</button>
+      <button class="floor-tab" onclick="switchFloor('mezzanine',this)">Mezzanine</button>
+      <button class="floor-tab" onclick="switchFloor('first',this)">1st Floor</button>
+      <button class="floor-tab" onclick="switchFloor('second',this)">2nd Floor</button>
+      <button class="floor-tab" onclick="switchFloor('third',this)">3rd Floor</button>
+      <button class="floor-tab" onclick="switchFloor('fourth',this)">4th Floor</button>
+      <button class="floor-tab" onclick="switchFloor('roof',this)">Roof Terrace</button>
+    </div>
+  </div>
+
+  <div class="floor-workspace">
+    <div class="plan-area" id="planArea">
+      <!-- SVG plans injected by JS -->
+    </div>
+    <div class="info-panel" id="infoPanel">
+      <div id="floorHeader">
+        <div class="floor-title" id="floorTitle">Basement</div>
+        <div class="floor-meta" id="floorMeta">Level −1,500 mm &bull; 795 m²</div>
+      </div>
+      <div id="zoneInfo">
+        <div class="zone-default">Click any shaded zone on the plan to see analysis and recommendations.</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="legend" id="planLegend">
+    <div class="legend-item"><div class="legend-dot" style="background:var(--z-room)"></div>Guest rooms</div>
+    <div class="legend-item"><div class="legend-dot" style="background:var(--z-suite)"></div>Premium suites</div>
+    <div class="legend-item"><div class="legend-dot" style="background:var(--z-pool)"></div>Pool / water</div>
+    <div class="legend-item"><div class="legend-dot" style="background:var(--z-garden)"></div>Garden</div>
+    <div class="legend-item"><div class="legend-dot" style="background:var(--z-lobby)"></div>Lobby / lounge</div>
+    <div class="legend-item"><div class="legend-dot" style="background:var(--z-fb)"></div>F&amp;B</div>
+    <div class="legend-item"><div class="legend-dot" style="background:var(--z-boh)"></div>Back-of-house</div>
+    <div class="legend-item"><div class="legend-dot" style="background:var(--z-wellness)"></div>Wellness</div>
+    <div class="legend-item"><div class="legend-dot" style="background:var(--z-circ)"></div>Circulation</div>
+    <div class="legend-item"><div class="legend-dot" style="background:var(--z-parking)"></div>Parking / service</div>
+  </div>
+</div>
+
+<!-- ROOM TYPES SECTION -->
+<section class="rooms-section">
+  <div style="max-width:1100px;margin:0 auto">
+    <p class="section-title" style="font-family:'Cormorant Garamond',serif;font-weight:300;font-size:clamp(1.6rem,3vw,2.2rem);color:var(--ink)">Room layout concepts</p>
+    <div style="width:40px;height:1px;background:var(--brass);margin:0.75rem 0 0.5rem"></div>
+    <p style="color:var(--muted);font-size:0.9rem;margin-bottom:1.5rem">Proposed room typologies based on the blueprint's floor areas. None of these exist in the current design — all rooms are currently unlabelled rectangles.</p>
+    <div class="room-tabs">
+      <button class="room-tab active" onclick="switchRoom('compact',this)">Compact standard</button>
+      <button class="room-tab" onclick="switchRoom('king',this)">Standard king</button>
+      <button class="room-tab" onclick="switchRoom('premium',this)">Premium king</button>
+      <button class="room-tab" onclick="switchRoom('suite',this)">Boutique suite</button>
+      <button class="room-tab" onclick="switchRoom('rooftop',this)">Rooftop villa</button>
+    </div>
+
+    <div id="room-compact" class="room-panel active">
+      <div class="room-svg-wrap">
+        <svg viewBox="0 0 280 220" width="100%" style="min-width:220px">
+          <!-- room shell -->
+          <rect x="10" y="10" width="260" height="200" fill="white" stroke="#C8C4BC" stroke-width="1.5" rx="2"/>
+          <!-- entry -->
+          <rect x="10" y="90" width="0" height="40" fill="none"/>
+          <text x="6" y="115" font-size="8" fill="#B8976A" font-family="Inter" text-anchor="middle">▶</text>
+          <!-- bed -->
+          <rect x="80" y="25" width="90" height="60" fill="#4A7FA8" opacity="0.15" rx="3"/>
+          <rect x="80" y="25" width="90" height="15" fill="#4A7FA8" opacity="0.4" rx="2"/>
+          <circle cx="95" cy="50" r="6" fill="white" stroke="#4A7FA8" stroke-width="0.8"/>
+          <circle cx="155" cy="50" r="6" fill="white" stroke="#4A7FA8" stroke-width="0.8"/>
+          <text x="125" y="60" font-size="8" fill="#4A7FA8" font-family="Inter" text-anchor="middle" font-weight="500">King bed</text>
+          <!-- side tables -->
+          <rect x="64" y="30" width="14" height="14" fill="#E8DFD0" stroke="#B8976A" stroke-width="0.5" rx="1"/>
+          <rect x="172" y="30" width="14" height="14" fill="#E8DFD0" stroke="#B8976A" stroke-width="0.5" rx="1"/>
+          <!-- wardrobe -->
+          <rect x="20" y="20" width="16" height="55" fill="#8A7A6A" opacity="0.3" rx="1"/>
+          <text x="28" y="50" font-size="7" fill="#8A7A6A" font-family="Inter" text-anchor="middle">WD</text>
+          <!-- desk -->
+          <rect x="200" y="20" width="55" height="28" fill="#B8976A" opacity="0.2" rx="1"/>
+          <rect x="222" y="48" width="12" height="8" fill="#B8976A" opacity="0.3" rx="1"/>
+          <text x="227" y="32" font-size="7" fill="#B8976A" font-family="Inter" text-anchor="middle">Desk</text>
+          <!-- lounge chair -->
+          <rect x="200" y="70" width="30" height="28" fill="#C4A84A" opacity="0.2" rx="3"/>
+          <text x="215" y="87" font-size="7" fill="#8A7060" font-family="Inter" text-anchor="middle">Chair</text>
+          <!-- bathroom partition -->
+          <line x1="20" y1="130" x2="200" y2="130" stroke="#C8C4BC" stroke-width="1.5"/>
+          <text x="14" y="127" font-size="8" fill="#B8976A" font-family="Inter">Bath</text>
+          <!-- toilet -->
+          <ellipse cx="40" cy="158" rx="12" ry="16" fill="#8A7A6A" opacity="0.2"/>
+          <ellipse cx="40" cy="152" rx="8" ry="6" fill="white" stroke="#8A7A6A" stroke-width="0.5"/>
+          <text x="40" y="180" font-size="7" fill="#8A7A6A" font-family="Inter" text-anchor="middle">WC</text>
+          <!-- vanity -->
+          <rect x="65" y="135" width="45" height="14" fill="#8A7A6A" opacity="0.25" rx="1"/>
+          <text x="87" y="145" font-size="7" fill="#8A7A6A" font-family="Inter" text-anchor="middle">Vanity</text>
+          <!-- shower -->
+          <rect x="120" y="135" width="35" height="35" fill="#3D7A7A" opacity="0.15" rx="2"/>
+          <line x1="120" y1="135" x2="155" y2="170" stroke="#3D7A7A" stroke-width="0.5" opacity="0.5"/>
+          <text x="137" y="155" font-size="7" fill="#3D7A7A" font-family="Inter" text-anchor="middle">Shower</text>
+          <!-- balcony -->
+          <rect x="200" y="130" width="60" height="70" fill="#5A8A5A" opacity="0.15" stroke="#5A8A5A" stroke-width="0.8" stroke-dasharray="3,2" rx="2"/>
+          <text x="230" y="168" font-size="7" fill="#5A8A5A" font-family="Inter" text-anchor="middle">Balcony</text>
+          <!-- view arrow -->
+          <text x="248" y="185" font-size="9" fill="#5A8A5A" font-family="Inter">▶</text>
+          <text x="256" y="200" font-size="6" fill="#5A8A5A" font-family="Inter">View</text>
+          <!-- dimensions -->
+          <text x="125" y="210" font-size="8" fill="#B8976A" font-family="Inter" text-anchor="middle">28 m² net — 1st / 2nd floor</text>
+        </svg>
+      </div>
+      <div class="room-notes">
+        <h4>Compact standard room</h4>
+        <div class="room-note-item"><span class="rni-label">Entry</span><span>Door opens to a clear view of the bed and the balcony beyond &mdash; not directly into the bathroom. Guest sees light and garden immediately.</span></div>
+        <div class="room-note-item"><span class="rni-label">Bed</span><span>King bed centred against the north wall, headboard wall in a warm limewash tone. Side tables in local timber with brass reading lamps.</span></div>
+        <div class="room-note-item"><span class="rni-label">Bathroom</span><span>Separate wet room with vanity visible from entry but toilet screened. Walk-in rain shower. No bathtub at this tier.</span></div>
+        <div class="room-note-item"><span class="rni-label">Balcony</span><span>1,200mm minimum depth. Day bed or two chairs. Planted screen for privacy. Must be added &mdash; not in current drawings.</span></div>
+        <div class="room-note-item"><span class="rni-label">Rate target</span><span>USD 120–160/night. Suitable for floors 1 and 2 (lower levels, garden or street view).</span></div>
+      </div>
+    </div>
+
+    <div id="room-king" class="room-panel">
+      <div class="room-svg-wrap">
+        <svg viewBox="0 0 300 240" width="100%" style="min-width:240px">
+          <rect x="10" y="10" width="280" height="220" fill="white" stroke="#C8C4BC" stroke-width="1.5" rx="2"/>
+          <!-- bed -->
+          <rect x="90" y="20" width="100" height="70" fill="#4A7FA8" opacity="0.15" rx="3"/>
+          <rect x="90" y="20" width="100" height="18" fill="#4A7FA8" opacity="0.4" rx="2"/>
+          <circle cx="108" cy="52" r="7" fill="white" stroke="#4A7FA8" stroke-width="0.8"/>
+          <circle cx="172" cy="52" r="7" fill="white" stroke="#4A7FA8" stroke-width="0.8"/>
+          <text x="140" y="63" font-size="8" fill="#4A7FA8" font-family="Inter" text-anchor="middle" font-weight="500">King bed</text>
+          <rect x="72" y="25" width="16" height="16" fill="#E8DFD0" stroke="#B8976A" stroke-width="0.5" rx="1"/>
+          <rect x="192" y="25" width="16" height="16" fill="#E8DFD0" stroke="#B8976A" stroke-width="0.5" rx="1"/>
+          <!-- wardrobe -->
+          <rect x="20" y="15" width="18" height="65" fill="#8A7A6A" opacity="0.3" rx="1"/>
+          <text x="29" y="50" font-size="7" fill="#8A7A6A" font-family="Inter" text-anchor="middle">WD</text>
+          <!-- sofa seating -->
+          <rect x="20" y="95" width="80" height="35" fill="#C4A84A" opacity="0.2" rx="4"/>
+          <rect x="20" y="95" width="80" height="10" fill="#C4A84A" opacity="0.4" rx="2"/>
+          <text x="60" y="118" font-size="8" fill="#8A7060" font-family="Inter" text-anchor="middle">Sofa</text>
+          <!-- desk -->
+          <rect x="215" y="15" width="60" height="32" fill="#B8976A" opacity="0.2" rx="1"/>
+          <rect x="233" y="47" width="14" height="10" fill="#B8976A" opacity="0.3" rx="1"/>
+          <text x="245" y="30" font-size="7" fill="#B8976A" font-family="Inter" text-anchor="middle">Desk</text>
+          <!-- bathroom -->
+          <line x1="20" y1="148" x2="215" y2="148" stroke="#C8C4BC" stroke-width="1.5"/>
+          <!-- toilet -->
+          <ellipse cx="45" cy="175" rx="13" ry="17" fill="#8A7A6A" opacity="0.2"/>
+          <ellipse cx="45" cy="168" rx="9" ry="7" fill="white" stroke="#8A7A6A" stroke-width="0.5"/>
+          <text x="45" y="200" font-size="7" fill="#8A7A6A" font-family="Inter" text-anchor="middle">WC</text>
+          <!-- vanity -->
+          <rect x="75" y="153" width="55" height="16" fill="#8A7A6A" opacity="0.25" rx="1"/>
+          <text x="102" y="164" font-size="7" fill="#8A7A6A" font-family="Inter" text-anchor="middle">Vanity</text>
+          <!-- shower -->
+          <rect x="145" y="153" width="40" height="42" fill="#3D7A7A" opacity="0.15" rx="2"/>
+          <line x1="145" y1="153" x2="185" y2="195" stroke="#3D7A7A" stroke-width="0.5" opacity="0.5"/>
+          <text x="165" y="177" font-size="7" fill="#3D7A7A" font-family="Inter" text-anchor="middle">Shower</text>
+          <!-- balcony -->
+          <rect x="215" y="100" width="70" height="115" fill="#5A8A5A" opacity="0.15" stroke="#5A8A5A" stroke-width="0.8" stroke-dasharray="3,2" rx="2"/>
+          <rect x="230" y="175" width="40" height="20" fill="#5A8A5A" opacity="0.25" rx="2"/>
+          <text x="250" y="140" font-size="8" fill="#5A8A5A" font-family="Inter" text-anchor="middle">Balcony</text>
+          <text x="250" y="188" font-size="6" fill="#5A8A5A" font-family="Inter" text-anchor="middle">Day bed</text>
+          <text x="140" y="228" font-size="8" fill="#B8976A" font-family="Inter" text-anchor="middle">35 m² net + balcony — 1st / 2nd floor</text>
+        </svg>
+      </div>
+      <div class="room-notes">
+        <h4>Standard king room</h4>
+        <div class="room-note-item"><span class="rni-label">Entry</span><span>Entry wall carries the wardrobe. First view is across the bed to the full-width balcony and garden. Immediate sense of space and tropical connection.</span></div>
+        <div class="room-note-item"><span class="rni-label">Seating</span><span>A small sofa or two lounge chairs opposite the bed. This single addition makes the room feel like a retreat, not just a sleeping space.</span></div>
+        <div class="room-note-item"><span class="rni-label">Bathroom</span><span>Walk-in rain shower plus a double vanity at this tier. Toilet screened by a low partition or plant. Terrazzo floor, brass fixtures.</span></div>
+        <div class="room-note-item"><span class="rni-label">Balcony</span><span>Full balcony with day bed and two chairs. Floor-to-ceiling louvred doors open the room completely to the tropical air.</span></div>
+        <div class="room-note-item"><span class="rni-label">Rate target</span><span>USD 180–240/night. Primary volume room on floors 1 and 2.</span></div>
+      </div>
+    </div>
+
+    <div id="room-premium" class="room-panel">
+      <div class="room-svg-wrap">
+        <svg viewBox="0 0 320 260" width="100%" style="min-width:260px">
+          <rect x="10" y="10" width="300" height="240" fill="white" stroke="#C8C4BC" stroke-width="1.5" rx="2"/>
+          <rect x="100" y="20" width="110" height="75" fill="#1E4D7A" opacity="0.12" rx="3"/>
+          <rect x="100" y="20" width="110" height="20" fill="#1E4D7A" opacity="0.35" rx="2"/>
+          <circle cx="120" cy="55" r="8" fill="white" stroke="#1E4D7A" stroke-width="0.8"/>
+          <circle cx="190" cy="55" r="8" fill="white" stroke="#1E4D7A" stroke-width="0.8"/>
+          <text x="155" y="67" font-size="8" fill="#1E4D7A" font-family="Inter" text-anchor="middle" font-weight="500">King bed</text>
+          <rect x="80" y="26" width="18" height="18" fill="#E8DFD0" stroke="#B8976A" stroke-width="0.5" rx="1"/>
+          <rect x="212" y="26" width="18" height="18" fill="#E8DFD0" stroke="#B8976A" stroke-width="0.5" rx="1"/>
+          <!-- sofa zone -->
+          <rect x="20" y="110" width="100" height="40" fill="#C4A84A" opacity="0.2" rx="4"/>
+          <rect x="20" y="110" width="100" height="12" fill="#C4A84A" opacity="0.35" rx="2"/>
+          <rect x="55" y="152" width="30" height="20" fill="#C4A84A" opacity="0.15" rx="2"/>
+          <text x="70" y="133" font-size="8" fill="#8A7060" font-family="Inter" text-anchor="middle">Lounge</text>
+          <!-- bath highlight -->
+          <line x1="20" y1="165" x2="230" y2="165" stroke="#C8C4BC" stroke-width="1.5"/>
+          <rect x="20" y="170" width="50" height="65" fill="#3D7A7A" opacity="0.12" rx="2"/>
+          <text x="45" y="205" font-size="7" fill="#3D7A7A" font-family="Inter" text-anchor="middle">Bath</text>
+          <ellipse cx="90" cy="192" rx="15" ry="20" fill="#8A7A6A" opacity="0.2"/>
+          <ellipse cx="90" cy="183" rx="10" ry="7" fill="white" stroke="#8A7A6A" stroke-width="0.5"/>
+          <text x="90" y="222" font-size="7" fill="#8A7A6A" font-family="Inter" text-anchor="middle">WC</text>
+          <rect x="118" y="170" width="60" height="18" fill="#8A7A6A" opacity="0.25" rx="1"/>
+          <text x="148" y="182" font-size="7" fill="#8A7A6A" font-family="Inter" text-anchor="middle">Dbl. vanity</text>
+          <rect x="185" y="170" width="40" height="55" fill="#3D7A7A" opacity="0.15" rx="2"/>
+          <line x1="185" y1="170" x2="225" y2="225" stroke="#3D7A7A" stroke-width="0.5" opacity="0.5"/>
+          <text x="205" y="200" font-size="7" fill="#3D7A7A" font-family="Inter" text-anchor="middle">Rain sh.</text>
+          <!-- terrace -->
+          <rect x="232" y="80" width="78" height="170" fill="#5A8A5A" opacity="0.15" stroke="#5A8A5A" stroke-width="0.8" stroke-dasharray="3,2" rx="2"/>
+          <rect x="244" y="215" width="55" height="22" fill="#5A8A5A" opacity="0.3" rx="2"/>
+          <text x="271" y="155" font-size="8" fill="#5A8A5A" font-family="Inter" text-anchor="middle">Private</text>
+          <text x="271" y="165" font-size="8" fill="#5A8A5A" font-family="Inter" text-anchor="middle">terrace</text>
+          <text x="271" y="228" font-size="6" fill="#5A8A5A" font-family="Inter" text-anchor="middle">Day bed</text>
+          <text x="155" y="252" font-size="8" fill="#B8976A" font-family="Inter" text-anchor="middle">48 m² net + terrace — 2nd / 3rd floor corner</text>
+        </svg>
+      </div>
+      <div class="room-notes">
+        <h4>Premium king room</h4>
+        <div class="room-note-item"><span class="rni-label">Entry</span><span>A wider entry with a lit art niche on the entry wall. The eye is drawn past the lounge seating to the terrace beyond. Sense of arrival before you reach the bed.</span></div>
+        <div class="room-note-item"><span class="rni-label">Bathroom</span><span>Full soaking bath in local stone, double vanity, walk-in rain shower, separate WC. Bathroom is nearly as large as the sleeping area &mdash; this is where guests decide if the rate was worth it.</span></div>
+        <div class="room-note-item"><span class="rni-label">Terrace</span><span>Larger private terrace with full-length day bed and two chairs. Screened on sides by planted trellises. Guests can sleep in tropical air with full privacy.</span></div>
+        <div class="room-note-item"><span class="rni-label">Rate target</span><span>USD 260–320/night. Ideal for corner rooms on 2nd and 3rd floors with pool or garden view.</span></div>
+      </div>
+    </div>
+
+    <div id="room-suite" class="room-panel">
+      <div class="room-svg-wrap">
+        <svg viewBox="0 0 340 280" width="100%" style="min-width:280px">
+          <rect x="10" y="10" width="320" height="260" fill="white" stroke="#C8C4BC" stroke-width="1.5" rx="2"/>
+          <!-- living zone -->
+          <rect x="20" y="20" width="140" height="100" fill="#C4A84A" opacity="0.1" rx="2"/>
+          <text x="90" y="36" font-size="8" fill="#B8976A" font-family="Inter" text-anchor="middle" font-weight="500">Living room</text>
+          <rect x="28" y="45" width="80" height="45" fill="#C4A84A" opacity="0.2" rx="4"/>
+          <rect x="28" y="45" width="80" height="14" fill="#C4A84A" opacity="0.35" rx="2"/>
+          <text x="68" y="73" font-size="8" fill="#8A7060" font-family="Inter" text-anchor="middle">Sofa</text>
+          <rect x="115" y="55" width="38" height="28" fill="#C4A84A" opacity="0.15" rx="2"/>
+          <text x="134" y="72" font-size="7" fill="#8A7060" font-family="Inter" text-anchor="middle">Chair</text>
+          <!-- bedroom -->
+          <line x1="165" y1="20" x2="165" y2="175" stroke="#C8C4BC" stroke-width="1"/>
+          <rect x="180" y="20" width="130" height="90" fill="#1E4D7A" opacity="0.1" rx="2"/>
+          <text x="245" y="36" font-size="8" fill="#1E4D7A" font-family="Inter" text-anchor="middle" font-weight="500">Bedroom</text>
+          <rect x="190" y="45" width="110" height="55" fill="#1E4D7A" opacity="0.12" rx="3"/>
+          <rect x="190" y="45" width="110" height="16" fill="#1E4D7A" opacity="0.3" rx="2"/>
+          <circle cx="208" cy="70" r="7" fill="white" stroke="#1E4D7A" stroke-width="0.8"/>
+          <circle cx="282" cy="70" r="7" fill="white" stroke="#1E4D7A" stroke-width="0.8"/>
+          <!-- bath -->
+          <line x1="20" y1="175" x2="310" y2="175" stroke="#C8C4BC" stroke-width="1.5"/>
+          <rect x="20" y="183" width="60" height="75" fill="#3D7A7A" opacity="0.12" rx="2"/>
+          <text x="50" y="222" font-size="7" fill="#3D7A7A" font-family="Inter" text-anchor="middle">Stone bath</text>
+          <ellipse cx="110" cy="207" rx="14" ry="18" fill="#8A7A6A" opacity="0.2"/>
+          <ellipse cx="110" cy="200" rx="9" ry="6" fill="white" stroke="#8A7A6A" stroke-width="0.5"/>
+          <rect x="140" y="183" width="70" height="16" fill="#8A7A6A" opacity="0.25" rx="1"/>
+          <text x="175" y="195" font-size="7" fill="#8A7A6A" font-family="Inter" text-anchor="middle">Double vanity</text>
+          <rect x="225" y="183" width="45" height="55" fill="#3D7A7A" opacity="0.15" rx="2"/>
+          <line x1="225" y1="183" x2="270" y2="238" stroke="#3D7A7A" stroke-width="0.5" opacity="0.5"/>
+          <text x="247" y="213" font-size="7" fill="#3D7A7A" font-family="Inter" text-anchor="middle">Shower</text>
+          <!-- terrace -->
+          <rect x="280" y="100" width="48" height="130" fill="#5A8A5A" opacity="0.15" stroke="#5A8A5A" stroke-width="0.8" stroke-dasharray="3,2" rx="2"/>
+          <text x="304" y="170" font-size="7" fill="#5A8A5A" font-family="Inter" text-anchor="middle">Terrace</text>
+          <text x="170" y="270" font-size="8" fill="#B8976A" font-family="Inter" text-anchor="middle">60–75 m² — 4th floor / pool-access tier</text>
+        </svg>
+      </div>
+      <div class="room-notes">
+        <h4>Boutique suite</h4>
+        <div class="room-note-item"><span class="rni-label">Living</span><span>Separate living room with a proper sofa, low table, and minibar. This separation between rest and lounging is the primary luxury signal at suite tier.</span></div>
+        <div class="room-note-item"><span class="rni-label">Bedroom</span><span>Sleeping area completely separated from living. High ceiling with exposed timber beam. Blackout capability with sheer linen inner curtain.</span></div>
+        <div class="room-note-item"><span class="rni-label">Bathroom</span><span>Free-standing stone bath as the centrepiece. Double vanity. Walk-in shower with dual heads. Materials: local granite, brass fixtures, linen towels.</span></div>
+        <div class="room-note-item"><span class="rni-label">Terrace</span><span>Private wrapped terrace. Two sun loungers and a dining table for in-room breakfast. This terrace is the suite's defining amenity.</span></div>
+        <div class="room-note-item"><span class="rni-label">Rate target</span><span>USD 380–480/night. 4th floor and pool-access rooms on 3rd floor.</span></div>
+      </div>
+    </div>
+
+    <div id="room-rooftop" class="room-panel">
+      <div class="room-svg-wrap">
+        <svg viewBox="0 0 340 300" width="100%" style="min-width:280px">
+          <rect x="10" y="10" width="320" height="280" fill="white" stroke="#C8C4BC" stroke-width="1.5" rx="2"/>
+          <!-- entire villa concept -->
+          <rect x="20" y="20" width="110" height="90" fill="#C4A84A" opacity="0.1" rx="2"/>
+          <text x="75" y="38" font-size="8" fill="#B8976A" font-family="Inter" text-anchor="middle">Living</text>
+          <rect x="28" y="48" width="90" height="50" fill="#C4A84A" opacity="0.2" rx="4"/>
+          <rect x="28" y="48" width="90" height="14" fill="#C4A84A" opacity="0.35" rx="2"/>
+          <text x="73" y="78" font-size="8" fill="#8A7060" font-family="Inter" text-anchor="middle">Sofa + dining</text>
+          <rect x="140" y="20" width="140" height="90" fill="#1E4D7A" opacity="0.1" rx="2"/>
+          <text x="210" y="38" font-size="8" fill="#1E4D7A" font-family="Inter" text-anchor="middle">Master bedroom</text>
+          <rect x="150" y="48" width="120" height="55" fill="#1E4D7A" opacity="0.12" rx="3"/>
+          <rect x="150" y="48" width="120" height="18" fill="#1E4D7A" opacity="0.3" rx="2"/>
+          <circle cx="170" cy="72" r="7" fill="white" stroke="#1E4D7A" stroke-width="0.8"/>
+          <circle cx="250" cy="72" r="7" fill="white" stroke="#1E4D7A" stroke-width="0.8"/>
+          <!-- private pool -->
+          <rect x="20" y="120" width="90" height="60" fill="#3D7A7A" opacity="0.25" rx="6"/>
+          <text x="65" y="153" font-size="8" fill="#3D7A7A" font-family="Inter" text-anchor="middle">Private plunge</text>
+          <!-- garden -->
+          <rect x="120" y="120" width="160" height="100" fill="#5A8A5A" opacity="0.15" rx="4"/>
+          <circle cx="155" cy="155" r="12" fill="#5A8A5A" opacity="0.35"/>
+          <circle cx="200" cy="160" r="9" fill="#5A8A5A" opacity="0.3"/>
+          <circle cx="245" cy="148" r="11" fill="#5A8A5A" opacity="0.35"/>
+          <text x="200" y="210" font-size="8" fill="#5A8A5A" font-family="Inter" text-anchor="middle">Private garden</text>
+          <!-- bath -->
+          <line x1="20" y1="228" x2="310" y2="228" stroke="#C8C4BC" stroke-width="1.5"/>
+          <rect x="20" y="236" width="70" height="52" fill="#3D7A7A" opacity="0.12" rx="2"/>
+          <text x="55" y="264" font-size="7" fill="#3D7A7A" font-family="Inter" text-anchor="middle">Stone bath</text>
+          <rect x="105" y="236" width="75" height="16" fill="#8A7A6A" opacity="0.25" rx="1"/>
+          <text x="142" y="248" font-size="7" fill="#8A7A6A" font-family="Inter" text-anchor="middle">Double vanity</text>
+          <rect x="195" y="236" width="50" height="52" fill="#3D7A7A" opacity="0.15" rx="2"/>
+          <text x="220" y="264" font-size="7" fill="#3D7A7A" font-family="Inter" text-anchor="middle">Shower</text>
+          <text x="170" y="290" font-size="8" fill="#B8976A" font-family="Inter" text-anchor="middle">90+ m² villa + private garden &amp; plunge — Rooftop</text>
+        </svg>
+      </div>
+      <div class="room-notes">
+        <h4>Rooftop villa</h4>
+        <div class="room-note-item"><span class="rni-label">Concept</span><span>Two of the current 4 rooftop rooms merged and redesigned as private villas. Fully screened from the public rooftop activation zone by a planted garden buffer.</span></div>
+        <div class="room-note-item"><span class="rni-label">Plunge pool</span><span>Private 3m × 4m plunge pool on the villa terrace. This single feature justifies a 4× rate premium over standard rooms and is the hotel's primary PR asset.</span></div>
+        <div class="room-note-item"><span class="rni-label">Garden</span><span>Private tropical garden with mature planted screens. Guests can dine, sleep, or bathe outdoors in complete privacy at 24 metres above street level.</span></div>
+        <div class="room-note-item"><span class="rni-label">Bathroom</span><span>Open-to-sky outdoor shower option. Stone bath with garden view. Every fixture is at the highest specification in the building.</span></div>
+        <div class="room-note-item"><span class="rni-label">Rate target</span><span>USD 650–900/night. The hotel's most-photographed product and primary PR driver. Minimum 60% of the hotel's marketing budget focuses on this room.</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GUEST JOURNEY -->
+<section style="padding:3rem 1.5rem;background:white">
+  <div style="max-width:1100px;margin:0 auto">
+    <p class="section-title" style="font-family:'Cormorant Garamond',serif;font-weight:300;font-size:clamp(1.6rem,3vw,2.2rem);color:var(--ink)">Guest journey</p>
+    <div style="width:40px;height:1px;background:var(--brass);margin:0.75rem 0 0.5rem"></div>
+    <p style="color:var(--muted);font-size:0.9rem;margin-bottom:1.5rem">What the guest experiences now vs. what the upgraded hotel should deliver at every touchpoint.</p>
+
+    <div class="journey-steps">
+      <button class="journey-step-btn active" onclick="switchJourney('arrival',this)">01 Arrival</button>
+      <button class="journey-step-btn" onclick="switchJourney('checkin',this)">02 Check-in</button>
+      <button class="journey-step-btn" onclick="switchJourney('corridor',this)">03 To room</button>
+      <button class="journey-step-btn" onclick="switchJourney('room',this)">04 Room entry</button>
+      <button class="journey-step-btn" onclick="switchJourney('bathroom',this)">05 Bathroom</button>
+      <button class="journey-step-btn" onclick="switchJourney('pool',this)">06 Pool</button>
+      <button class="journey-step-btn" onclick="switchJourney('rooftop',this)">07 Sunset</button>
+      <button class="journey-step-btn" onclick="switchJourney('dinner',this)">08 Dinner</button>
+      <button class="journey-step-btn" onclick="switchJourney('morning',this)">09 Morning</button>
+      <button class="journey-step-btn" onclick="switchJourney('checkout',this)">10 Departure</button>
+    </div>
+
+    <div id="journey-arrival" class="journey-content active">
+      <div class="journey-box">
+        <h4>Current blueprint</h4>
+        <p>No site plan available. A ramp leads up from street level to a ground-floor entry. No porte-cochère, no covered drop-off, no gate approach, no designed threshold. The guest arrives directly into a functional entrance with no designed pre-arrival experience.</p>
+        <p>This is indistinguishable from arriving at any mid-range Unawatuna guesthouse.</p>
+      </div>
+      <div class="journey-box">
+        <h4>Upgraded experience</h4>
+        <p>A gated garden approach with a single water feature audible before the building is visible. A low, planted gate frames the structure beyond. The ramp is replaced with a gentle stone path flanked by established frangipani or heliconia. A staff member greets the car on arrival.</p>
+        <p>The drop-off is covered by a timber-and-steel canopy with climbing plants. First touch: shade, green, the sound of water.</p>
+        <div class="wow-moment"><strong>Wow moment</strong>The guest smells the planting before they see the building. The hotel begins before the door opens.</div>
+      </div>
+    </div>
+
+    <div id="journey-checkin" class="journey-content">
+      <div class="journey-box">
+        <h4>Current blueprint</h4>
+        <p>A reception desk is shown in the ground floor lobby. No detail on its character, position relative to the pond, or relationship to arrival. The check-in experience is a functional counter in a rectangle.</p>
+      </div>
+      <div class="journey-box">
+        <h4>Upgraded experience</h4>
+        <p>Check-in happens at a low, wide timber counter — not a barrier desk. The guest remains standing or is invited to sit on a rattan stool. A welcome drink (iced kingcoconut or spiced iced tea) arrives within 90 seconds. The lobby is open to the garden on one side — no wall, just a louvred screen that moves with the breeze.</p>
+        <p>Check-in takes less than 3 minutes. The guest's bags have already gone to the room.</p>
+        <div class="wow-moment"><strong>Wow moment</strong>The guest looks past the reception desk and sees the lily pond and garden through a full-height opening. The hotel's first spatial reveal.</div>
+      </div>
+    </div>
+
+    <div id="journey-corridor" class="journey-content">
+      <div class="journey-box">
+        <h4>Current blueprint</h4>
+        <p>Corridors are implied by the structural grid. No detail on width, lighting, materiality, or natural light. Current configuration suggests a standard hotel corridor — a functional slot connecting lift lobby to room doors.</p>
+      </div>
+      <div class="journey-box">
+        <h4>Upgraded experience</h4>
+        <p>The corridor has light at both ends — either from a courtyard or from louvred openings facing the street or garden. One wall carries commissioned local artwork at regular intervals in lit niches. The floor is polished terrazzo or local granite. The ceiling has exposed timber battens. A signature scent (white jasmine, cinnamon, vetiver) diffuses at low concentration.</p>
+        <div class="wow-moment"><strong>Wow moment</strong>The guest pauses at one of the art niches. They photograph it. The hotel is already in their feed before they've unpacked.</div>
+      </div>
+    </div>
+
+    <div id="journey-room" class="journey-content">
+      <div class="journey-box">
+        <h4>Current blueprint</h4>
+        <p>Rooms are unlabelled rectangles with no internal layout, no balcony, no outdoor connection, and no differentiation between room types. The guest opens the door to a blank box. No design decisions have been made about what they see first.</p>
+      </div>
+      <div class="journey-box">
+        <h4>Upgraded experience</h4>
+        <p>The door opens onto a clear sightline to the balcony and garden or pool beyond. The bed faces the view. The room is at most 60% furnished — breathing space is the luxury signal. Fresh temple flowers in a ceramic bowl. A handwritten welcome card with the guest's name. A small tray of local dried fruits and a cold towel.</p>
+        <div class="wow-moment"><strong>Wow moment</strong>The guest opens the louvred balcony doors for the first time. The tropical air, the sound of cicadas or ocean, the smell of frangipani. They stand there for a long moment. This is why they chose this hotel.</div>
+      </div>
+    </div>
+
+    <div id="journey-bathroom" class="journey-content">
+      <div class="journey-box">
+        <h4>Current blueprint</h4>
+        <p>No bathroom is shown for any room. At current design stage there is no bathroom layout, no specification, and no indication of whether en-suite or shared facilities are intended. This is an extraordinary gap at planning clearance stage.</p>
+      </div>
+      <div class="journey-box">
+        <h4>Upgraded experience</h4>
+        <p>The bathroom is nearly as large as the sleeping area at premium tier. An open-plan wet room in polished terrazzo. A deep soaking tub (at suite tier and above) in local granite. A rain shower. Double vanity with brass fittings and locally made ceramic vessels. The toilet is screened — never the first thing visible from the door.</p>
+        <p>Natural light from a high louvred opening or internal courtyard. The towels are thick, white, oversized linen. The toiletries are a local brand in refillable glass vessels.</p>
+        <div class="wow-moment"><strong>Wow moment</strong>The guest turns on the rain shower at full pressure and stands in warm water with the louvers open. In a tropical hotel this is a transcendently simple pleasure.</div>
+      </div>
+    </div>
+
+    <div id="journey-pool" class="journey-content">
+      <div class="journey-box">
+        <h4>Current blueprint</h4>
+        <p>A swimming pool and kids pool are shown on the 3rd floor at +16,300mm. No deck furniture, no edge treatment, no plant design, no poolside F&amp;B. The pool areas are unlabelled zones with no character.</p>
+      </div>
+      <div class="journey-box">
+        <h4>Upgraded experience</h4>
+        <p>The 3rd floor pool has an infinity edge facing the best view (likely southwest toward the ocean horizon). The deck carries 8 timber sun loungers with thick cushions, 2 private cabanas with curtains, and generous tropical planting screening the periphery. A pool butler service brings a menu of fresh juices, cocktails, and light bites from a compact counter serviced from below. The water is maintained at 28°C and is aqua-clear. The kids pool is redesigned as a shallow wading and plunge pool for adults and couples — the 'kids' framing removed entirely.</p>
+        <div class="wow-moment"><strong>Wow moment</strong>The guest swims to the infinity edge and looks out over the Galle rooftops toward the Indian Ocean. This view alone justifies the room rate.</div>
+      </div>
+    </div>
+
+    <div id="journey-rooftop" class="journey-content">
+      <div class="journey-box">
+        <h4>Current blueprint</h4>
+        <p>The rooftop at 805 m² shows 4 rooms, a motor room, and outdoor gardens. No bar, no lounge, no dining, no yoga zone, no designed experience of any kind. The largest level in the building is the least designed.</p>
+      </div>
+      <div class="journey-box">
+        <h4>Upgraded experience</h4>
+        <p>Guests arrive via lift or stair to a curated destination: a sunset bar with 20 stools, a lounge zone of low rattan seating, a 12-cover dining terrace (reservations required), a yoga/meditation lawn, 4 private cabanas with draped curtains, and a shallow reflecting pool. The motor room is screened by a planted trellis wall. At 5:30pm, the rooftop is the most beautiful place in Unawatuna.</p>
+        <div class="wow-moment"><strong>Wow moment</strong>First cocktail at sunset from the rooftop bar, the ocean on the horizon, a warm breeze, no noise except conversation. This is the image that will define the hotel's entire Instagram presence.</div>
+      </div>
+    </div>
+
+    <div id="journey-dinner" class="journey-content">
+      <div class="journey-box">
+        <h4>Current blueprint</h4>
+        <p>A kitchen and restaurant zone are shown on the ground floor. No character, no indoor-outdoor relationship, no indication of cuisine direction, seating capacity, or relationship with the pond. Currently just two labelled rectangles.</p>
+      </div>
+      <div class="journey-box">
+        <h4>Upgraded experience</h4>
+        <p>The restaurant seats 40 covers maximum. One wall is an open kitchen with a wood-fired element visible to diners — fire and smoke are theatre. Tables flow to an outdoor terrace around the lily pond, lit by candles and concealed warm-toned LEDs. The menu is contemporary Sri Lankan: seasonal, market-sourced, written fresh each week. Non-hotel guests book weeks in advance. The restaurant earns its own press coverage.</p>
+        <div class="wow-moment"><strong>Wow moment</strong>The guest eats a prawn curry made with that morning's catch from the Galle harbour, sitting beside the illuminated pond, hearing the frogs begin in the evening garden. They take a photograph of the food. The hotel's name is in the caption.</div>
+      </div>
+    </div>
+
+    <div id="journey-morning" class="journey-content">
+      <div class="journey-box">
+        <h4>Current blueprint</h4>
+        <p>No breakfast or morning experience is designed. The restaurant zone is present but whether it serves breakfast and in what form is entirely undefined at this stage.</p>
+      </div>
+      <div class="journey-box">
+        <h4>Upgraded experience</h4>
+        <p>Breakfast in bed is the default, not an upsell. The guest specifies their time the night before. At that hour, a tray arrives with fresh kingcoconut, hoppers, string hoppers, pol sambol, a fruit plate from local growers, and filter coffee from a Nuwara Eliya estate. Alternatively, breakfast on the rooftop — set up fresh, the city waking below, the sea glinting beyond. The option is given at check-in as the first decision the hotel asks the guest to make.</p>
+        <div class="wow-moment"><strong>Wow moment</strong>The guest eats hoppers on their balcony as the sun rises over Unawatuna's coconut palms, still in the hotel's cotton robe. They do not check their phone for two hours. This is the review they will write.</div>
+      </div>
+    </div>
+
+    <div id="journey-checkout" class="journey-content">
+      <div class="journey-box">
+        <h4>Current blueprint</h4>
+        <p>Check-out is undefined. The reception desk handles it. No departure ritual, no final impression, no designed memory is created.</p>
+      </div>
+      <div class="journey-box">
+        <h4>Upgraded experience</h4>
+        <p>Check-out takes 90 seconds via a pre-prepared folio left in the room the evening before. The guest comes to the lobby at their time. A small take-home gift waits: a jar of the hotel's custom spice blend or a branded hand-rolled candle in the hotel's signature scent. A staff member the guest recognises says goodbye by name and asks after their trip. The tuk-tuk or transfer is already waiting, confirmed.</p>
+        <div class="wow-moment"><strong>Wow moment</strong>The guest smells that candle two months later at home and immediately wants to book again. The hotel is present in their life beyond the stay.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COMMERCIAL VERDICT -->
+<section style="padding:3rem 1.5rem;background:var(--sand-light)">
+  <div style="max-width:1100px;margin:0 auto">
+    <p class="section-title" style="font-family:'Cormorant Garamond',serif;font-weight:300;font-size:clamp(1.6rem,3vw,2.2rem);color:var(--ink)">Commercial verdict</p>
+    <div style="width:40px;height:1px;background:var(--brass);margin:0.75rem 0 1.5rem"></div>
+    <div class="verdict-grid">
+      <div class="verdict-card v-now">
+        <h4>Built as currently drawn</h4>
+        <p>A functional 3-star resort hotel in a crowded Unawatuna market. Estimated rate: <strong>USD 60–100/night</strong>. No balconies, no spa, no rooftop activation, no design identity. The hotel will operate on price competition with dozens of similar properties and will require constant discounting to maintain occupancy.</p>
+        <p style="margin-top:0.75rem;font-size:12px;color:var(--terra)">Estimated annual revenue at 65% occupancy: LKR 60–80M</p>
+      </div>
+      <div class="verdict-card v-potential">
+        <h4>With full design development</h4>
+        <p>A competitive southern Sri Lanka boutique hotel. Rooftop bar, destination restaurant, boutique spa, differentiated room tiers with balconies, rooftop villas with private plunge pools. Estimated rate: <strong>USD 180–900/night</strong> across tiers. A property that guests photograph, recommend, and return to.</p>
+        <p style="margin-top:0.75rem;font-size:12px;color:var(--teal)">Estimated annual revenue at 72% occupancy: LKR 180–250M</p>
+      </div>
+    </div>
+
+    <div style="background:white;border:1px solid rgba(28,28,26,0.1);border-radius:4px;padding:1.5rem;margin-bottom:2rem">
+      <h3 style="font-family:'Cormorant Garamond',serif;font-weight:400;font-size:1.2rem;margin-bottom:0.75rem">Revenue opportunity map</h3>
+      <div class="reco-table-wrap">
+        <table class="reco">
+          <thead><tr><th>Space</th><th>Current state</th><th>Potential</th><th>Est. monthly revenue</th><th>Priority</th></tr></thead>
+          <tbody>
+            <tr><td>Rooftop bar</td><td>Not designed</td><td>40 covers, sunset cocktails</td><td>LKR 2–4M</td><td><span class="priority high">High</span></td></tr>
+            <tr><td>Destination restaurant</td><td>Labelled zone only</td><td>40 covers, non-resident bookings</td><td>LKR 1.5–3M</td><td><span class="priority high">High</span></td></tr>
+            <tr><td>Boutique spa</td><td>Not in program</td><td>3 treatment rooms (mezzanine)</td><td>LKR 800K–1.5M</td><td><span class="priority high">High</span></td></tr>
+            <tr><td>Pool day passes</td><td>Not possible currently</td><td>LKR 5–8K/person with credit</td><td>LKR 300–600K</td><td><span class="priority med">Med</span></td></tr>
+            <tr><td>Rooftop villas (×2)</td><td>4 standard roof rooms</td><td>Private plunge + garden</td><td>USD 650–900/night</td><td><span class="priority high">High</span></td></tr>
+            <tr><td>Private dining</td><td>Not designed</td><td>Screened garden table, 10 covers</td><td>LKR 25–60K/event</td><td><span class="priority med">Med</span></td></tr>
+            <tr><td>Photography sessions</td><td>No photogenic spaces</td><td>Elopements, content shoots</td><td>LKR 30–80K/session</td><td><span class="priority low">Low</span></td></tr>
+            <tr><td>Yoga / retreats</td><td>No wellness zone</td><td>Rooftop deck, group bookings</td><td>LKR 15–25K/session</td><td><span class="priority low">Low</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DESIGN PALETTE -->
+<section style="padding:3rem 1.5rem;background:white">
+  <div style="max-width:1100px;margin:0 auto">
+    <p class="section-title" style="font-family:'Cormorant Garamond',serif;font-weight:300;font-size:clamp(1.6rem,3vw,2.2rem);color:var(--ink)">Design language</p>
+    <div style="width:40px;height:1px;background:var(--brass);margin:0.75rem 0 0.5rem"></div>
+    <p style="color:var(--muted);font-size:0.9rem;margin-bottom:1.5rem">The palette and material world this hotel should inhabit. Every finish, fabric, and fitting must speak the same language.</p>
+    <div class="palette-grid">
+      <div class="palette-swatch">
+        <div class="swatch-color" style="background:#E8DFD0"></div>
+        <div class="swatch-info"><div class="swatch-name">Warm sand</div><div class="swatch-note">Primary walls, lime wash</div></div>
+      </div>
+      <div class="palette-swatch">
+        <div class="swatch-color" style="background:#1C1C1A"></div>
+        <div class="swatch-info"><div class="swatch-name">Deep charcoal</div><div class="swatch-note">Ironwood, shadow, ceiling</div></div>
+      </div>
+      <div class="palette-swatch">
+        <div class="swatch-color" style="background:#B8976A"></div>
+        <div class="swatch-info"><div class="swatch-name">Aged brass</div><div class="swatch-note">Fixtures, frames, detail</div></div>
+      </div>
+      <div class="palette-swatch">
+        <div class="swatch-color" style="background:#3D7A7A"></div>
+        <div class="swatch-info"><div class="swatch-name">Ocean teal</div><div class="swatch-note">Pool water, accent tile</div></div>
+      </div>
+      <div class="palette-swatch">
+        <div class="swatch-color" style="background:#C4603C"></div>
+        <div class="swatch-info"><div class="swatch-name">Terracotta</div><div class="swatch-note">Ceramic, flooring, pots</div></div>
+      </div>
+      <div class="palette-swatch">
+        <div class="swatch-color" style="background:#5A8A5A"></div>
+        <div class="swatch-info"><div class="swatch-name">Garden green</div><div class="swatch-note">Tropical planting</div></div>
+      </div>
+      <div class="palette-swatch">
+        <div class="swatch-color" style="background:#8A7A6A"></div>
+        <div class="swatch-info"><div class="swatch-name">Raw granite</div><div class="swatch-note">Bathroom, feature wall</div></div>
+      </div>
+      <div class="palette-swatch">
+        <div class="swatch-color" style="background:#F4EEE4"></div>
+        <div class="swatch-info"><div class="swatch-name">Linen white</div><div class="swatch-note">Bedding, towels, cotton</div></div>
+      </div>
+    </div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem">
+      <div style="background:var(--sand-light);border-radius:4px;padding:1.25rem">
+        <h4 style="font-family:'Cormorant Garamond',serif;font-weight:400;font-size:1.1rem;margin-bottom:0.75rem;color:var(--ink)">Use</h4>
+        <ul style="font-size:13px;color:var(--muted);line-height:1.9;margin-left:1rem">
+          <li>Lime-washed local granite on feature walls</li>
+          <li>Polished coconut timber (pol-aththa) ceilings</li>
+          <li>Handmade Kadawatha clay tiles in bathrooms</li>
+          <li>Locally thrown ceramic basins and vessels</li>
+          <li>Brass hardware — never chrome or brushed nickel</li>
+          <li>Linen and cotton in natural undyed tones</li>
+          <li>Cane and rattan for occasional furniture</li>
+          <li>Mature tropical planting — heliconia, frangipani, bird-of-paradise</li>
+        </ul>
+      </div>
+      <div style="background:#FDF0EE;border-radius:4px;padding:1.25rem;border:1px solid rgba(196,96,60,0.15)">
+        <h4 style="font-family:'Cormorant Garamond',serif;font-weight:400;font-size:1.1rem;margin-bottom:0.75rem;color:var(--terra)">Avoid</h4>
+        <ul style="font-size:13px;color:var(--muted);line-height:1.9;margin-left:1rem">
+          <li>Generic batik prints or tourist-facing craft</li>
+          <li>Stock hotel furniture packages</li>
+          <li>Chrome fixtures of any kind</li>
+          <li>Polished marble (reads as Dubai, not Galle)</li>
+          <li>White LED lighting anywhere in guest areas</li>
+          <li>Downlights without warm gels</li>
+          <li>Bare concrete without texture or warmth</li>
+          <li>Any material that looks expensive but isn't local</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRIORITY ACTION PLAN -->
+<section style="padding:3rem 1.5rem;background:var(--sand-light)">
+  <div style="max-width:1100px;margin:0 auto">
+    <p class="section-title" style="font-family:'Cormorant Garamond',serif;font-weight:300;font-size:clamp(1.6rem,3vw,2.2rem);color:var(--ink)">Priority action plan</p>
+    <div style="width:40px;height:1px;background:var(--brass);margin:0.75rem 0 0.5rem"></div>
+    <p style="color:var(--muted);font-size:0.9rem;margin-bottom:1.5rem">What must happen, in what order, before a single column is poured.</p>
+    <div style="display:flex;gap:1rem;margin-bottom:1.5rem;flex-wrap:wrap">
+      <div style="display:flex;align-items:center;gap:6px;font-size:12px;color:var(--muted)"><div style="width:10px;height:10px;background:var(--terra);border-radius:1px"></div>Critical — blocks construction</div>
+      <div style="display:flex;align-items:center;gap:6px;font-size:12px;color:var(--muted)"><div style="width:10px;height:10px;background:var(--brass);border-radius:1px"></div>Major — affects commercial outcome</div>
+      <div style="display:flex;align-items:center;gap:6px;font-size:12px;color:var(--muted)"><div style="width:10px;height:10px;background:var(--teal);border-radius:1px"></div>High value — significant upgrade</div>
+    </div>
+    <div class="action-list">
+      <div class="action-item a-crit">
+        <div class="action-num">01</div>
+        <div class="action-body">
+          <h4>Resolve the 2nd floor room count error</h4>
+          <p>19 rooms on 693 m² produces ~25–28 m² net rooms — below boutique standard. This is almost certainly a drafting error. Confirm with the architect this week before any further design work proceeds on this floor.</p>
+          <div class="action-timing">Do this week</div>
+        </div>
+      </div>
+      <div class="action-item a-crit">
+        <div class="action-num">02</div>
+        <div class="action-body">
+          <h4>Commission a site survey and solar/wind study</h4>
+          <p>Without knowing which direction the building faces and how the southwest monsoon hits the facade, no decisions about pool placement, balcony shading, view corridors, or natural ventilation can be made correctly. Every downstream design decision depends on this.</p>
+          <div class="action-timing">Before design development begins</div>
+        </div>
+      </div>
+      <div class="action-item a-crit">
+        <div class="action-num">03</div>
+        <div class="action-body">
+          <h4>Engage a fire consultant</h4>
+          <p>A hotel at +24,300mm requires fire lobby, pressurised staircases, and refuge floors under NBC 2021. These will consume floor area on every level. Cannot be retrofitted. Must be resolved before structural design is locked.</p>
+          <div class="action-timing">Before structural design</div>
+        </div>
+      </div>
+      <div class="action-item a-crit">
+        <div class="action-num">04</div>
+        <div class="action-body">
+          <h4>Add balconies to all guest room floors</h4>
+          <p>A 1,200mm cantilever balcony on every room costs almost nothing to add at structural design stage. It cannot be added after concrete is poured. Without balconies, this hotel cannot compete with any boutique property in the Southern Province. This is not optional for the target market.</p>
+          <div class="action-timing">Before structural lock-in</div>
+        </div>
+      </div>
+      <div class="action-item a-major">
+        <div class="action-num">05</div>
+        <div class="action-body">
+          <h4>Commission a full design development package</h4>
+          <p>The current drawings are a zoning application. Before construction documents can be prepared, the project needs: a room typology brief with minimum net areas, an arrival sequence design, a facade concept with overhangs and balcony design, an F&amp;B concept, an interior design direction, and a landscape brief. This is the most important investment the owner can make before construction begins.</p>
+          <div class="action-timing">Before construction documents</div>
+        </div>
+      </div>
+      <div class="action-item a-major">
+        <div class="action-num">06</div>
+        <div class="action-body">
+          <h4>Convert the mezzanine to spa or bar gallery</h4>
+          <p>375 m² of admin at the building's most visible internal level is the single largest commercial waste. Retain one manager's office. Convert the rest to either a 3-room boutique spa (highest commercial value) or a gallery bar above a double-height lobby (highest design value).</p>
+          <div class="action-timing">Design decision — resolve at design development stage</div>
+        </div>
+      </div>
+      <div class="action-item a-major">
+        <div class="action-num">07</div>
+        <div class="action-body">
+          <h4>Redesign the rooftop as the hotel's signature space</h4>
+          <p>Reduce 4 rooftop rooms to 2 screened villas with private gardens and plunge pools. The remaining 600+ m² becomes a rooftop bar, sunset dining terrace (12 covers, reservation-only), yoga lawn, and cabana zone. This level alone can generate 30–40% of non-room revenue and 80% of the hotel's social media content.</p>
+          <div class="action-timing">Design development phase</div>
+        </div>
+      </div>
+      <div class="action-item a-nice">
+        <div class="action-num">08</div>
+        <div class="action-body">
+          <h4>Explore a central courtyard if structurally possible</h4>
+          <p>Opening a void from ground to 3rd floor through the building's centre would provide natural light to inner rooms, dramatically improve cross-ventilation, and create the hotel's most memorable architectural moment — a vertical garden visible from every circulation level. This is the highest-impact single architectural intervention available.</p>
+          <div class="action-timing">Evaluate at design development stage</div>
+        </div>
+      </div>
+      <div class="action-item a-nice">
+        <div class="action-num">09</div>
+        <div class="action-body">
+          <h4>Specify solar PV, rainwater harvesting, and passive cooling</h4>
+          <p>Unawatuna receives 2,400mm+ annual rainfall and abundant solar resource. A properly sized solar array on the rooftop motor room zone can offset 40–60% of electricity demand. Rainwater harvesting can supply 100% of toilet flushing and garden irrigation. Deep overhangs (1,200mm minimum) on rain-exposed facades are both functional and aesthetic.</p>
+          <div class="action-timing">MEP design phase</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p><strong>Unawatuna Boutique Hotel</strong> &mdash; No. 18/6 Paraduwawatta, Galle &mdash; Blueprint Review &amp; Concept Development</p>
+  <p style="margin-top:0.5rem">Prepared for project owner review &bull; Confidential &bull; Based on Preliminary Planning Clearance drawings dated 2017-12-17</p>
+</footer>
+
+</div>
+
+<!-- ============================
+     FULL ANALYSIS SECTIONS
+     ============================ -->
+
+<div id="sec-analysis" style="background:var(--sand-light)">
+<div class="an-section">
+  <p class="anchor-label" style="font-size:9px;letter-spacing:0.12em;text-transform:uppercase;color:var(--brass);margin-bottom:0.3rem">Full architectural review</p>
+  <h2>Executive summary</h2>
+  <div class="brass-rule"></div>
+  <p>This is a <strong>commercially incomplete brief packaged as a completed design.</strong> The bones are there — a multi-storey resort hotel in Unawatuna with basement-to-rooftop programming, a reasonable room count, basic F&amp;B and back-of-house, two pools, and three lifts. But the drawing set is at Preliminary Planning Clearance stage, which means what you are looking at is a zoning application, not a buildable boutique hotel concept.</p>
+  <p>The raw numbers are workable: approximately <strong>42 guest rooms</strong> across six levels plus a rooftop of 805 m², a ground-floor restaurant and coffee bar, a basement car park, and two pool levels. But the design currently has <strong>zero design intent</strong> — no concept, no spatial hierarchy, no arrival sequence, no indoor-outdoor strategy, no view logic, no brand architecture. Every floor is an efficient grid of identically-labelled "ROOM" boxes. Every corridor is a straight slot.</p>
+  <p>At current design trajectory, this becomes a <strong>mid-range three-star resort hotel</strong> competing on price. With deliberate design intervention before construction documents are prepared, this site and this program could become <strong>one of Sri Lanka's most photographed boutique hotels.</strong> The difference between those two outcomes is almost entirely in what happens in the next six months of design development — before a single column is poured.</p>
+
+  <div class="score-band">
+    <div class="score-tile"><div class="s-num c-amber">4.5<span style="font-size:14px">/10</span></div><div class="s-lbl">Design readiness</div><div class="s-note">Preliminary stage only</div></div>
+    <div class="score-tile"><div class="s-num c-amber">5/10</div><div class="s-lbl">Commercial viability</div><div class="s-note">Strong site, weak program</div></div>
+    <div class="score-tile"><div class="s-num c-red">3/10</div><div class="s-lbl">Guest experience</div><div class="s-note">No spatial narrative</div></div>
+    <div class="score-tile"><div class="s-num c-green">8/10</div><div class="s-lbl">Potential</div><div class="s-note">Site + height = real asset</div></div>
+  </div>
+</div>
+</div>
+
+<div class="page-sep"></div>
+
+<div id="sec-strengths" style="background:white">
+<div class="an-section">
+  <h2>Major strengths</h2>
+  <div class="brass-rule"></div>
+  <div class="str-grid">
+    <div class="str-card pos"><h5>Structural logic is sound</h5><p>The 4,000mm structural grid is efficient, flexible, and well-suited to concrete-frame construction in Sri Lanka. Spans are manageable and the grid gives viable room widths.</p></div>
+    <div class="str-card pos"><h5>Vertical program is ambitious</h5><p>Basement-to-rooftop activation across eight levels gives the hotel multiple revenue layers. Most competing Unawatuna properties are 2–3 floors. This building can do things they cannot.</p></div>
+    <div class="str-card pos"><h5>Pool placement at elevation</h5><p>A pool at +16,300mm and another at +24,300mm creates elevation drama and potential for spectacular views. In Unawatuna this elevation should see the ocean horizon — a premium asset.</p></div>
+    <div class="str-card pos"><h5>Three lifts for 42 rooms</h5><p>Operationally generous. Good for housekeeping trolleys, luggage, and accessibility. Most boutique hotels this size have one lift. Three gives flexibility to designate one as service-only.</p></div>
+    <div class="str-card pos"><h5>Basement MEP properly located</h5><p>Generator, transformer, pump room, and sump tanks are all correctly basement-located and segregated from guest areas. The MEP thinking is sound even if unspecified.</p></div>
+    <div class="str-card pos"><h5>Pond feature intent present</h5><p>A water feature at lobby level is a strong design instinct — the sound and reflection of water is a classic Bawa-influenced gesture. The intent exists even if the design does not.</p></div>
+  </div>
+
+  <h2 style="margin-top:2rem">Major weaknesses</h2>
+  <div class="brass-rule"></div>
+  <div class="str-grid">
+    <div class="str-card neg"><h5>Zero design concept</h5><p>Every room is labelled "ROOM." No differentiation between standard, deluxe, suite, or honeymoon. No typological variety = no rate variation = no boutique positioning.</p></div>
+    <div class="str-card neg"><h5>Arrival sequence undefined</h5><p>No journey from street to lobby. A guest arriving from the Galle Road currently walks directly into a functional corridor. The most valuable moment in a boutique hotel is entirely absent.</p></div>
+    <div class="str-card neg"><h5>2nd floor room count error</h5><p>19 rooms on 693 m² produces 25–28 m² gross per room — dangerously small. Almost certainly a drafting error but must be confirmed before any further work proceeds.</p></div>
+    <div class="str-card neg"><h5>No balconies shown anywhere</h5><p>A tropical boutique hotel without balconies cannot compete. The most frequent guest complaint in Sri Lankan beach hotels. Must be added before structural design is locked.</p></div>
+    <div class="str-card neg"><h5>Mezzanine is commercial deadweight</h5><p>375 m² of admin at the building's most visible internal level. This floor should be a spa, a bar gallery, or premium suites — not an accountant's office.</p></div>
+    <div class="str-card neg"><h5>Rooftop is entirely undesigned</h5><p>805 m² at the top of the building with two pools and no bar, no dining, no lounge, no yoga, no social experience. The hotel's greatest asset is its least designed space.</p></div>
+  </div>
+</div>
+</div>
+
+<div class="page-sep"></div>
+
+<div id="sec-gaps" style="background:var(--sand-light)">
+<div class="an-section">
+  <h2>Critical gaps — by severity</h2>
+  <div class="brass-rule"></div>
+  <p style="margin-bottom:1.25rem">Every gap below must be addressed before construction begins. The cost of adding a balcony at design stage is negligible. The cost of adding it after concrete is poured is prohibitive or impossible.</p>
+
+  <div class="gap-card"><div class="gap-sev crit"></div><div class="gap-inner"><h5>2nd floor room count is mathematically impossible at boutique standard</h5><p>19 rooms in 693 m² = ~25–28 m² gross per room. No boutique hotel can sell rooms this size at a premium rate. This is almost certainly a drafting error but must be confirmed with the architect before any further work proceeds on this floor.</p><div class="gap-fix"><strong>Fix:</strong> Obtain clarification from architect this week. If intentional, 2nd floor needs full redesign to maximum 9–10 rooms.</div></div></div>
+
+  <div class="gap-card"><div class="gap-sev crit"></div><div class="gap-inner"><h5>Zero design concept — the hotel has no identity</h5><p>Every room is a rectangle. There is no arrival sequence, no view strategy, no indoor-outdoor logic, no material direction, no spatial hierarchy. A concrete frame with room labels is a building, not a hotel.</p><div class="gap-fix"><strong>Fix:</strong> Commission a full design development package before construction documents. Must include: concept brief, room typology, arrival sequence, facade design, F&amp;B concept.</div></div></div>
+
+  <div class="gap-card"><div class="gap-sev crit"></div><div class="gap-inner"><h5>No balconies on any guest room floor</h5><p>The single most common guest complaint in Sri Lankan beach hotels is lack of outdoor connection. The 4,000mm structural bay accommodates a 1,200mm cantilever without structural penalty. Must be resolved before structural construction begins.</p><div class="gap-fix"><strong>Fix:</strong> Add 1,200mm minimum cantilever balconies to all rooms on floors 1–4. Stagger alternate levels for privacy. Non-negotiable for boutique positioning.</div></div></div>
+
+  <div class="gap-card"><div class="gap-sev crit"></div><div class="gap-inner"><h5>No fire egress strategy visible</h5><p>The building reaches +24,300mm with two staircases shown but no fire lobby, no pressurisation annotation, no refuge floor, no firefighting access. Sri Lankan NBC 2021 requirements for a hotel of this height will significantly affect usable floor area on every level.</p><div class="gap-fix"><strong>Fix:</strong> Engage a fire consultant immediately. Fire egress will affect usable floor area on every level. Build this into the design before the structural system is locked.</div></div></div>
+
+  <div class="gap-card"><div class="gap-sev maj"></div><div class="gap-inner"><h5>Mezzanine is 375 m² of back-office at the building's most visible internal level</h5><p>The mezzanine sits above the lobby and restaurant, overlooking both. It should be one of the most desirable spaces in the building. Dedicating it entirely to admin, accounts, and back-office loses the drama of a double-height public space.</p><div class="gap-fix"><strong>Fix:</strong> Convert to spa (3 treatment rooms) or gallery bar above double-height lobby. Keep 1 manager's office maximum.</div></div></div>
+
+  <div class="gap-card"><div class="gap-sev maj"></div><div class="gap-inner"><h5>Rooftop has 4 guest rooms in direct conflict with planned public activation</h5><p>4 guest rooms adjacent to a rooftop bar and dining operation will create noise complaints and privacy violations from night one. The hotel cannot run a successful rooftop bar and guarantee quiet to rooftop room guests simultaneously.</p><div class="gap-fix"><strong>Fix:</strong> Reduce to 2 rooftop villas with screened private garden buffers. Public activation takes the remaining 600+ m².</div></div></div>
+
+  <div class="gap-card"><div class="gap-sev maj"></div><div class="gap-inner"><h5>No site plan, solar analysis, or orientation data</h5><p>Every decision about pool placement, view corridors, balcony shading, facade design, and natural ventilation depends on solar orientation and prevailing winds. The southwest monsoon in Unawatuna is extreme (2,400mm+ annual rainfall).</p><div class="gap-fix"><strong>Fix:</strong> Commission site survey and solar/wind study before design development begins.</div></div></div>
+
+  <div class="gap-card"><div class="gap-sev maj"></div><div class="gap-inner"><h5>No spa or wellness — significant revenue and positioning gap</h5><p>Unawatuna draws wellness tourists, honeymooners, and retreat guests. Two pools and no treatment rooms, no steam, no yoga deck. Direct revenue loss and weakens the hotel's ability to compete with better Galle properties.</p><div class="gap-fix"><strong>Fix:</strong> Convert mezzanine to boutique spa. Minimum: 3 treatment rooms, steam room. Can generate LKR 800K–1.5M monthly from in-house guests alone.</div></div></div>
+
+  <div class="gap-card"><div class="gap-sev min-sev"></div><div class="gap-inner"><h5>No linen closets on most guest floors</h5><p>Only 3rd floor has a linen store noted. Every guest floor needs a linen alcove (min. 4 m²) adjacent to the service lift lobby. Without this, housekeeping trolleys travel between basement laundry and every guest floor for each room refresh.</p><div class="gap-fix"><strong>Fix:</strong> Add linen alcove at service lift lobby on every guest floor.</div></div></div>
+</div>
+</div>
+
+<div class="page-sep"></div>
+
+<div id="sec-arch" style="background:white">
+<div class="an-section">
+  <h2>Architectural recommendations</h2>
+  <div class="brass-rule"></div>
+
+  <h3>Arrival sequence</h3>
+  <p>Redesign the approach from street level as a choreographed journey. The approach should <strong>compress</strong> — low ceiling, narrow path, filtered light — before releasing into a double-height lobby with a garden beyond. Geoffrey Bawa understood this instinctively at the Lighthouse Hotel and Kandalama: you earn the view. A gated garden approach with a water feature audible before the building is visible. A low, planted gate frames the structure beyond. Staff meet the car on arrival.</p>
+
+  <h3>Convert the mezzanine</h3>
+  <p>The mezzanine at +4,800mm sits above the restaurant and lobby. If the restaurant ceiling is opened to double height on the southern side and the mezzanine becomes a bar gallery above it, you create one of the most photographed F&amp;B spaces in the south coast. <strong>Option A:</strong> boutique spa with 3 treatment rooms (highest commercial value). <strong>Option B:</strong> gallery bar above double-height lobby (highest design value). <strong>Option C:</strong> 4 premium suite-level rooms. Keep 1 manager office maximum.</p>
+
+  <h3>Balconies on every guest room floor</h3>
+  <p>A <strong>1,200mm cantilever balcony</strong> on every room costs almost nothing to add at structural design stage. It cannot be added after concrete is poured. Stagger alternate floors to provide privacy and create a more interesting facade rhythm. At premium tier: 1,800mm full balconies with day beds. At standard tier: 1,200mm Juliet balconies with two chairs.</p>
+
+  <h3>Break the facade grid</h3>
+  <p>The front elevation shows a flat, regular facade — a visual signal of a budget hotel. Introduce projecting elements, set-back balconies, deep overhangs (minimum 1,200mm in a tropical coastal context — rainfall in Unawatuna exceeds 2,400mm annually), and vertical landscaping planes. The building should breathe visually, not present a blank concrete wall to the street.</p>
+
+  <h3>Introduce a courtyard if structurally possible</h3>
+  <p>Opening a void from ground to 3rd floor through the building's centre would provide natural light to inner rooms, dramatically improve cross-ventilation, and create a vertical garden — the hotel's most memorable architectural moment. A fig tree growing through a courtyard atrium is the kind of image that defines a hotel's identity for a decade. This is the single highest-impact architectural intervention available.</p>
+
+  <h3>Redesign the rooftop as hero space</h3>
+  <p>The 805 m² rooftop is the single greatest asset. It needs: a rooftop bar with dedicated service lift from the kitchen, a plunge pool separate from the family pool, a sunset dining terrace (12–16 covers, reservation-only), a lounge zone with daybeds, and a landscaped garden buffer. The rooftop should feel like a private destination — not a pool deck with furniture.</p>
+
+  <h3>Tropical climate principles</h3>
+  <p>Unawatuna receives the southwest monsoon (May–September) with heavy rainfall. The design needs: <strong>minimum 1,200mm overhangs</strong> on all rain-exposed facades, covered walkways between buildings or levels, louvred facades that allow breeze but shed rain, roof garden drainage systems, and rust-resistant materials throughout. None of this is currently shown.</p>
+
+  <h3>Service circulation</h3>
+  <p>Designate one lift as service-only with rear-of-house access on each floor. Add a service corridor wherever guest and staff routes currently cross. A housekeeping trolley in a guest lift is a recurring guest experience issue at hotels that don't plan for this. Add linen alcoves (minimum 4 m²) at every guest floor service lift lobby.</p>
+</div>
+</div>
+
+<div class="page-sep"></div>
+
+<div id="sec-revenue" style="background:var(--sand-light)">
+<div class="an-section">
+  <h2>Revenue opportunities</h2>
+  <div class="brass-rule"></div>
+  <p>The current design is over-weighted toward room revenue. A boutique hotel in this market should target <strong>35–45% non-room revenue.</strong> The current F&amp;B and amenity program cannot support that.</p>
+
+  <div style="overflow-x:auto">
+  <table class="rate-table">
+    <thead><tr><th>Space</th><th>Current state</th><th>Opportunity</th><th>Est. monthly revenue</th><th>Enabled by</th></tr></thead>
+    <tbody>
+      <tr><td>Rooftop bar</td><td>Not designed</td><td>40 covers, sunset cocktails at LKR 1,500–3,500</td><td>LKR 2–4M</td><td>Rooftop redesign</td></tr>
+      <tr><td>Destination restaurant</td><td>Labelled zone only</td><td>40 covers, non-resident bookings, weekly menu</td><td>LKR 1.5–3M</td><td>Restaurant concept</td></tr>
+      <tr><td>Boutique spa</td><td>Not in program</td><td>3 treatment rooms on mezzanine</td><td>LKR 800K–1.5M</td><td>Mezzanine conversion</td></tr>
+      <tr><td>Pool day passes</td><td>Not possible</td><td>LKR 5–8K/person with poolside credit</td><td>LKR 300–600K</td><td>Pool F&amp;B counter</td></tr>
+      <tr><td>Rooftop villas (×2)</td><td>4 standard rooms</td><td>Private plunge pool + garden</td><td>USD 650–900/night</td><td>Rooftop redesign</td></tr>
+      <tr><td>Honeymoon packages</td><td>No plunge rooms</td><td>+40% premium over standard rate</td><td>High season premium</td><td>Plunge pool rooms</td></tr>
+      <tr><td>Private dining</td><td>Not designed</td><td>Garden table, 10 covers, min. spend</td><td>LKR 25–60K/event</td><td>Restaurant concept</td></tr>
+      <tr><td>Photography sessions</td><td>No photogenic spaces</td><td>Elopements, content shoots</td><td>LKR 30–80K/session</td><td>Design development</td></tr>
+      <tr><td>Yoga / retreats</td><td>No wellness zone</td><td>Rooftop deck, group packages</td><td>LKR 15–25K/session</td><td>Rooftop yoga deck</td></tr>
+    </tbody>
+  </table>
+  </div>
+</div>
+</div>
+
+<div class="page-sep"></div>
+
+<div id="sec-sust" style="background:white">
+<div class="an-section">
+  <h2>Sustainability recommendations</h2>
+  <div class="brass-rule"></div>
+  <p>Practical upgrades suitable for a coastal Sri Lankan property. Separated by implementation priority.</p>
+  <div class="sust-grid">
+    <div class="sust-card must">
+      <h5>Must-have</h5>
+      <ul>
+        <li>Solar PV array on rooftop — offset 40–60% of electricity demand</li>
+        <li>Rainwater harvesting from all roof areas — size for 50,000L+ cistern</li>
+        <li>Deep overhangs minimum 1,200mm on rain-exposed facades</li>
+        <li>Natural ventilation on all guest corridors — no air conditioning needed</li>
+        <li>Local materials: lime-washed granite, pol-aththa timber, Kadawatha brick</li>
+      </ul>
+    </div>
+    <div class="sust-card nice">
+      <h5>Nice-to-have</h5>
+      <ul>
+        <li>Greywater recycling for pool top-up and garden irrigation</li>
+        <li>Heat-pump hot water system (3–4× efficiency over electric element)</li>
+        <li>Living wall on southern facade — passive cooling + visual identity</li>
+        <li>Low-VOC paints throughout — humidity and salt degrade standard finishes rapidly</li>
+        <li>Composting system for F&amp;B organic waste</li>
+      </ul>
+    </div>
+    <div class="sust-card lux">
+      <h5>Luxury differentiator</h5>
+      <ul>
+        <li>Rooftop organic herb garden supplying restaurant and spa</li>
+        <li>Biophilic room design — live plants in every bathroom, moss walls in corridors</li>
+        <li>Carbon footprint report at checkout — valued by European traveller segment</li>
+        <li>Fig tree growing through courtyard atrium — ecological and iconic</li>
+        <li>Beehive on rooftop — honey for the restaurant, pollinator story for guests</li>
+      </ul>
+    </div>
+  </div>
+</div>
+</div>
+
+<div class="page-sep"></div>
+
+<div id="sec-concept" style="background:var(--sand-light)">
+<div class="an-section">
+  <h2>Final upgraded concept</h2>
+  <div class="brass-rule"></div>
+
+  <div class="concept-box">
+    <div class="concept-name">Vela</div>
+    <div class="concept-tag">From the Portuguese: "sail" — referencing Galle's maritime history, the shape of a dhow sail, lightness, and coastal elevation</div>
+    <div class="concept-grid">
+      <div><div class="ci-label">Brand idea</div><div class="ci-value">A considered small hotel in the south, where every room catches the light differently and every meal starts at the morning market.</div></div>
+      <div><div class="ci-label">Design philosophy</div><div class="ci-value">Bawa without the nostalgia. Sri Lankan materiality without the clichés. Indoor-outdoor living taken seriously — shade, water, breeze, and a framed view are the building's primary amenities.</div></div>
+      <div><div class="ci-label">Guest promise</div><div class="ci-value">You will slow down by the second day and not want to leave by the fourth. The staff will know your name. The food will surprise you. The pool will be ready at sunrise.</div></div>
+      <div><div class="ci-label">Marketing hook</div><div class="ci-value">"Sri Lanka's most considered small hotel." Positioned on design, food, and stillness — not infinity pools and butler service.</div></div>
+      <div><div class="ci-label">What guests post</div><div class="ci-value">The rooftop pool at golden hour. Breakfast tray on the balcony. The courtyard atrium looking up. The restaurant table with the open kitchen behind it. The stairs with the art.</div></div>
+      <div><div class="ci-label">Revenue model</div><div class="ci-value">60% room revenue at 72% occupancy · 25% F&amp;B (restaurant, rooftop bar, in-room dining) · 10% spa and wellness · 5% experiences and packages</div></div>
+    </div>
+  </div>
+
+  <h3>Ideal room mix</h3>
+  <div style="overflow-x:auto">
+  <table class="rate-table">
+    <thead><tr><th>Type</th><th>Count</th><th>Net area</th><th>Location</th><th>Rate (USD/night)</th></tr></thead>
+    <tbody>
+      <tr><td>Compact standard</td><td>14</td><td>28 m²</td><td>Floors 1–2</td><td>120–160</td></tr>
+      <tr><td>Standard king</td><td>12</td><td>35 m²</td><td>Floors 1–2</td><td>180–240</td></tr>
+      <tr><td>Pool terrace room</td><td>6</td><td>35 m²</td><td>Floor 3</td><td>260–320</td></tr>
+      <tr><td>Garden suite</td><td>4</td><td>60 m²</td><td>Floor 4</td><td>380–480</td></tr>
+      <tr><td>Rooftop villa</td><td>2</td><td>90 m²</td><td>Rooftop</td><td>650–900</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <div class="verdict-pair">
+    <div class="vc vc-bad">
+      <h4>Built as currently drawn</h4>
+      <p>3-star resort hotel. USD 60–100/night. No balconies, no spa, no rooftop activation, no design identity. Price competition with dozens of similar properties. Estimated annual revenue at 65% occupancy: LKR 60–80M.</p>
+    </div>
+    <div class="vc vc-good">
+      <h4>With full design development</h4>
+      <p>Competitive southern boutique hotel. USD 120–900/night across tiers. Rooftop bar, destination restaurant, boutique spa, pool terrace rooms, rooftop villas. Estimated annual revenue at 72% occupancy: LKR 180–250M.</p>
+    </div>
+  </div>
+</div>
+</div>
+
+
+<!-- ============================
+     REALISTIC MOCKUPS
+     ============================ -->
+
+<div id="sec-mockups" class="mockup-section">
+<div style="max-width:960px;margin:0 auto">
+  <p style="font-size:9px;letter-spacing:0.12em;text-transform:uppercase;color:var(--brass);margin-bottom:0.3rem">Concept visualisation</p>
+  <h2 style="font-family:'Cormorant Garamond',serif;font-size:clamp(1.7rem,3vw,2.2rem);font-weight:300;color:var(--sand);margin-bottom:0.2rem">Realistic mockups</h2>
+  <div style="width:36px;height:1px;background:var(--brass);margin:0.5rem 0 0.75rem"></div>
+  <p style="font-size:13px;color:rgba(232,223,208,0.55);margin-bottom:1.25rem">Proposed design intent for the hotel's two signature spaces. These do not exist in the current blueprint — they represent what the design development phase must deliver.</p>
+
+  <div class="mockup-tabs">
+    <button class="mockup-tab active" onclick="switchMockup('room',this)">Premium king room</button>
+    <button class="mockup-tab" onclick="switchMockup('rooftop',this)">Rooftop terrace</button>
+  </div>
+
+  <div id="mockup-room" class="mockup-panel active">
+    <div class="mockup-wrap">
+      <svg viewBox="0 0 900 550" width="100%" xmlns="http://www.w3.org/2000/svg" style="display:block;background:#1A1208">
+  <defs>
+    <linearGradient id="rm-ceiling" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#2A1E08"/><stop offset="100%" stop-color="#1A1208"/></linearGradient>
+    <linearGradient id="rm-wallback" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#C4A87A"/><stop offset="100%" stop-color="#8C7248"/></linearGradient>
+    <linearGradient id="rm-wallleft" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#A8905C"/><stop offset="100%" stop-color="#6B5830"/></linearGradient>
+    <linearGradient id="rm-floor" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#C4B49A"/><stop offset="100%" stop-color="#A89878"/></linearGradient>
+    <linearGradient id="rm-timber" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#7A5228"/><stop offset="100%" stop-color="#5A3C1C"/></linearGradient>
+    <linearGradient id="rm-linens" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#F4EEE4"/><stop offset="100%" stop-color="#DDD4C4"/></linearGradient>
+    <linearGradient id="rm-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#6BA8C8"/><stop offset="100%" stop-color="#A8C8D8"/></linearGradient>
+    <linearGradient id="rm-glow" x1="0.5" y1="0" x2="0.5" y2="1"><stop offset="0%" stop-color="#F4D080" stop-opacity="0.9"/><stop offset="100%" stop-color="#C49040" stop-opacity="0.05"/></linearGradient>
+    <linearGradient id="rm-terrazzo" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#C4B49A"/><stop offset="100%" stop-color="#A89878"/></linearGradient>
+  </defs>
+  <!-- ceiling -->
+  <polygon points="100,30 800,30 750,115 150,115" fill="url(#rm-ceiling)"/>
+  <!-- timber beams -->
+  <polygon points="248,30 288,30 238,115 198,115" fill="#2A1808" opacity="0.75"/>
+  <polygon points="252,30 268,30 218,115 202,115" fill="#4A3018" opacity="0.4"/>
+  <polygon points="428,30 468,30 418,115 378,115" fill="#2A1808" opacity="0.75"/>
+  <polygon points="432,30 448,30 398,115 382,115" fill="#4A3018" opacity="0.4"/>
+  <polygon points="608,30 648,30 598,115 558,115" fill="#2A1808" opacity="0.75"/>
+  <polygon points="612,30 628,30 578,115 562,115" fill="#4A3018" opacity="0.4"/>
+  <!-- back wall limewash -->
+  <polygon points="150,115 750,115 750,375 150,375" fill="url(#rm-wallback)"/>
+  <line x1="150" y1="198" x2="750" y2="198" stroke="#B8976A" stroke-width="0.3" opacity="0.25"/>
+  <line x1="150" y1="278" x2="750" y2="278" stroke="#B8976A" stroke-width="0.3" opacity="0.25"/>
+  <!-- left wall -->
+  <polygon points="100,30 150,115 150,375 150,495 100,495" fill="url(#rm-wallleft)" opacity="0.85"/>
+  <!-- floor terrazzo -->
+  <polygon points="150,375 750,375 800,495 100,495" fill="url(#rm-terrazzo)"/>
+  <ellipse cx="280" cy="425" rx="8" ry="3" fill="#8A7A5A" opacity="0.28" transform="rotate(-20 280 425)"/>
+  <ellipse cx="450" cy="455" rx="6" ry="2" fill="#8A7A5A" opacity="0.22" transform="rotate(15 450 455)"/>
+  <ellipse cx="620" cy="415" rx="9" ry="3" fill="#8A7A5A" opacity="0.18" transform="rotate(-35 620 415)"/>
+  <ellipse cx="355" cy="475" rx="5" ry="2" fill="#8A7A5A" opacity="0.28" transform="rotate(40 355 475)"/>
+  <!-- balcony opening -->
+  <polygon points="548,120 748,120 748,370 548,370" fill="url(#rm-sky)" opacity="0.88"/>
+  <!-- louvres -->
+  <line x1="548" y1="148" x2="748" y2="138" stroke="#4A8A9A" stroke-width="2.5" opacity="0.55"/>
+  <line x1="548" y1="178" x2="748" y2="168" stroke="#4A8A9A" stroke-width="2.5" opacity="0.55"/>
+  <line x1="548" y1="208" x2="748" y2="198" stroke="#4A8A9A" stroke-width="2.5" opacity="0.55"/>
+  <line x1="548" y1="238" x2="748" y2="228" stroke="#4A8A9A" stroke-width="2.5" opacity="0.55"/>
+  <line x1="548" y1="268" x2="748" y2="258" stroke="#4A8A9A" stroke-width="2.5" opacity="0.55"/>
+  <line x1="548" y1="298" x2="748" y2="288" stroke="#4A8A9A" stroke-width="2.5" opacity="0.55"/>
+  <line x1="548" y1="328" x2="748" y2="318" stroke="#4A8A9A" stroke-width="2.5" opacity="0.55"/>
+  <line x1="548" y1="358" x2="748" y2="348" stroke="#4A8A9A" stroke-width="2.5" opacity="0.55"/>
+  <rect x="546" y="119" width="5" height="252" fill="#4A2E10"/>
+  <rect x="745" y="119" width="5" height="252" fill="#4A2E10"/>
+  <!-- foliage outside -->
+  <ellipse cx="718" cy="175" rx="42" ry="58" fill="#2A5A2A" opacity="0.55"/>
+  <ellipse cx="758" cy="205" rx="32" ry="48" fill="#1E4A1E" opacity="0.48"/>
+  <ellipse cx="688" cy="150" rx="26" ry="36" fill="#3A6A3A" opacity="0.52"/>
+  <!-- wardrobe -->
+  <rect x="148" y="148" width="72" height="185" fill="url(#rm-timber)" rx="2"/>
+  <rect x="148" y="148" width="72" height="14" fill="#4A2E10"/>
+  <line x1="184" y1="162" x2="184" y2="333" stroke="#3A2010" stroke-width="2"/>
+  <rect x="179" y="238" width="10" height="5" fill="#B8976A" rx="2"/>
+  <rect x="179" y="250" width="10" height="5" fill="#B8976A" rx="2"/>
+  <text x="184" y="142" font-size="9" fill="#B8976A" font-family="Inter" text-anchor="middle" opacity="0.8">Wardrobe</text>
+  <!-- bed platform -->
+  <rect x="225" y="268" width="296" height="22" fill="#4A2E10" rx="2"/>
+  <polygon points="225,268 521,268 541,290 205,290" fill="#3A2010"/>
+  <rect x="223" y="192" width="298" height="80" fill="#4A2E10" rx="3"/>
+  <!-- mattress -->
+  <rect x="225" y="178" width="294" height="92" fill="url(#rm-linens)" rx="4"/>
+  <!-- pillows -->
+  <rect x="243" y="183" width="87" height="46" fill="#F8F4EE" rx="6" opacity="0.96"/>
+  <rect x="245" y="185" width="83" height="42" fill="#F0EAE0" rx="5" opacity="0.75"/>
+  <rect x="387" y="183" width="87" height="46" fill="#F8F4EE" rx="6" opacity="0.96"/>
+  <rect x="389" y="185" width="83" height="42" fill="#F0EAE0" rx="5" opacity="0.75"/>
+  <!-- duvet -->
+  <rect x="225" y="230" width="294" height="38" fill="#EDE6DA" rx="2" opacity="0.88"/>
+  <line x1="225" y1="246" x2="519" y2="246" stroke="#D8D0C4" stroke-width="0.5" opacity="0.6"/>
+  <!-- headboard carved timber -->
+  <rect x="216" y="148" width="314" height="56" fill="url(#rm-timber)" rx="3"/>
+  <rect x="221" y="153" width="304" height="46" fill="#3A2010" rx="2"/>
+  <line x1="258" y1="158" x2="258" y2="194" stroke="#5A3A18" stroke-width="1.2" opacity="0.55"/>
+  <line x1="370" y1="158" x2="370" y2="194" stroke="#5A3A18" stroke-width="1.2" opacity="0.55"/>
+  <line x1="482" y1="158" x2="482" y2="194" stroke="#5A3A18" stroke-width="1.2" opacity="0.55"/>
+  <!-- side table left -->
+  <rect x="172" y="240" width="50" height="52" fill="#4A2E10" rx="2"/>
+  <rect x="174" y="238" width="46" height="7" fill="#6A4A28"/>
+  <!-- lamp left -->
+  <polygon points="186,198 206,198 201,240 191,240" fill="#C4A84A" opacity="0.65"/>
+  <ellipse cx="196" cy="196" rx="17" ry="6" fill="#E8D080" opacity="0.92"/>
+  <rect x="192" y="196" width="8" height="3" fill="#B8976A"/>
+  <ellipse cx="196" cy="204" rx="38" ry="22" fill="url(#rm-glow)" opacity="0.32"/>
+  <!-- side table right -->
+  <rect x="521" y="240" width="50" height="52" fill="#4A2E10" rx="2"/>
+  <rect x="523" y="238" width="46" height="7" fill="#6A4A28"/>
+  <!-- lamp right -->
+  <polygon points="533,198 553,198 548,240 538,240" fill="#C4A84A" opacity="0.65"/>
+  <ellipse cx="543" cy="196" rx="17" ry="6" fill="#E8D080" opacity="0.92"/>
+  <rect x="539" y="196" width="8" height="3" fill="#B8976A"/>
+  <ellipse cx="543" cy="204" rx="38" ry="22" fill="url(#rm-glow)" opacity="0.32"/>
+  <!-- rug -->
+  <ellipse cx="372" cy="380" rx="125" ry="38" fill="#8A5A3A" opacity="0.38"/>
+  <ellipse cx="372" cy="380" rx="108" ry="30" fill="#7A4A2A" opacity="0.18"/>
+  <!-- rattan lounge chair -->
+  <polygon points="612,325 685,325 700,375 597,375" fill="#7A5A2A" opacity="0.82" rx="4"/>
+  <rect x="602" y="274" width="84" height="56" fill="#6A4A1E" rx="3" opacity="0.9"/>
+  <rect x="605" y="278" width="78" height="48" fill="#C4A870" rx="2" opacity="0.55"/>
+  <rect x="609" y="292" width="70" height="34" fill="#C4A870" rx="4" opacity="0.82"/>
+  <!-- small side table -->
+  <ellipse cx="694" cy="350" rx="22" ry="9" fill="#4A2E10"/>
+  <rect x="686" y="322" width="16" height="28" fill="#5A3C1C" opacity="0.8"/>
+  <!-- art piece wall -->
+  <rect x="318" y="126" width="102" height="72" fill="#1E1008" stroke="#B8976A" stroke-width="1.5" rx="1"/>
+  <rect x="322" y="130" width="94" height="64" fill="#140C06"/>
+  <ellipse cx="369" cy="162" rx="29" ry="21" fill="#7A5028" opacity="0.58"/>
+  <ellipse cx="360" cy="156" rx="16" ry="12" fill="#C4A84A" opacity="0.48"/>
+  <path d="M348 149 Q374 142 395 159 Q384 175 358 173 Z" fill="#3D7A7A" opacity="0.48"/>
+  <!-- pendant ceiling light -->
+  <line x1="450" y1="30" x2="450" y2="97" stroke="#B8976A" stroke-width="1.8" opacity="0.8"/>
+  <ellipse cx="450" cy="105" rx="23" ry="10" fill="#C4A84A" opacity="0.9"/>
+  <rect x="434" y="97" width="32" height="18" fill="#A88830" rx="1" opacity="0.82"/>
+  <ellipse cx="450" cy="116" rx="42" ry="16" fill="url(#rm-glow)" opacity="0.48"/>
+  <!-- floor lamp -->
+  <rect x="690" y="244" width="5" height="82" fill="#B8976A"/>
+  <ellipse cx="692" cy="242" rx="19" ry="8" fill="#E8D080" opacity="0.8"/>
+  <ellipse cx="692" cy="252" rx="30" ry="13" fill="url(#rm-glow)" opacity="0.38"/>
+  <!-- throw on bed -->
+  <path d="M345 270 Q377 263 420 270 Q432 280 416 285 Q378 280 342 285 Z" fill="#C4603C" opacity="0.65"/>
+  <!-- caption -->
+  <text x="375" y="543" font-size="11" fill="#B8976A" font-family="Inter" text-anchor="middle" font-weight="500">Premium King Room — 35–48 m² net — Proposed design with balcony</text>
+  <text x="375" y="528" font-size="10" fill="rgba(184,151,106,0.45)" font-family="Inter" text-anchor="middle">Carved timber headboard · Polished terrazzo · Limewash walls · Brass fittings · Rattan lounge chair · Pendant light</text>
+</svg>
+    </div>
+    <div class="mockup-caption">
+      <div class="cap-item"><div class="cap-label">Ceiling</div><div class="cap-text">Exposed pol-aththa (coconut timber) beams with whitewashed infill panels. Pendant lamp in hand-spun brass.</div></div>
+      <div class="cap-item"><div class="cap-label">Walls</div><div class="cap-text">Lime-washed local granite in warm sand tone. Subtle horizontal texture from the aggregate.</div></div>
+      <div class="cap-item"><div class="cap-label">Floor</div><div class="cap-text">Polished terrazzo in locally sourced aggregate — warm ochre with grey and white inclusions. No grout lines visible.</div></div>
+      <div class="cap-item"><div class="cap-label">Bed</div><div class="cap-text">Carved jackwood headboard on a raised timber platform. White linen with natural undyed cotton throw in terracotta.</div></div>
+      <div class="cap-item"><div class="cap-label">Balcony</div><div class="cap-text">Full-height teak louvres opening to a 1,800mm private terrace. Day bed with waterproof linen cushion. Planted screen on side walls.</div></div>
+      <div class="cap-item"><div class="cap-label">Lighting</div><div class="cap-label" style="margin-top:2px">2,700K warm throughout</div><div class="cap-text">Pendant above bed, bedside lamps in brass, floor lamp beside lounge chair. No downlights.</div></div>
+      <div class="cap-item"><div class="cap-label">Furniture</div><div class="cap-text">Rattan lounge chair with linen cushion. Carved timber bedside tables. All locally sourced or commissioned.</div></div>
+      <div class="cap-item"><div class="cap-label">Rate</div><div class="cap-text">USD 180–320/night depending on floor and view. This tier across 12–14 rooms is the hotel's primary revenue driver.</div></div>
+    </div>
+  </div>
+
+  <div id="mockup-rooftop" class="mockup-panel">
+    <div class="mockup-wrap">
+      <svg viewBox="0 0 900 560" width="100%" xmlns="http://www.w3.org/2000/svg" style="display:block;background:#0A1825">
+  <defs>
+    <linearGradient id="rt-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FF6A28" stop-opacity="0.95"/><stop offset="30%" stop-color="#FF8E48" stop-opacity="0.75"/><stop offset="60%" stop-color="#FFBB80" stop-opacity="0.5"/><stop offset="100%" stop-color="#1A3050" stop-opacity="0.9"/></linearGradient>
+    <linearGradient id="rt-ocean" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#1A5A8A"/><stop offset="100%" stop-color="#0A2A44"/></linearGradient>
+    <linearGradient id="rt-deck" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#6A4820"/><stop offset="100%" stop-color="#4A2E10"/></linearGradient>
+    <linearGradient id="rt-pool" x1="0" y1="0" x2="0.3" y2="1"><stop offset="0%" stop-color="#4A9AA0"/><stop offset="100%" stop-color="#2A6A70"/></linearGradient>
+    <linearGradient id="rt-glow" x1="0.5" y1="0" x2="0.5" y2="1"><stop offset="0%" stop-color="#F4A040" stop-opacity="0.9"/><stop offset="100%" stop-color="#F4A040" stop-opacity="0"/></linearGradient>
+    <linearGradient id="rt-bar" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#3A2808"/><stop offset="100%" stop-color="#1A1204"/></linearGradient>
+  </defs>
+  <!-- sky sunset -->
+  <rect x="0" y="0" width="900" height="310" fill="url(#rt-sky)"/>
+  <!-- sun -->
+  <circle cx="675" cy="80" r="40" fill="#FFCC44" opacity="0.96"/>
+  <circle cx="675" cy="80" r="52" fill="#FFAA22" opacity="0.28"/>
+  <circle cx="675" cy="80" r="68" fill="#FF8800" opacity="0.13"/>
+  <!-- sun shimmer on ocean -->
+  <polygon points="635,255 715,255 698,315 652,315" fill="#FFCC44" opacity="0.14"/>
+  <!-- ocean -->
+  <rect x="0" y="245" width="900" height="80" fill="url(#rt-ocean)"/>
+  <!-- coastline -->
+  <path d="M0 265 Q150 250 300 260 Q450 250 600 257 Q750 247 900 255 L900 265 L0 265 Z" fill="#0A1825" opacity="0.38"/>
+  <!-- shimmer lines -->
+  <line x1="578" y1="265" x2="778" y2="265" stroke="#FFCC44" stroke-width="1.2" opacity="0.28"/>
+  <line x1="598" y1="274" x2="758" y2="274" stroke="#FFCC44" stroke-width="0.7" opacity="0.18"/>
+  <line x1="558" y1="282" x2="798" y2="282" stroke="#FFCC44" stroke-width="0.5" opacity="0.12"/>
+  <!-- city silhouette -->
+  <rect x="0" y="230" width="78" height="38" fill="#0A1418" opacity="0.58"/>
+  <rect x="88" y="220" width="58" height="48" fill="#0A1418" opacity="0.48"/>
+  <rect x="158" y="225" width="38" height="43" fill="#0A1418" opacity="0.53"/>
+  <rect x="208" y="235" width="52" height="33" fill="#0A1418" opacity="0.48"/>
+  <!-- rooftop deck -->
+  <polygon points="0,308 900,308 900,560 0,560" fill="url(#rt-deck)"/>
+  <!-- deck planks -->
+  <line x1="0" y1="345" x2="900" y2="345" stroke="#7A5228" stroke-width="0.6" opacity="0.38"/>
+  <line x1="0" y1="385" x2="900" y2="385" stroke="#7A5228" stroke-width="0.6" opacity="0.35"/>
+  <line x1="0" y1="425" x2="900" y2="425" stroke="#7A5228" stroke-width="0.6" opacity="0.32"/>
+  <line x1="0" y1="465" x2="900" y2="465" stroke="#7A5228" stroke-width="0.6" opacity="0.28"/>
+  <line x1="0" y1="505" x2="900" y2="505" stroke="#7A5228" stroke-width="0.6" opacity="0.24"/>
+  <!-- POOL infinity edge -->
+  <rect x="88" y="286" width="284" height="104" fill="url(#rt-pool)" rx="4" opacity="0.96"/>
+  <rect x="88" y="284" width="284" height="6" fill="#5ACADA" opacity="0.52"/>
+  <!-- pool light shimmer -->
+  <rect x="90" y="289" width="280" height="99" fill="#3ABACC" opacity="0.09"/>
+  <ellipse cx="178" cy="326" rx="42" ry="9" fill="#7ADAE8" opacity="0.14"/>
+  <ellipse cx="292" cy="342" rx="32" ry="7" fill="#7ADAE8" opacity="0.11"/>
+  <ellipse cx="238" cy="358" rx="52" ry="10" fill="#7ADAE8" opacity="0.09"/>
+  <rect x="86" y="284" width="288" height="5" fill="#4A2E10" opacity="0.82"/>
+  <rect x="86" y="388" width="288" height="5" fill="#4A2E10" opacity="0.82"/>
+  <text x="230" y="342" font-size="11" fill="rgba(255,255,255,0.55)" font-family="Inter" text-anchor="middle">Infinity pool — ocean view</text>
+  <!-- SUNSET BAR -->
+  <rect x="578" y="272" width="285" height="58" fill="url(#rt-bar)" rx="3"/>
+  <rect x="578" y="266" width="285" height="11" fill="#8A7A5A" rx="2"/>
+  <!-- back bar bottles -->
+  <rect x="583" y="244" width="275" height="24" fill="#140E04" rx="1"/>
+  <rect x="590" y="249" width="10" height="17" fill="#2A5A2A" opacity="0.85" rx="1"/>
+  <rect x="605" y="249" width="10" height="17" fill="#4A2010" opacity="0.85" rx="1"/>
+  <rect x="620" y="249" width="10" height="17" fill="#1A3A5A" opacity="0.85" rx="1"/>
+  <rect x="635" y="249" width="10" height="17" fill="#4A1A10" opacity="0.85" rx="1"/>
+  <rect x="650" y="249" width="10" height="17" fill="#2A4A2A" opacity="0.85" rx="1"/>
+  <rect x="665" y="249" width="10" height="17" fill="#5A3010" opacity="0.85" rx="1"/>
+  <rect x="680" y="249" width="10" height="17" fill="#1A4A3A" opacity="0.85" rx="1"/>
+  <rect x="695" y="249" width="10" height="17" fill="#4A2030" opacity="0.85" rx="1"/>
+  <rect x="710" y="249" width="10" height="17" fill="#3A1A08" opacity="0.85" rx="1"/>
+  <rect x="725" y="249" width="10" height="17" fill="#2A5A2A" opacity="0.85" rx="1"/>
+  <rect x="740" y="249" width="10" height="17" fill="#4A2010" opacity="0.85" rx="1"/>
+  <rect x="755" y="249" width="10" height="17" fill="#3A4A1A" opacity="0.85" rx="1"/>
+  <rect x="770" y="249" width="10" height="17" fill="#2A3A5A" opacity="0.85" rx="1"/>
+  <rect x="785" y="249" width="10" height="17" fill="#4A2A18" opacity="0.85" rx="1"/>
+  <rect x="800" y="249" width="10" height="17" fill="#3A5A2A" opacity="0.85" rx="1"/>
+  <rect x="815" y="249" width="10" height="17" fill="#4A1A18" opacity="0.85" rx="1"/>
+  <rect x="830" y="249" width="10" height="17" fill="#1A3A4A" opacity="0.85" rx="1"/>
+  <!-- bar pergola -->
+  <rect x="568" y="235" width="304" height="7" fill="#2E1E08" opacity="0.92" rx="2"/>
+  <line x1="573" y1="235" x2="573" y2="272" stroke="#2E1E08" stroke-width="6" opacity="0.85"/>
+  <line x1="868" y1="235" x2="868" y2="272" stroke="#2E1E08" stroke-width="6" opacity="0.85"/>
+  <!-- bar stools -->
+  <ellipse cx="608" cy="328" rx="14" ry="5" fill="#3A2010"/>
+  <rect x="605" y="328" width="6" height="18" fill="#3A2010" opacity="0.8"/>
+  <ellipse cx="638" cy="328" rx="14" ry="5" fill="#3A2010"/>
+  <rect x="635" y="328" width="6" height="18" fill="#3A2010" opacity="0.8"/>
+  <ellipse cx="668" cy="328" rx="14" ry="5" fill="#3A2010"/>
+  <rect x="665" y="328" width="6" height="18" fill="#3A2010" opacity="0.8"/>
+  <ellipse cx="698" cy="328" rx="14" ry="5" fill="#3A2010"/>
+  <rect x="695" y="328" width="6" height="18" fill="#3A2010" opacity="0.8"/>
+  <ellipse cx="728" cy="328" rx="14" ry="5" fill="#3A2010"/>
+  <rect x="725" y="328" width="6" height="18" fill="#3A2010" opacity="0.8"/>
+  <ellipse cx="758" cy="328" rx="14" ry="5" fill="#3A2010"/>
+  <rect x="755" y="328" width="6" height="18" fill="#3A2010" opacity="0.8"/>
+  <ellipse cx="788" cy="328" rx="14" ry="5" fill="#3A2010"/>
+  <rect x="785" y="328" width="6" height="18" fill="#3A2010" opacity="0.8"/>
+  <ellipse cx="818" cy="328" rx="14" ry="5" fill="#3A2010"/>
+  <rect x="815" y="328" width="6" height="18" fill="#3A2010" opacity="0.8"/>
+  <text x="723" y="295" font-size="11" fill="rgba(255,255,255,0.48)" font-family="Inter" text-anchor="middle">Sunset bar — 20 stools</text>
+  <!-- LOUNGE sofas -->
+  <rect x="0" y="360" width="138" height="56" fill="#4A2E10" rx="6" opacity="0.92"/>
+  <rect x="0" y="360" width="138" height="14" fill="#2E1A08" rx="3" opacity="0.92"/>
+  <rect x="8" y="366" width="36" height="38" fill="#C4A870" rx="4" opacity="0.85"/>
+  <rect x="52" y="366" width="36" height="38" fill="#C4A870" rx="4" opacity="0.85"/>
+  <rect x="96" y="366" width="36" height="38" fill="#C4A870" rx="4" opacity="0.85"/>
+  <!-- coffee table -->
+  <rect x="146" y="378" width="52" height="34" fill="#6A4A28" rx="3" opacity="0.88"/>
+  <!-- candle -->
+  <rect x="169" y="371" width="5" height="8" fill="#F4D080" opacity="0.9"/>
+  <ellipse cx="171.5" cy="371" rx="4.5" ry="2" fill="#F4E060" opacity="0.95"/>
+  <ellipse cx="171.5" cy="373" rx="12" ry="4" fill="url(#rt-glow)" opacity="0.42"/>
+  <!-- second sofa -->
+  <rect x="0" y="432" width="118" height="48" fill="#4A2E10" rx="5" opacity="0.92"/>
+  <rect x="0" y="432" width="118" height="12" fill="#2E1A08" opacity="0.92"/>
+  <rect x="7" y="437" width="30" height="32" fill="#B89860" rx="3" opacity="0.85"/>
+  <rect x="44" y="437" width="30" height="32" fill="#B89860" rx="3" opacity="0.85"/>
+  <rect x="81" y="437" width="30" height="32" fill="#B89860" rx="3" opacity="0.85"/>
+  <!-- tropical planting -->
+  <rect x="468" y="316" width="8" height="62" fill="#1E1004" opacity="0.82"/>
+  <ellipse cx="472" cy="310" rx="37" ry="21" fill="#2A5A2A" opacity="0.68"/>
+  <ellipse cx="450" cy="302" rx="26" ry="13" fill="#3A6A3A" opacity="0.63"/>
+  <ellipse cx="494" cy="305" rx="23" ry="11" fill="#2A5A2A" opacity="0.58"/>
+  <rect x="508" y="326" width="6" height="52" fill="#1E1004" opacity="0.75"/>
+  <ellipse cx="511" cy="320" rx="29" ry="17" fill="#1E4A1E" opacity="0.63"/>
+  <ellipse cx="493" cy="315" rx="21" ry="11" fill="#3A6A3A" opacity="0.58"/>
+  <path d="M533 376 Q543 350 554 361 Q547 377 539 382 Z" fill="#8A3A3A" opacity="0.68"/>
+  <path d="M543 371 Q553 345 564 356 Q557 372 549 377 Z" fill="#C4503A" opacity="0.63"/>
+  <!-- CABANA -->
+  <rect x="198" y="412" width="118" height="72" fill="#2E1E08" rx="4" opacity="0.58"/>
+  <polygon points="193,412 320,412 315,404 198,404" fill="#4A2E10" opacity="0.8"/>
+  <rect x="198" y="412" width="12" height="72" fill="#E8D4A0" opacity="0.68"/>
+  <rect x="304" y="412" width="12" height="72" fill="#E8D4A0" opacity="0.68"/>
+  <rect x="213" y="428" width="90" height="46" fill="#C4A870" rx="3" opacity="0.68"/>
+  <rect x="213" y="428" width="90" height="11" fill="#A88850" opacity="0.8"/>
+  <text x="257" y="500" font-size="9" fill="#B8976A" font-family="Inter" text-anchor="middle">Cabana</text>
+  <!-- DINING TABLE -->
+  <ellipse cx="378" cy="478" rx="57" ry="26" fill="#4A2E10" opacity="0.92"/>
+  <rect x="323" y="464" width="20" height="28" fill="#2E1A08" rx="2" opacity="0.92"/>
+  <rect x="350" y="450" width="20" height="28" fill="#2E1A08" rx="2" opacity="0.92"/>
+  <rect x="404" y="450" width="20" height="28" fill="#2E1A08" rx="2" opacity="0.92"/>
+  <rect x="432" y="464" width="20" height="28" fill="#2E1A08" rx="2" opacity="0.92"/>
+  <circle cx="358" cy="470" r="8" fill="none" stroke="#C4A870" stroke-width="0.8" opacity="0.68"/>
+  <circle cx="400" cy="470" r="8" fill="none" stroke="#C4A870" stroke-width="0.8" opacity="0.68"/>
+  <rect x="375" y="466" width="5" height="8" fill="#F4D080" opacity="0.9"/>
+  <ellipse cx="377.5" cy="466" rx="4.5" ry="2" fill="#F4E060"/>
+  <ellipse cx="377.5" cy="468" rx="11" ry="3.5" fill="url(#rt-glow)" opacity="0.5"/>
+  <text x="378" y="520" font-size="9" fill="#B8976A" font-family="Inter" text-anchor="middle">Private dining — 12 covers</text>
+  <!-- STRING LIGHTS -->
+  <path d="M0 312 Q100 305 200 312 Q300 305 400 312 Q500 305 600 312 Q700 305 800 312 Q850 309 900 312" fill="none" stroke="#F4D080" stroke-width="0.9" opacity="0.38"/>
+  <circle cx="100" cy="307" r="2.5" fill="#F4D080" opacity="0.82"/>
+  <circle cx="200" cy="311" r="2.5" fill="#F4D080" opacity="0.82"/>
+  <circle cx="300" cy="307" r="2.5" fill="#F4D080" opacity="0.82"/>
+  <circle cx="400" cy="311" r="2.5" fill="#F4D080" opacity="0.82"/>
+  <circle cx="500" cy="307" r="2.5" fill="#F4D080" opacity="0.82"/>
+  <circle cx="600" cy="311" r="2.5" fill="#F4D080" opacity="0.82"/>
+  <circle cx="700" cy="307" r="2.5" fill="#F4D080" opacity="0.82"/>
+  <circle cx="800" cy="311" r="2.5" fill="#F4D080" opacity="0.82"/>
+  <!-- captions -->
+  <text x="450" y="546" font-size="11" fill="#B8976A" font-family="Inter" text-anchor="middle" font-weight="500">Rooftop Terrace — 805 m² — Level +24,300mm — Sunset over the Indian Ocean</text>
+  <text x="450" y="532" font-size="10" fill="rgba(184,151,106,0.44)" font-family="Inter" text-anchor="middle">Ipe timber deck · Infinity pool · Sunset bar with 20 stools · Private dining · Cabana · String lights · Tropical planting</text>
+</svg>
+    </div>
+    <div class="mockup-caption">
+      <div class="cap-item"><div class="cap-label">Deck material</div><div class="cap-text">Ipe hardwood decking in natural finish — durable in tropical coastal conditions, silver-grey over time or oiled warm brown.</div></div>
+      <div class="cap-item"><div class="cap-label">Pool</div><div class="cap-text">Infinity edge facing west for sunset view. Aqua-glass tile interior. Pool maintained at 28°C. Underwater lighting for evening activation.</div></div>
+      <div class="cap-item"><div class="cap-label">Bar</div><div class="cap-text">20-stool curved stone counter under a floating timber pergola. Back bar with local arrack, premium spirits, and fresh juice programme.</div></div>
+      <div class="cap-item"><div class="cap-label">Dining</div><div class="cap-text">12 covers, reservation-only. White linen, locally thrown ceramics, bronze cutlery. Tasting menu format — Sri Lankan produce only.</div></div>
+      <div class="cap-item"><div class="cap-label">Lounge</div><div class="cap-text">Deep rattan sofas in linen and ochre cushions. Low teak coffee tables. Candles at dusk. The social heart of the hotel from 5pm.</div></div>
+      <div class="cap-item"><div class="cap-label">Cabana</div><div class="cap-text">Two private cabanas with draw curtains, day bed, and private bar service. Bookable by room only — priority for suites and villas.</div></div>
+      <div class="cap-item"><div class="cap-label">Planting</div><div class="cap-text">Mature heliconia, frangipani, and climbing fig in large terracotta planters. Herb garden corner supplying the kitchen and bar.</div></div>
+      <div class="cap-item"><div class="cap-label">Revenue</div><div class="cap-text">Estimated LKR 2–4M/month in high season from bar and dining alone. The rooftop is 30–40% of total non-room revenue.</div></div>
+    </div>
+  </div>
+</div>
+</div>
+
+<div id="sec-floors">
+<!-- floor section already in existing body via anchor change -->
+</div>
+<div id="sec-rooms">
+<!-- rooms section already in existing body -->
+</div>
+<div id="sec-journey">
+<!-- journey section already in existing body -->
+</div>
+<div id="sec-actions">
+<!-- action plan already in existing body -->
+</div>
+</div>
+<script>
+
+// ═══════════════════════════════════════════
+// FLOOR DATA
+// ═══════════════════════════════════════════
+const FLOORS = {
+  basement:{
+    title:'Basement',meta:'Level −1,500 mm &bull; 795 m²',
+    zones:{
+      parking:{name:'Car parking (11 bays)',tag:'warn',tagText:'Operational concern',
+        what:'11 parking spaces and a bus bay. The bus bay signals group-tour orientation which conflicts with boutique positioning.',
+        works:'MEP infrastructure properly separated below grade. Adequate for a 42-room hotel without a heavy F&B walk-in trade.',
+        weak:'Bus parking bay. Boutique hotel guests arrive by taxi or tuk-tuk. A bus bay draws group tours — the wrong market entirely. Consider removing and converting to additional storage or a wine cellar.',
+        upgrade:'Remove bus bay. Replace with a wine cellar/cellar store for the restaurant, or expand the generator/MEP zone. Repurpose the parking ramp entrance as a cleaner, narrower vehicle gate.',
+        priority:'med'},
+      plant:{name:'MEP plant rooms',tag:'good',tagText:'Correctly designed',
+        what:'Generator room, transformer room, pump room, and panel room — all properly located in the basement away from guest areas.',
+        works:'Critical infrastructure is correctly basement-located. Generator separate from transformer. Sump tanks for fire and domestic water shown.',
+        weak:'Generator capacity is unspecified. For a 42-room hotel with 2 pools, full F&B, and laundry, the generator must carry full-building load. This needs an MEP engineer to specify before procurement.',
+        upgrade:'Engage an MEP engineer to specify generator capacity (likely 250–400 kVA for this program). Add acoustic treatment around the generator room — it will be heard in the basement staff areas otherwise.',
+        priority:'high'},
+      laundry:{name:'Laundry / linen',tag:'good',tagText:'Position is correct',
+        what:'Laundry and linen storage shown in the basement service zone.',
+        works:'Laundry in the basement is operationally logical — away from guests, close to staff, accessible via service lift.',
+        weak:'No linen closets are shown on most guest floors (only the 3rd floor has one noted). Without floor-level linen stores, housekeeping trolleys travel between the basement and every guest room floor for each room refresh — highly inefficient.',
+        upgrade:'Add a linen alcove (min. 4 m², lockable, shelved) adjacent to the service lift lobby on every guest floor. This halves housekeeping travel time and keeps trolleys off guest corridors.',
+        priority:'high'},
+      staff:{name:'Staff accommodation',tag:'warn',tagText:'Underspecified',
+        what:'A single zone labelled "staff accommodation" in the basement.',
+        works:'Staff accommodation in the basement keeps them separate from guest areas.',
+        weak:'A 42-room hotel with F&B, housekeeping, reception, and maintenance needs a properly designed staff facility — changing rooms, meal area, lockers, storage. A single labelled zone is insufficient.',
+        upgrade:'Develop a proper staff zone: separate male/female change rooms, a staff canteen or meal area, secure lockers, and a clear staff entry from the street that does not cross the guest entry path.',
+        priority:'high'},
+    }
+  },
+  ground:{
+    title:'Ground Floor',meta:'Level +1,800 mm &bull; 750 m²',
+    zones:{
+      arrival:{name:'Arrival / entry sequence',tag:'crit',tagText:'Critical gap',
+        what:'A ramp leads up from street level to the entry. No porte-cochère, no covered drop-off, no designed threshold or arrival journey.',
+        works:'Ramp provides accessibility. Entry is on the main level above basement parking.',
+        weak:'No arrival experience exists. The guest arrives directly into a functional entrance indistinguishable from any mid-range Unawatuna guesthouse. The single most valuable design moment in a boutique hotel — the first arrival — is entirely undefined.',
+        upgrade:'Commission a landscape architect to design the arrival sequence: a gated garden approach, a water feature audible before the building is visible, a covered drop-off canopy in timber and climbing plants. The hotel must begin before the door opens.',
+        priority:'high'},
+      reception:{name:'Reception / lobby',tag:'warn',tagText:'Needs redesign',
+        what:'Reception desk shown in the ground floor lobby adjacent to the entrance.',
+        works:'Position near the entry is logical. Adjacency to the coffee bar and restaurant is correct.',
+        weak:'The reception desk is drawn as a barrier counter. Boutique hotel check-in should feel like being welcomed into a private home, not processed at a desk. The lobby has no designed relationship with the pond or garden beyond.',
+        upgrade:'Replace the barrier desk with a low, wide timber counter — the guest remains at eye level with staff. Open the lobby wall facing the pond: floor-to-ceiling louvred screen, not a wall. The lobby and garden become one space.',
+        priority:'high'},
+      restaurant:{name:'Restaurant',tag:'warn',tagText:'Undesigned but viable',
+        what:'Restaurant zone shown adjacent to the kitchen on the ground floor.',
+        works:'Ground floor restaurant is logical — accessible from the street for non-resident diners and close to the kitchen.',
+        weak:'No indoor-outdoor relationship with the pond. No indication of cuisine direction, seating capacity, or kitchen theatre. The restaurant is currently a labelled rectangle with no soul.',
+        upgrade:'Open the restaurant to an outdoor terrace around the lily pond. Add a visible open kitchen on one wall (wood-fired or charcoal element creates theatre). Limit to 40 covers maximum. Contemporary Sri Lankan menu, market-sourced, weekly-changing. Non-residents book weeks in advance.',
+        priority:'high'},
+      coffee:{name:'Coffee bar',tag:'opp',tagText:'Revenue opportunity',
+        what:'Coffee bar shown on the ground floor.',
+        works:'Coffee bar as a lobby amenity provides a morning social hub and a welcome drink offer.',
+        weak:'No indication of whether it faces the street or is purely internal. A purely internal coffee bar serves only residents and misses significant revenue.',
+        upgrade:'Add a street-facing coffee window. A walk-up coffee counter visible from the street extends the brand outward, generates revenue from non-guests, and creates casual street presence. Inside, counter seating faces the garden for hotel residents.',
+        priority:'med'},
+      pond:{name:'Pond / water feature',tag:'opp',tagText:'Underused asset',
+        what:'A pond is shown on the ground floor plan. No shape, depth, planting, or design has been developed.',
+        works:'A water feature at the lobby level is a strong design intent — the sound and reflection of water in a tropical lobby is a classic Bawa-influenced gesture.',
+        weak:'The pond is currently a single labelled zone with no character. Its relationship to the restaurant, the lobby, and the garden is undefined.',
+        upgrade:'Commission a landscape architect to design the pond as the ground floor\'s centrepiece — a lily pond with koi, surrounded by established plantings, lit at night with underwater LEDs. The restaurant terrace wraps its edge. The lobby overlooks it. The pond is the heart of the arrival floor.',
+        priority:'high'},
+      kitchen:{name:'Kitchen',tag:'warn',tagText:'Access unconfirmed',
+        what:'Kitchen zone shown adjacent to the restaurant on the ground floor.',
+        works:'Position adjacent to the restaurant is correct. Ground floor kitchen serves the F&B operation without elevator dependency.',
+        weak:'No confirmed external delivery access. A kitchen that receives food deliveries through the hotel lobby is operationally and hygienically unacceptable. The drawings do not clearly show a street-level service entry to the kitchen.',
+        upgrade:'Confirm and design a dedicated kitchen delivery entry from a service lane or the rear of the site. This must be entirely separate from the guest entry. Engage a kitchen planner to specify the kitchen layout — a 40-cover restaurant needs approximately 35–45 m² of well-planned kitchen.',
+        priority:'high'},
+    }
+  },
+  mezzanine:{
+    title:'Mezzanine',meta:'Level +4,800 mm &bull; 375 m²',
+    zones:{
+      admin:{name:'Management / admin zone',tag:'crit',tagText:'Commercial waste',
+        what:'Manager\'s room, accountant\'s room, chef\'s room, office, and hall occupy the mezzanine level above the lobby and restaurant.',
+        works:'Manager having visual oversight of the lobby operations from above has some logic. Chef\'s room proximity to kitchen below is operationally useful.',
+        weak:'375 m² of admin at the building\'s most commercially valuable internal level is a significant error. The mezzanine overlooks the lobby and restaurant — it is one of the most visible spaces in the building. Giving it entirely to back-office loses the drama of a double-height public space.',
+        upgrade:'Retain one manager\'s office (max 20 m²). Convert the remaining 355 m² to either: (A) a boutique spa with 3 treatment rooms — highest commercial value; or (B) a gallery bar and private dining level above the double-height lobby/restaurant — highest design value. This single decision can add LKR 800K–2M to monthly revenue.',
+        priority:'high'},
+      overlook:{name:'Lobby / restaurant overlook',tag:'opp',tagText:'Major opportunity',
+        what:'The mezzanine floor overlooks the ground floor lobby and restaurant below.',
+        works:'An overlook relationship between mezzanine and lobby below is architecturally powerful — it creates vertical drama and a sense of the building\'s scale.',
+        weak:'Currently this overlook view is from the manager\'s office and admin spaces — not from any guest-facing area. The most dramatic interior view in the building is seen only by staff.',
+        upgrade:'Open the mezzanine edge to a guest-accessible bar gallery or spa lounge. The overlook to the lily pond and restaurant below becomes the hotel\'s signature interior view. A guest having a pre-dinner cocktail on the mezzanine gallery looking down onto the candlelit restaurant is an image that defines the hotel.',
+        priority:'high'},
+    }
+  },
+  first:{
+    title:'1st Floor',meta:'Level +7,800 mm &bull; 693 m² &bull; 9 rooms',
+    zones:{
+      rooms:{name:'Guest rooms (9)',tag:'warn',tagText:'Undesigned',
+        what:'9 guest rooms on 693 m² gross — approximately 77 m² gross per room. The room count and area ratio are workable for boutique positioning.',
+        works:'Room-to-area ratio is good. 77 m² gross leaves room for a proper net room area (35–45 m² net after corridor and structure) plus a bathroom and balcony.',
+        weak:'Every room is labelled identically — no typological differentiation, no balconies, no view direction, no bathroom position. All 9 rooms will command the same rate because nothing distinguishes them. Corner rooms (the two highest-value rooms on this floor) are not identified.',
+        upgrade:'Develop 3 room types for this floor: 4 × Compact Standard (28 m² net, Juliet balcony), 3 × Standard King (35 m² net, full 1,200mm balcony), 2 × Corner Premium (45 m² net, wrap balcony, pool or garden view). Price differential: 40–60% between bottom and top tier.',
+        priority:'high'},
+      corridor:{name:'Corridor / circulation',tag:'warn',tagText:'Currently undefined',
+        what:'Corridors implied by the structural grid. No detail on width, lighting, materiality, or experience.',
+        works:'The 4,000mm structural grid gives a clear and efficient corridor layout.',
+        weak:'A dark, blank corridor is the single fastest way to undermine a boutique hotel experience. The corridor is the guest\'s longest shared-space encounter and it must carry design intent.',
+        upgrade:'Minimum 1,800mm clear corridor width. Natural light at both ends (courtyard or louvred opening). One wall carries lit art niches with commissioned local work. Polished terrazzo or granite floor. Exposed timber battens on ceiling. Signature scent diffused at low concentration.',
+        priority:'med'},
+      linen:{name:'Linen / housekeeping',tag:'crit',tagText:'Missing on this floor',
+        what:'No linen closet shown on the 1st floor.',
+        works:'Nothing to commend — this is a missing element.',
+        weak:'Without a linen closet on each guest floor, housekeeping trolleys travel from the basement laundry to each room for every refresh. At 9 rooms on one floor this is manageable but inefficient and creates guest corridor conflicts.',
+        upgrade:'Add a linen alcove (minimum 4 m²) adjacent to the service lift lobby on this floor. Lockable, shelved, with a dirty linen chute connection if possible. Add this to every guest floor.',
+        priority:'high'},
+    }
+  },
+  second:{
+    title:'2nd Floor',meta:'Level +12,300 mm &bull; 693 m² &bull; 19 rooms (disputed)',
+    zones:{
+      rooms:{name:'Guest rooms — 19 rooms on 693 m²',tag:'crit',tagText:'Drawing error likely',
+        what:'The drawing labels 19 rooms on a 693 m² floor — the same footprint as the 1st floor which has only 9 rooms.',
+        works:'Nothing: if the room count is accurate, this floor cannot function as a boutique hotel floor.',
+        weak:'19 rooms on 693 m² produces approximately 25–28 m² gross per room after structure and corridor. Net room area would be 18–22 m². This is below minimum acceptable for any hotel above two-star. Bathrooms would be smaller than a domestic bathroom. This is almost certainly a drafting error.',
+        upgrade:'Confirm with the architect immediately. If the count is correct, this floor needs a complete redesign to a maximum of 9–10 rooms matching the 1st floor typology. If it is a drafting error, apply the same room typology strategy as the 1st floor.',
+        priority:'high'},
+      density:{name:'Room density critique',tag:'crit',tagText:'Affects brand positioning',
+        what:'If 19 rooms is accurate, this floor operates at more than double the density of the floor below.',
+        works:'Higher room count could theoretically generate more revenue — but not if the rooms are too small to command a boutique rate.',
+        weak:'A boutique hotel with cramped rooms is not a boutique hotel. It is a hostel with better marketing. Density on this floor will undermine every other design investment made in the project if not resolved.',
+        upgrade:'The correct question is not "how many rooms can we fit?" but "what is the minimum room size that justifies our target rate?" At USD 180–240/night, the minimum acceptable net room is 32 m². At USD 120–160/night, 26 m² is the floor. Design to those targets.',
+        priority:'high'},
+    }
+  },
+  third:{
+    title:'3rd Floor',meta:'Level +16,300 mm &bull; 280 m² &bull; 6 rooms + pool',
+    zones:{
+      pool:{name:'Swimming pool',tag:'opp',tagText:'Premium asset',
+        what:'A swimming pool is shown on the 3rd floor at +16,300mm. No dimensions, no edge treatment, no deck furniture, no plant design, no poolside F&B.',
+        works:'A pool at this elevation in Unawatuna will have views extending over surrounding rooftops toward the Indian Ocean horizon. This is an exceptional asset that the drawings entirely undersell.',
+        weak:'The pool is drawn as a labelled rectangle with no character. No pool plant room is shown (this is a building requirement). No poolside service, no deck layout, no landscaping, no edge treatment. The hotel\'s primary leisure amenity is undeveloped.',
+        upgrade:'Commission a pool designer. Add an infinity edge facing the best view (likely southwest). Install 8 timber sun loungers with thick cushions, 2 private cabanas with drawn curtains, and a pool service counter. The kids pool zone should be redesigned as a shallow wading lounge pool — boutique couples, not families, are the target market.',
+        priority:'high'},
+      kids:{name:'Kids pool — conversion recommendation',tag:'opp',tagText:'Repositioning needed',
+        what:'A kids pool is shown adjacent to the main pool.',
+        works:'A secondary pool zone gives layout flexibility.',
+        weak:'A kids pool in a boutique hotel targeting honeymooners, wellness tourists, and couples actively repels the primary guest. It signals a family resort. At boutique rates in this market, the guest demographic skews toward couples and individual travellers, not families.',
+        upgrade:'Redesign the kids pool as a shallow-water lounge pool or plunge pool for adults — a place to stand in cool water at sunset with a drink, or to float on an inflatable. Remove all children\'s pool equipment and signage. The visual effect should be a calm water terrace, not a play area.',
+        priority:'high'},
+      poolrooms:{name:'Pool-access rooms (6)',tag:'opp',tagText:'Premium positioning',
+        what:'6 guest rooms on this floor are adjacent to the pool and garden.',
+        works:'Direct access to a pool from a guest room at this elevation is a premium amenity.',
+        weak:'These 6 rooms are currently drawn identically to every other room in the building — no indication that their pool adjacency is a differentiating feature.',
+        upgrade:'Redesign these as "Pool Terrace Rooms" with direct level access to the pool deck from the room terrace. Add a private screen planting between each room\'s terrace and the public pool. 2 of these rooms should get a private plunge pool — instant premium positioning at USD 300–400/night. This pool-access tier is the hotel\'s second-highest-value product after the rooftop villas.',
+        priority:'high'},
+    }
+  },
+  fourth:{
+    title:'4th Floor',meta:'Level +17,800 mm &bull; 222 m² &bull; 4 rooms',
+    zones:{
+      rooms:{name:'4 rooms + outdoor garden',tag:'opp',tagText:'Penthouse tier',
+        what:'4 guest rooms on 222 m² — approximately 55 m² gross per room. An outdoor garden area and relationship to the pool and garden below.',
+        works:'Small room count at this elevation is exactly right for premium positioning. 55 m² gross gives room for a generous 40 m² net room plus a premium bathroom and private terrace.',
+        weak:'These 4 rooms are currently drawn as identically-labelled rectangles, no different from any other room in the building. At the highest occupied level in the building (below the rooftop), they have exceptional elevation and view potential that is entirely unrecognised.',
+        upgrade:'Develop these as explicit penthouse suites: 60–80 m² net each with separate sleeping and living areas, private wrap terraces, and premium bathrooms with free-standing stone baths. These should look and feel fundamentally different from every other floor. Rate: USD 380–480/night.',
+        priority:'high'},
+      garden:{name:'Outdoor garden zone',tag:'opp',tagText:'Differentiating asset',
+        what:'Outdoor garden shown on this floor. Relationship to the pool and garden terrace below is noted.',
+        works:'A private garden at this elevation is an extraordinary amenity — a rooftop garden at +17,800mm is rare in Unawatuna.',
+        weak:'The garden is labelled but entirely undesigned. Its relationship to the 4 rooms (shared garden, or private terrace per room?) is undefined.',
+        upgrade:'Each of the 4 rooms should have a private section of the garden terrace, screened by planted trellises for complete privacy. Mature heliconia, bird-of-paradise, and climbers. A stone outdoor bath for the premium suites. Teak outdoor furniture. The private garden terrace at this elevation is what justifies the suite rate.',
+        priority:'med'},
+    }
+  },
+  roof:{
+    title:'Roof Terrace',meta:'Level +24,300 mm &bull; 805 m²',
+    zones:{
+      bar:{name:'Rooftop sunset bar',tag:'opp',tagText:'Hero revenue space',
+        what:'Currently: not shown. The 805 m² rooftop has no bar in the current drawings.',
+        works:'Nothing yet — this is a blank canvas.',
+        weak:'The single most important revenue-generating space in the building does not exist in the current design. A rooftop bar at this elevation in Unawatuna, properly designed, can generate LKR 2–4M per month in high season.',
+        upgrade:'Design a dedicated bar counter (20 ml of carved stone or timber counter-top, seating 20 on bar stools) facing the best view. A separate back-bar with refrigeration and a service lift from the kitchen below. Open to the sky but with a floating timber-and-steel pergola providing partial shade. This bar becomes the single most-photographed space in the hotel.',
+        priority:'high'},
+      lounge:{name:'Rooftop lounge',tag:'opp',tagText:'Social heart',
+        what:'Currently: not shown. The rooftop carries 4 rooms and garden areas but no designed lounge.',
+        works:'Nothing yet.',
+        weak:'Without a lounge zone, the rooftop has no heart — guests will gravitate toward the bar and then have nowhere to settle. A lounge gives the rooftop dwell-time, increasing F&B spend per guest visit.',
+        upgrade:'A zone of 8–10 low rattan sofas and lounge chairs arranged around a shallow water feature or fire element. Draped canopy above for shade and atmosphere. This zone carries the rooftop\'s ambient feel and encourages guests to stay for 2–3 hours rather than one drink.',
+        priority:'high'},
+      dining:{name:'Rooftop dining terrace',tag:'opp',tagText:'Premium experience',
+        what:'Currently: not shown.',
+        works:'Nothing yet.',
+        weak:'Rooftop dining is one of the fastest-growing hospitality segments globally. Unawatuna has no dedicated rooftop dining experience at boutique level. This is a white space the hotel can own.',
+        upgrade:'12 covers maximum. Reservation-only. Tables set with linen, candles, and handmade ceramics. A tasting menu format with 5–7 courses sourced from Galle market. At USD 60–100 per person minimum spend, this terrace generates significant revenue and enormous press coverage from food and travel journalists.',
+        priority:'med'},
+      yoga:{name:'Yoga / wellness deck',tag:'opp',tagText:'Revenue + positioning',
+        what:'Currently: not shown.',
+        works:'Nothing yet.',
+        weak:'Unawatuna draws significant wellness travel. Without a yoga or meditation deck, the hotel cannot attract retreat groups, wellness packagers, or the growing demographic of mindful luxury travellers.',
+        upgrade:'A dedicated 80 m² timber-decked yoga lawn at the quieter end of the rooftop, shielded from bar noise by planted screens. Morning sessions available to residents (LKR 3,500/person) and bookable for private classes (LKR 25,000/session). A yoga retreat package (3 nights + 6 sessions) can be offered at a 30% premium over room-only rates.',
+        priority:'med'},
+      villas:{name:'Rooftop villas (reduced to 2)',tag:'crit',tagText:'Privacy conflict',
+        what:'4 guest rooms are currently shown on the rooftop adjacent to the planned public bar, lounge, and dining areas.',
+        works:'Rooftop rooms are an appealing concept and the elevation is superb.',
+        weak:'4 guest rooms next to a rooftop bar and dining operation will create noise complaints, privacy violations, and operational conflict from opening night. The hotel cannot both run a successful rooftop bar and guarantee quiet to rooftop room guests. This conflict must be resolved before design development.',
+        upgrade:'Reduce to 2 ultra-premium rooftop villas. Locate them at the quietest end of the rooftop, fully screened by a planted garden buffer of minimum 8m depth from the nearest public area. Each villa: 90 m²+, private plunge pool, private garden, premium bathroom with outdoor shower. Rate: USD 650–900/night. These become the hotel\'s most-photographed product and primary PR driver.',
+        priority:'high'},
+    }
+  }
+};
+
+// ═══════════════════════════════════════════
+// SVG FLOOR PLANS
+// ═══════════════════════════════════════════
+function makeSVG(floor){
+  const plans = {
+    basement:`<svg viewBox="0 0 520 360" width="100%" style="min-width:300px">
+      <rect x="20" y="20" width="480" height="320" fill="#2A2A28" rx="4"/>
+      <!-- title -->
+      <text x="260" y="46" font-size="11" fill="#B8976A" font-family="Inter" text-anchor="middle" font-weight="500" letter-spacing="0.08em">BASEMENT — LEVEL −1,500 mm</text>
+      <!-- parking grid -->
+      <g class="zone-clickable" id="bz-parking" onclick="showZone('basement','parking')">
+        <rect x="30" y="55" width="280" height="160" fill="#5A5A5A" opacity="0.7" rx="2"/>
+        <text x="170" y="78" font-size="9" fill="#D3D1C7" font-family="Inter" text-anchor="middle" font-weight="500" letter-spacing="0.06em">PARKING AREA</text>
+        <!-- 11 bays -->
+        <rect x="40" y="88" width="36" height="120" fill="none" stroke="#888780" stroke-width="0.5"/>
+        <rect x="78" y="88" width="36" height="120" fill="none" stroke="#888780" stroke-width="0.5"/>
+        <rect x="116" y="88" width="36" height="120" fill="none" stroke="#888780" stroke-width="0.5"/>
+        <rect x="154" y="88" width="36" height="120" fill="none" stroke="#888780" stroke-width="0.5"/>
+        <rect x="192" y="88" width="36" height="120" fill="none" stroke="#888780" stroke-width="0.5"/>
+        <rect x="230" y="88" width="36" height="120" fill="none" stroke="#888780" stroke-width="0.5"/>
+        <!-- car symbols -->
+        <rect x="47" y="118" width="22" height="40" fill="#888780" opacity="0.6" rx="2"/>
+        <rect x="85" y="118" width="22" height="40" fill="#888780" opacity="0.6" rx="2"/>
+        <rect x="123" y="118" width="22" height="40" fill="#888780" opacity="0.6" rx="2"/>
+        <rect x="161" y="118" width="22" height="40" fill="#888780" opacity="0.6" rx="2"/>
+        <rect x="199" y="118" width="22" height="40" fill="#888780" opacity="0.6" rx="2"/>
+        <text x="170" y="228" font-size="8" fill="#888780" font-family="Inter" text-anchor="middle">11 car spaces</text>
+      </g>
+      <!-- bus bay -->
+      <rect x="30" y="225" width="130" height="60" fill="#4A4A48" opacity="0.8" rx="2" stroke="#888780" stroke-width="0.5" stroke-dasharray="3,2"/>
+      <text x="95" y="259" font-size="8" fill="#B8976A" font-family="Inter" text-anchor="middle">Bus bay</text>
+      <!-- plant rooms -->
+      <g class="zone-clickable" id="bz-plant" onclick="showZone('basement','plant')">
+        <rect x="320" y="55" width="90" height="80" fill="#8A4A4A" opacity="0.6" rx="2"/>
+        <text x="365" y="90" font-size="8" fill="#F5C4B3" font-family="Inter" text-anchor="middle">Generator</text>
+        <rect x="415" y="55" width="75" height="38" fill="#8A4A4A" opacity="0.6" rx="2"/>
+        <text x="452" y="77" font-size="8" fill="#F5C4B3" font-family="Inter" text-anchor="middle">Transformer</text>
+        <rect x="415" y="97" width="75" height="38" fill="#8A4A4A" opacity="0.5" rx="2"/>
+        <text x="452" y="119" font-size="8" fill="#F5C4B3" font-family="Inter" text-anchor="middle">Pump / panel</text>
+      </g>
+      <!-- laundry -->
+      <g class="zone-clickable" id="bz-laundry" onclick="showZone('basement','laundry')">
+        <rect x="320" y="143" width="170" height="65" fill="#8A7A6A" opacity="0.6" rx="2"/>
+        <text x="405" y="179" font-size="9" fill="#E8DFD0" font-family="Inter" text-anchor="middle">Laundry / linen</text>
+      </g>
+      <!-- staff -->
+      <g class="zone-clickable" id="bz-staff" onclick="showZone('basement','staff')">
+        <rect x="320" y="215" width="170" height="80" fill="#C4A84A" opacity="0.3" rx="2"/>
+        <text x="405" y="259" font-size="9" fill="#E8DFD0" font-family="Inter" text-anchor="middle">Staff accommodation</text>
+        <text x="405" y="274" font-size="8" fill="#B8976A" font-family="Inter" text-anchor="middle">+ toilets</text>
+      </g>
+      <!-- sump -->
+      <rect x="170" y="225" width="70" height="60" fill="#3D7A7A" opacity="0.3" rx="2" stroke="#3D7A7A" stroke-width="0.5" stroke-dasharray="3,2"/>
+      <text x="205" y="259" font-size="7" fill="#6AB8B8" font-family="Inter" text-anchor="middle">Water/fire</text>
+      <text x="205" y="270" font-size="7" fill="#6AB8B8" font-family="Inter" text-anchor="middle">sump</text>
+      <!-- ramp -->
+      <rect x="248" y="225" width="65" height="60" fill="#C8C4BC" opacity="0.3" rx="2"/>
+      <text x="280" y="259" font-size="8" fill="#C8C4BC" font-family="Inter" text-anchor="middle">Ramp up</text>
+      <!-- lifts/stairs -->
+      <rect x="170" y="295" width="40" height="30" fill="#C8C4BC" opacity="0.4" rx="2"/>
+      <text x="190" y="314" font-size="7" fill="#E8DFD0" font-family="Inter" text-anchor="middle">Lifts</text>
+      <rect x="215" y="295" width="28" height="30" fill="#C8C4BC" opacity="0.3" rx="2"/>
+      <text x="229" y="314" font-size="7" fill="#E8DFD0" font-family="Inter" text-anchor="middle">Stairs</text>
+    </svg>`,
+
+    ground:`<svg viewBox="0 0 520 400" width="100%" style="min-width:300px">
+      <rect x="20" y="20" width="480" height="360" fill="#2A2A28" rx="4"/>
+      <text x="260" y="46" font-size="11" fill="#B8976A" font-family="Inter" text-anchor="middle" font-weight="500" letter-spacing="0.08em">GROUND FLOOR — LEVEL +1,800 mm</text>
+      <!-- arrival -->
+      <g class="zone-clickable" onclick="showZone('ground','arrival')">
+        <rect x="30" y="55" width="100" height="70" fill="#C4603C" opacity="0.3" rx="2" stroke="#C4603C" stroke-width="0.5" stroke-dasharray="4,2"/>
+        <text x="80" y="90" font-size="9" fill="#E8DFD0" font-family="Inter" text-anchor="middle">Arrival /</text>
+        <text x="80" y="103" font-size="9" fill="#E8DFD0" font-family="Inter" text-anchor="middle">drop-off</text>
+      </g>
+      <!-- lobby -->
+      <g class="zone-clickable" onclick="showZone('ground','reception')">
+        <rect x="135" y="55" width="130" height="90" fill="#C4A84A" opacity="0.5" rx="2"/>
+        <text x="200" y="94" font-size="9" fill="#E8DFD0" font-family="Inter" text-anchor="middle" font-weight="500">Lobby / reception</text>
+        <!-- reception desk -->
+        <rect x="155" y="100" width="70" height="14" fill="#B8976A" opacity="0.8" rx="1"/>
+        <text x="190" y="110" font-size="7" fill="#1C1C1A" font-family="Inter" text-anchor="middle">Reception desk</text>
+      </g>
+      <!-- coffee bar -->
+      <g class="zone-clickable" onclick="showZone('ground','coffee')">
+        <rect x="270" y="55" width="90" height="55" fill="#C4603C" opacity="0.6" rx="2"/>
+        <text x="315" y="86" font-size="9" fill="#E8DFD0" font-family="Inter" text-anchor="middle">Coffee bar</text>
+      </g>
+      <!-- pond -->
+      <g class="zone-clickable" onclick="showZone('ground','pond')">
+        <ellipse cx="200" cy="200" rx="65" ry="45" fill="#3D7A7A" opacity="0.5"/>
+        <text x="200" y="203" font-size="9" fill="#E8DFD0" font-family="Inter" text-anchor="middle">Lily pond</text>
+        <!-- water ripples -->
+        <ellipse cx="200" cy="200" rx="50" ry="30" fill="none" stroke="#3D7A7A" stroke-width="0.5" opacity="0.5"/>
+        <ellipse cx="200" cy="200" rx="30" ry="18" fill="none" stroke="#3D7A7A" stroke-width="0.5" opacity="0.5"/>
+      </g>
+      <!-- restaurant -->
+      <g class="zone-clickable" onclick="showZone('ground','restaurant')">
+        <rect x="30" y="230" width="150" height="110" fill="#C4603C" opacity="0.55" rx="2"/>
+        <text x="105" y="265" font-size="9" fill="#E8DFD0" font-family="Inter" text-anchor="middle" font-weight="500">Restaurant</text>
+        <!-- tables -->
+        <circle cx="65" cy="295" r="14" fill="none" stroke="#E8DFD0" stroke-width="0.5" opacity="0.5"/>
+        <circle cx="110" cy="295" r="14" fill="none" stroke="#E8DFD0" stroke-width="0.5" opacity="0.5"/>
+        <circle cx="155" cy="295" r="14" fill="none" stroke="#E8DFD0" stroke-width="0.5" opacity="0.5"/>
+        <text x="105" y="335" font-size="7" fill="#E8DFD0" font-family="Inter" text-anchor="middle" opacity="0.6">Outdoor terrace beyond</text>
+      </g>
+      <!-- kitchen -->
+      <g class="zone-clickable" onclick="showZone('ground','kitchen')">
+        <rect x="370" y="230" width="120" height="80" fill="#8A4A4A" opacity="0.7" rx="2"/>
+        <text x="430" y="274" font-size="9" fill="#E8DFD0" font-family="Inter" text-anchor="middle">Kitchen</text>
+      </g>
+      <!-- garden -->
+      <rect x="360" y="55" width="130" height="120" fill="#5A8A5A" opacity="0.4" rx="2"/>
+      <circle cx="395" cy="95" r="15" fill="#5A8A5A" opacity="0.5"/>
+      <circle cx="440" cy="110" r="12" fill="#5A8A5A" opacity="0.4"/>
+      <circle cx="470" cy="90" r="10" fill="#5A8A5A" opacity="0.45"/>
+      <text x="425" y="155" font-size="9" fill="#E8DFD0" font-family="Inter" text-anchor="middle">Garden / planting</text>
+      <!-- toilets -->
+      <rect x="270" y="115" width="80" height="40" fill="#8A7A6A" opacity="0.5" rx="2"/>
+      <text x="310" y="138" font-size="8" fill="#E8DFD0" font-family="Inter" text-anchor="middle">Toilets / shop</text>
+      <!-- lifts -->
+      <rect x="200" y="340" width="40" height="28" fill="#C8C4BC" opacity="0.4" rx="2"/>
+      <text x="220" y="357" font-size="7" fill="#E8DFD0" font-family="Inter" text-anchor="middle">Lifts</text>
+      <rect x="245" y="340" width="28" height="28" fill="#C8C4BC" opacity="0.3" rx="2"/>
+      <text x="259" y="357" font-size="7" fill="#E8DFD0" font-family="Inter" text-anchor="middle">Stairs</text>
+      <!-- ramp -->
+      <rect x="30" y="130" width="100" height="30" fill="#C8C4BC" opacity="0.25" rx="2"/>
+      <text x="80" y="148" font-size="7" fill="#C8C4BC" font-family="Inter" text-anchor="middle">Ramp up</text>
+    </svg>`,
+
+    mezzanine:`<svg viewBox="0 0 520 340" width="100%" style="min-width:300px">
+      <rect x="20" y="20" width="480" height="300" fill="#2A2A28" rx="4"/>
+      <text x="260" y="46" font-size="11" fill="#B8976A" font-family="Inter" text-anchor="middle" font-weight="500" letter-spacing="0.08em">MEZZANINE — LEVEL +4,800 mm</text>
+      <!-- void over lobby -->
+      <rect x="100" y="60" width="160" height="110" fill="none" stroke="#C4A84A" stroke-width="1" stroke-dasharray="5,3" rx="2" opacity="0.5"/>
+      <text x="180" y="118" font-size="9" fill="#C4A84A" font-family="Inter" text-anchor="middle">Void over</text>
+      <text x="180" y="130" font-size="9" fill="#C4A84A" font-family="Inter" text-anchor="middle">lobby / pond</text>
+      <!-- admin zone -->
+      <g class="zone-clickable" onclick="showZone('mezzanine','admin')">
+        <rect x="30" y="60" width="65" height="110" fill="#8A4A4A" opacity="0.6" rx="2"/>
+        <text x="62" y="118" font-size="8" fill="#E8DFD0" font-family="Inter" text-anchor="middle">Manager</text>
+        <text x="62" y="130" font-size="8" fill="#E8DFD0" font-family="Inter" text-anchor="middle">/ admin</text>
+      </g>
+      <!-- overlook -->
+      <g class="zone-clickable" onclick="showZone('mezzanine','overlook')">
+        <rect x="265" y="60" width="230" height="110" fill="#7A5A9A" opacity="0.35" rx="2"/>
+        <text x="380" y="108" font-size="9" fill="#E8DFD0" font-family="Inter" text-anchor="middle" font-weight="500">Conversion zone</text>
+        <text x="380" y="122" font-size="8" fill="#B8976A" font-family="Inter" text-anchor="middle">Spa / bar gallery potential</text>
+        <!-- dotted opportunity marker -->
+        <rect x="275" y="70" width="210" height="90" fill="none" stroke="#7A5A9A" stroke-width="1" stroke-dasharray="4,3" rx="2" opacity="0.6"/>
+      </g>
+      <!-- below label -->
+      <text x="180" y="220" font-size="8" fill="#888780" font-family="Inter" text-anchor="middle">Restaurant + lobby + pond below</text>
+      <text x="260" y="170" font-size="8" fill="#888780" font-family="Inter" text-anchor="middle">↓</text>
+      <!-- lifts -->
+      <rect x="200" y="290" width="40" height="22" fill="#C8C4BC" opacity="0.4" rx="2"/>
+      <text x="220" y="304" font-size="7" fill="#E8DFD0" font-family="Inter" text-anchor="middle">Lifts</text>
+      <rect x="245" y="290" width="28" height="22" fill="#C8C4BC" opacity="0.3" rx="2"/>
+      <text x="259" y="304" font-size="7" fill="#E8DFD0" font-family="Inter" text-anchor="middle">Stairs</text>
+    </svg>`,
+
+    first:`<svg viewBox="0 0 520 380" width="100%" style="min-width:300px">
+      <rect x="20" y="20" width="480" height="340" fill="#2A2A28" rx="4"/>
+      <text x="260" y="46" font-size="11" fill="#B8976A" font-family="Inter" text-anchor="middle" font-weight="500" letter-spacing="0.08em">1ST FLOOR — LEVEL +7,800 mm — 9 ROOMS</text>
+      <!-- corridor -->
+      <g class="zone-clickable" onclick="showZone('first','corridor')">
+        <rect x="30" y="170" width="440" height="30" fill="#C8C4BC" opacity="0.3" rx="1"/>
+        <text x="250" y="188" font-size="8" fill="#E8DFD0" font-family="Inter" text-anchor="middle">Main corridor</text>
+      </g>
+      <!-- rooms top row - 5 rooms -->
+      <g class="zone-clickable" onclick="showZone('first','rooms')">
+        <rect x="30" y="60" width="82" height="105" fill="#4A7FA8" opacity="0.55" rx="2"/>
+        <rect x="32" y="62" width="78" height="22" fill="#1E4D7A" opacity="0.5" rx="1"/>
+        <text x="71" y="77" font-size="8" fill="#E8DFD0" font-family="Inter" text-anchor="middle">Room 01</text>
+        <!-- bed icon -->
+        <rect x="42" y="90" width="60" height="42" fill="#4A7FA8" opacity="0.4" rx="2"/>
+        <rect x="42" y="90" width="60" height="12" fill="#4A7FA8" opacity="0.7" rx="1"/>
+
+        <rect x="118" y="60" width="82" height="105" fill="#4A7FA8" opacity="0.55" rx="2"/>
+        <rect x="120" y="62" width="78" height="22" fill="#1E4D7A" opacity="0.5" rx="1"/>
+        <text x="159" y="77" font-size="8" fill="#E8DFD0" font-family="Inter" text-anchor="middle">Room 02</text>
+        <rect x="130" y="90" width="60" height="42" fill="#4A7FA8" opacity="0.4" rx="2"/>
+        <rect x="130" y="90" width="60" height="12" fill="#4A7FA8" opacity="0.7" rx="1"/>
+
+        <rect x="206" y="60" width="82" height="105" fill="#4A7FA8" opacity="0.55" rx="2"/>
+        <rect x="208" y="62" width="78" height="22" fill="#1E4D7A" opacity="0.5" rx="1"/>
+        <text x="247" y="77" font-size="8" fill="#E8DFD0" font-family="Inter" text-anchor="middle">Room 03</text>
+        <rect x="218" y="90" width="60" height="42" fill="#4A7FA8" opacity="0.4" rx="2"/>
+        <rect x="218" y="90" width="60" height="12" fill="#4A7FA8" opacity="0.7" rx="1"/>
+
+        <rect x="294" y="60" width="82" height="105" fill="#4A7FA8" opacity="0.55" rx="2"/>
+        <rect x="296" y="62" width="78" height="22" fill="#1E4D7A" opacity="0.5" rx="1"/>
+        <text x="335" y="77" font-size="8" fill="#E8DFD0" font-family="Inter" text-anchor="middle">Room 04</text>
+        <rect x="306" y="90" width="60" height="42" fill="#4A7FA8" opacity="0.4" rx="2"/>
+        <rect x="306" y="90" width="60" height="12" fill="#4A7FA8" opacity="0.7" rx="1"/>
+
+        <rect x="382" y="60" width="108" height="105" fill="#1E4D7A" opacity="0.7" rx="2"/>
+        <rect x="384" y="62" width="104" height="22" fill="#1E4D7A" opacity="0.7" rx="1"/>
+        <text x="436" y="77" font-size="8" fill="#E8DFD0" font-family="Inter" text-anchor="middle">Corner Room 05</text>
+        <rect x="396" y="90" width="78" height="42" fill="#4A7FA8" opacity="0.5" rx="2"/>
+        <rect x="396" y="90" width="78" height="12" fill="#4A7FA8" opacity="0.8" rx="1"/>
+      </g>
+      <!-- rooms bottom row - 4 rooms -->
+      <g class="zone-clickable" onclick="showZone('first','rooms')">
+        <rect x="30" y="205" width="82" height="105" fill="#4A7FA8" opacity="0.55" rx="2"/>
+        <rect x="32" y="207" width="78" height="22" fill="#1E4D7A" opacity="0.5" rx="1"/>
+        <text x="71" y="222" font-size="8" fill="#E8DFD0" font-family="Inter" text-anchor="middle">Room 06</text>
+        <rect x="42" y="234" width="60" height="42" fill="#4A7FA8" opacity="0.4" rx="2"/>
+        <rect x="42" y="270" width="60" height="12" fill="#4A7FA8" opacity="0.7" rx="1"/>
+
+        <rect x="118" y="205" width="82" height="105" fill="#4A7FA8" opacity="0.55" rx="2"/>
+        <rect x="120" y="207" width="78" height="22" fill="#1E4D7A" opacity="0.5" rx="1"/>
+        <text x="159" y="222" font-size="8" fill="#E8DFD0" font-family="Inter" text-anchor="middle">Room 07</text>
+        <rect x="130" y="234" width="60" height="42" fill="#4A7FA8" opacity="0.4" rx="2"/>
+        <rect x="130" y="270" width="60" height="12" fill="#4A7FA8" opacity="0.7" rx="1"/>
+
+        <rect x="206" y="205" width="82" height="105" fill="#4A7FA8" opacity="0.55" rx="2"/>
+        <rect x="208" y="207" width="78" height="22" fill="#1E4D7A" opacity="0.5" rx="1"/>
+        <text x="247" y="222" font-size="8" fill="#E8DFD0" font-family="Inter" text-anchor="middle">Room 08</text>
+        <rect x="218" y="234" width="60" height="42" fill="#4A7FA8" opacity="0.4" rx="2"/>
+        <rect x="218" y="270" width="60" height="12" fill="#4A7FA8" opacity="0.7" rx="1"/>
+
+        <rect x="294" y="205" width="196" height="105" fill="#1E4D7A" opacity="0.7" rx="2"/>
+        <rect x="296" y="207" width="192" height="22" fill="#1E4D7A" opacity="0.7" rx="1"/>
+        <text x="392" y="222" font-size="8" fill="#E8DFD0" font-family="Inter" text-anchor="middle">Corner Room 09 (Premium)</text>
+        <rect x="316" y="234" width="120" height="42" fill="#4A7FA8" opacity="0.5" rx="2"/>
+        <rect x="316" y="270" width="120" height="12" fill="#4A7FA8" opacity="0.8" rx="1"/>
+      </g>
+      <!-- linen alert -->
+      <g class="zone-clickable" onclick="showZone('first','linen')">
+        <rect x="420" y="315" width="70" height="35" fill="#C4603C" opacity="0.4" rx="2" stroke="#C4603C" stroke-width="0.5" stroke-dasharray="3,2"/>
+        <text x="455" y="331" font-size="7" fill="#E0886A" font-family="Inter" text-anchor="middle">No linen</text>
+        <text x="455" y="342" font-size="7" fill="#E0886A" font-family="Inter" text-anchor="middle">closet!</text>
+      </g>
+      <!-- lifts -->
+      <rect x="185" y="315" width="40" height="28" fill="#C8C4BC" opacity="0.4" rx="2"/>
+      <text x="205" y="332" font-size="7" fill="#E8DFD0" font-family="Inter" text-anchor="middle">Lifts</text>
+      <rect x="230" y="315" width="28" height="28" fill="#C8C4BC" opacity="0.3" rx="2"/>
+      <text x="244" y="332" font-size="7" fill="#E8DFD0" font-family="Inter" text-anchor="middle">Stairs</text>
+      <!-- no balcony warning -->
+      <text x="260" y="358" font-size="8" fill="#C4603C" font-family="Inter" text-anchor="middle" font-weight="500">⚠ No balconies shown — critical gap</text>
+    </svg>`,
+
+    second:`<svg viewBox="0 0 520 380" width="100%" style="min-width:300px">
+      <rect x="20" y="20" width="480" height="340" fill="#2A2A28" rx="4"/>
+      <text x="260" y="46" font-size="11" fill="#C4603C" font-family="Inter" text-anchor="middle" font-weight="500" letter-spacing="0.08em">2ND FLOOR — 19 ROOMS vs 693 m² — LIKELY ERROR</text>
+      <!-- error banner -->
+      <rect x="30" y="55" width="460" height="30" fill="#C4603C" opacity="0.2" rx="2" stroke="#C4603C" stroke-width="0.5"/>
+      <text x="260" y="73" font-size="9" fill="#E0886A" font-family="Inter" text-anchor="middle">If 19 rooms: ~25–28 m² gross each — below boutique minimum. Confirm with architect.</text>
+      <!-- showing 9 rooms as correct interpretation -->
+      <text x="260" y="105" font-size="8" fill="#888780" font-family="Inter" text-anchor="middle">Shown below: recommended 9-room layout (same as 1st floor)</text>
+      <rect x="30" y="115" width="82" height="100" fill="#4A7FA8" opacity="0.55" rx="2"/>
+      <rect x="118" y="115" width="82" height="100" fill="#4A7FA8" opacity="0.55" rx="2"/>
+      <rect x="206" y="115" width="82" height="100" fill="#4A7FA8" opacity="0.55" rx="2"/>
+      <rect x="294" y="115" width="82" height="100" fill="#4A7FA8" opacity="0.55" rx="2"/>
+      <rect x="382" y="115" width="108" height="100" fill="#1E4D7A" opacity="0.7" rx="2"/>
+      <text x="436" y="167" font-size="8" fill="#E8DFD0" font-family="Inter" text-anchor="middle">Corner suite</text>
+      <!-- corridor -->
+      <rect x="30" y="220" width="440" height="28" fill="#C8C4BC" opacity="0.3" rx="1"/>
+      <text x="250" y="237" font-size="8" fill="#E8DFD0" font-family="Inter" text-anchor="middle">Main corridor</text>
+      <!-- bottom rooms -->
+      <rect x="30" y="253" width="82" height="100" fill="#4A7FA8" opacity="0.55" rx="2"/>
+      <rect x="118" y="253" width="82" height="100" fill="#4A7FA8" opacity="0.55" rx="2"/>
+      <rect x="206" y="253" width="82" height="100" fill="#4A7FA8" opacity="0.55" rx="2"/>
+      <rect x="294" y="253" width="196" height="100" fill="#1E4D7A" opacity="0.7" rx="2"/>
+      <text x="392" y="305" font-size="8" fill="#E8DFD0" font-family="Inter" text-anchor="middle">Corner suite</text>
+      <!-- linen -->
+      <g class="zone-clickable" onclick="showZone('second','rooms')">
+        <rect x="400" y="340" width="80" height="16" fill="#5A8A5A" opacity="0.5" rx="1"/>
+        <text x="440" y="351" font-size="7" fill="#7AC47A" font-family="Inter" text-anchor="middle">Linen closet (add)</text>
+      </g>
+      <rect x="185" y="355" width="40" height="22" fill="#C8C4BC" opacity="0.4" rx="2"/>
+      <text x="205" y="369" font-size="7" fill="#E8DFD0" font-family="Inter" text-anchor="middle">Lifts</text>
+    </svg>`,
+
+    third:`<svg viewBox="0 0 520 400" width="100%" style="min-width:300px">
+      <rect x="20" y="20" width="480" height="360" fill="#2A2A28" rx="4"/>
+      <text x="260" y="46" font-size="11" fill="#B8976A" font-family="Inter" text-anchor="middle" font-weight="500" letter-spacing="0.08em">3RD FLOOR — LEVEL +16,300 mm — POOL LEVEL</text>
+      <!-- main pool -->
+      <g class="zone-clickable" onclick="showZone('third','pool')">
+        <rect x="30" y="60" width="220" height="140" fill="#3D7A7A" opacity="0.5" rx="8"/>
+        <text x="140" y="128" font-size="11" fill="#E8DFD0" font-family="Inter" text-anchor="middle" font-weight="500">Main pool</text>
+        <text x="140" y="145" font-size="8" fill="#6AB8B8" font-family="Inter" text-anchor="middle">Infinity edge recommended</text>
+        <!-- wave lines -->
+        <path d="M50 110 Q80 100 110 110 Q140 120 170 110 Q200 100 220 110" fill="none" stroke="#6AB8B8" stroke-width="0.8" opacity="0.5"/>
+        <path d="M50 125 Q80 115 110 125 Q140 135 170 125 Q200 115 220 125" fill="none" stroke="#6AB8B8" stroke-width="0.8" opacity="0.4"/>
+      </g>
+      <!-- kids/plunge pool -->
+      <g class="zone-clickable" onclick="showZone('third','kids')">
+        <rect x="30" y="208" width="100" height="70" fill="#3D7A7A" opacity="0.35" rx="6"/>
+        <text x="80" y="237" font-size="8" fill="#E8DFD0" font-family="Inter" text-anchor="middle">Kids pool →</text>
+        <text x="80" y="250" font-size="7" fill="#B8976A" font-family="Inter" text-anchor="middle">Redesign as</text>
+        <text x="80" y="261" font-size="7" fill="#B8976A" font-family="Inter" text-anchor="middle">lounge pool</text>
+      </g>
+      <!-- deck / loungers -->
+      <rect x="256" y="60" width="14" height="130" fill="#8A7A6A" opacity="0.3" rx="1"/>
+      <text x="263" y="127" font-size="7" fill="#8A7A6A" font-family="Inter" text-anchor="middle" transform="rotate(-90 263 127)">Pool deck</text>
+      <!-- loungers -->
+      <rect x="275" y="70" width="40" height="14" fill="#E8DFD0" opacity="0.3" rx="2"/>
+      <rect x="275" y="90" width="40" height="14" fill="#E8DFD0" opacity="0.3" rx="2"/>
+      <rect x="275" y="110" width="40" height="14" fill="#E8DFD0" opacity="0.3" rx="2"/>
+      <rect x="275" y="130" width="40" height="14" fill="#E8DFD0" opacity="0.3" rx="2"/>
+      <text x="295" y="155" font-size="7" fill="#C8C4BC" font-family="Inter" text-anchor="middle">Loungers</text>
+      <!-- cabana -->
+      <rect x="325" y="65" width="55" height="80" fill="#C4A84A" opacity="0.2" rx="2" stroke="#C4A84A" stroke-width="0.5" stroke-dasharray="3,2"/>
+      <text x="352" y="108" font-size="8" fill="#D4B85A" font-family="Inter" text-anchor="middle">Cabana</text>
+      <!-- pool rooms -->
+      <g class="zone-clickable" onclick="showZone('third','poolrooms')">
+        <rect x="390" y="60" width="110" height="210" fill="#1E4D7A" opacity="0.65" rx="2"/>
+        <text x="445" y="155" font-size="9" fill="#E8DFD0" font-family="Inter" text-anchor="middle" transform="rotate(-90 445 155)">Pool-access rooms (×6)</text>
+        <text x="445" y="185" font-size="7" fill="#B8976A" font-family="Inter" text-anchor="middle" transform="rotate(-90 445 185)">Premium tier</text>
+      </g>
+      <!-- planting -->
+      <circle cx="145" cy="285" r="20" fill="#5A8A5A" opacity="0.4"/>
+      <circle cx="195" cy="295" r="15" fill="#5A8A5A" opacity="0.35"/>
+      <circle cx="250" cy="280" r="18" fill="#5A8A5A" opacity="0.4"/>
+      <text x="200" y="330" font-size="8" fill="#7AC47A" font-family="Inter" text-anchor="middle">Tropical planting buffer</text>
+      <!-- lifts -->
+      <rect x="185" y="360" width="40" height="22" fill="#C8C4BC" opacity="0.4" rx="2"/>
+      <text x="205" y="374" font-size="7" fill="#E8DFD0" font-family="Inter" text-anchor="middle">Lifts / stairs</text>
+      <!-- no plant room warning -->
+      <text x="140" y="380" font-size="8" fill="#C4603C" font-family="Inter" text-anchor="middle">⚠ Pool plant room not shown — add below deck</text>
+    </svg>`,
+
+    fourth:`<svg viewBox="0 0 520 360" width="100%" style="min-width:300px">
+      <rect x="20" y="20" width="480" height="320" fill="#2A2A28" rx="4"/>
+      <text x="260" y="46" font-size="11" fill="#B8976A" font-family="Inter" text-anchor="middle" font-weight="500" letter-spacing="0.08em">4TH FLOOR — LEVEL +17,800 mm — PENTHOUSE TIER</text>
+      <!-- 4 penthouse suites -->
+      <g class="zone-clickable" onclick="showZone('fourth','rooms')">
+        <rect x="30" y="60" width="200" height="160" fill="#1E4D7A" opacity="0.7" rx="3"/>
+        <text x="130" y="120" font-size="10" fill="#E8DFD0" font-family="Inter" text-anchor="middle" font-weight="500">Suite 01</text>
+        <text x="130" y="135" font-size="8" fill="#B8976A" font-family="Inter" text-anchor="middle">King + living + bath</text>
+        <!-- bed -->
+        <rect x="60" y="150" width="80" height="50" fill="#4A7FA8" opacity="0.35" rx="2"/>
+        <rect x="60" y="150" width="80" height="14" fill="#4A7FA8" opacity="0.6" rx="1"/>
+
+        <rect x="240" y="60" width="200" height="160" fill="#1E4D7A" opacity="0.7" rx="3"/>
+        <text x="340" y="120" font-size="10" fill="#E8DFD0" font-family="Inter" text-anchor="middle" font-weight="500">Suite 02</text>
+        <text x="340" y="135" font-size="8" fill="#B8976A" font-family="Inter" text-anchor="middle">King + living + bath</text>
+        <rect x="270" y="150" width="80" height="50" fill="#4A7FA8" opacity="0.35" rx="2"/>
+        <rect x="270" y="150" width="80" height="14" fill="#4A7FA8" opacity="0.6" rx="1"/>
+      </g>
+      <!-- private gardens -->
+      <g class="zone-clickable" onclick="showZone('fourth','garden')">
+        <rect x="30" y="228" width="200" height="80" fill="#5A8A5A" opacity="0.35" rx="3" stroke="#5A8A5A" stroke-width="0.5" stroke-dasharray="4,2"/>
+        <circle cx="80" cy="262" r="16" fill="#5A8A5A" opacity="0.5"/>
+        <circle cx="130" cy="272" r="12" fill="#5A8A5A" opacity="0.4"/>
+        <circle cx="185" cy="258" r="14" fill="#5A8A5A" opacity="0.45"/>
+        <text x="130" y="298" font-size="8" fill="#7AC47A" font-family="Inter" text-anchor="middle">Private garden terrace</text>
+
+        <rect x="240" y="228" width="200" height="80" fill="#5A8A5A" opacity="0.35" rx="3" stroke="#5A8A5A" stroke-width="0.5" stroke-dasharray="4,2"/>
+        <circle cx="290" cy="262" r="16" fill="#5A8A5A" opacity="0.5"/>
+        <circle cx="340" cy="272" r="12" fill="#5A8A5A" opacity="0.4"/>
+        <circle cx="395" cy="258" r="14" fill="#5A8A5A" opacity="0.45"/>
+        <text x="340" y="298" font-size="8" fill="#7AC47A" font-family="Inter" text-anchor="middle">Private garden terrace</text>
+      </g>
+      <rect x="190" y="140" width="110" height="20" fill="#C8C4BC" opacity="0.3" rx="1"/>
+      <text x="245" y="153" font-size="7" fill="#E8DFD0" font-family="Inter" text-anchor="middle">Central corridor</text>
+      <rect x="210" y="310" width="40" height="20" fill="#C8C4BC" opacity="0.4" rx="2"/>
+      <text x="230" y="323" font-size="7" fill="#E8DFD0" font-family="Inter" text-anchor="middle">Lifts</text>
+      <text x="260" y="345" font-size="8" fill="#B8976A" font-family="Inter" text-anchor="middle">Target: USD 380–480/night per suite</text>
+    </svg>`,
+
+    roof:`<svg viewBox="0 0 520 440" width="100%" style="min-width:300px">
+      <rect x="20" y="20" width="480" height="400" fill="#2A2A28" rx="4"/>
+      <text x="260" y="46" font-size="11" fill="#B8976A" font-family="Inter" text-anchor="middle" font-weight="500" letter-spacing="0.08em">ROOF TERRACE — LEVEL +24,300 mm — 805 m²</text>
+      <!-- rooftop bar -->
+      <g class="zone-clickable" onclick="showZone('roof','bar')">
+        <rect x="30" y="60" width="180" height="70" fill="#C4603C" opacity="0.65" rx="3"/>
+        <text x="120" y="92" font-size="10" fill="#E8DFD0" font-family="Inter" text-anchor="middle" font-weight="500">Sunset bar</text>
+        <text x="120" y="107" font-size="8" fill="#E8DFD0" font-family="Inter" text-anchor="middle">20 stools &bull; best view</text>
+        <!-- bar counter -->
+        <rect x="40" y="68" width="160" height="10" fill="#C4603C" opacity="0.8" rx="1"/>
+      </g>
+      <!-- lounge -->
+      <g class="zone-clickable" onclick="showZone('roof','lounge')">
+        <rect x="30" y="140" width="180" height="100" fill="#C4A84A" opacity="0.35" rx="3"/>
+        <text x="120" y="190" font-size="10" fill="#E8DFD0" font-family="Inter" text-anchor="middle">Lounge deck</text>
+        <!-- sofa icons -->
+        <rect x="45" y="155" width="70" height="30" fill="#C4A84A" opacity="0.4" rx="3"/>
+        <rect x="45" y="155" width="70" height="8" fill="#C4A84A" opacity="0.7" rx="2"/>
+        <rect x="125" y="155" width="70" height="30" fill="#C4A84A" opacity="0.4" rx="3"/>
+        <rect x="125" y="155" width="70" height="8" fill="#C4A84A" opacity="0.7" rx="2"/>
+      </g>
+      <!-- dining -->
+      <g class="zone-clickable" onclick="showZone('roof','dining')">
+        <rect x="30" y="250" width="180" height="80" fill="#C4603C" opacity="0.4" rx="3"/>
+        <text x="120" y="285" font-size="9" fill="#E8DFD0" font-family="Inter" text-anchor="middle">Dining terrace</text>
+        <text x="120" y="300" font-size="8" fill="#B8976A" font-family="Inter" text-anchor="middle">12 covers &bull; reservation only</text>
+        <!-- table circles -->
+        <circle cx="65" cy="305" r="12" fill="none" stroke="#E8DFD0" stroke-width="0.5" opacity="0.4"/>
+        <circle cx="120" cy="305" r="12" fill="none" stroke="#E8DFD0" stroke-width="0.5" opacity="0.4"/>
+        <circle cx="175" cy="305" r="12" fill="none" stroke="#E8DFD0" stroke-width="0.5" opacity="0.4"/>
+      </g>
+      <!-- yoga deck -->
+      <g class="zone-clickable" onclick="showZone('roof','yoga')">
+        <rect x="30" y="340" width="180" height="70" fill="#7A5A9A" opacity="0.4" rx="3"/>
+        <text x="120" y="378" font-size="10" fill="#E8DFD0" font-family="Inter" text-anchor="middle">Yoga / wellness deck</text>
+      </g>
+      <!-- cabanas -->
+      <rect x="220" y="60" width="70" height="90" fill="#C4A84A" opacity="0.25" rx="3" stroke="#C4A84A" stroke-width="0.5" stroke-dasharray="4,2"/>
+      <text x="255" y="108" font-size="8" fill="#D4B85A" font-family="Inter" text-anchor="middle">Cabana 1</text>
+      <rect x="220" y="160" width="70" height="90" fill="#C4A84A" opacity="0.25" rx="3" stroke="#C4A84A" stroke-width="0.5" stroke-dasharray="4,2"/>
+      <text x="255" y="208" font-size="8" fill="#D4B85A" font-family="Inter" text-anchor="middle">Cabana 2</text>
+      <!-- rooftop villas -->
+      <g class="zone-clickable" onclick="showZone('roof','villas')">
+        <rect x="300" y="60" width="195" height="190" fill="#1E4D7A" opacity="0.6" rx="3"/>
+        <text x="397" y="140" font-size="9" fill="#E8DFD0" font-family="Inter" text-anchor="middle">Rooftop villa A</text>
+        <text x="397" y="155" font-size="8" fill="#B8976A" font-family="Inter" text-anchor="middle">Private plunge + garden</text>
+        <text x="397" y="168" font-size="7" fill="#888780" font-family="Inter" text-anchor="middle">USD 650–900/night</text>
+        <!-- plunge pool -->
+        <rect x="320" y="180" width="70" height="50" fill="#3D7A7A" opacity="0.4" rx="4"/>
+        <text x="355" y="208" font-size="7" fill="#6AB8B8" font-family="Inter" text-anchor="middle">Plunge</text>
+
+        <rect x="300" y="260" width="195" height="140" fill="#1E4D7A" opacity="0.6" rx="3"/>
+        <text x="397" y="320" font-size="9" fill="#E8DFD0" font-family="Inter" text-anchor="middle">Rooftop villa B</text>
+        <text x="397" y="335" font-size="8" fill="#B8976A" font-family="Inter" text-anchor="middle">Private plunge + garden</text>
+        <rect x="320" y="345" width="70" height="40" fill="#3D7A7A" opacity="0.4" rx="4"/>
+        <text x="355" y="367" font-size="7" fill="#6AB8B8" font-family="Inter" text-anchor="middle">Plunge</text>
+      </g>
+      <!-- planting -->
+      <circle cx="245" cy="290" r="18" fill="#5A8A5A" opacity="0.4"/>
+      <circle cx="270" cy="330" r="14" fill="#5A8A5A" opacity="0.35"/>
+      <circle cx="250" cy="360" r="16" fill="#5A8A5A" opacity="0.4"/>
+      <text x="255" y="400" font-size="7" fill="#7AC47A" font-family="Inter" text-anchor="middle">Garden buffer</text>
+      <!-- motor room -->
+      <rect x="220" y="260" width="70" height="40" fill="#8A4A4A" opacity="0.5" rx="2"/>
+      <text x="255" y="283" font-size="7" fill="#E8DFD0" font-family="Inter" text-anchor="middle">Motor rm</text>
+      <!-- lifts -->
+      <rect x="140" y="420" width="40" height="18" fill="#C8C4BC" opacity="0.4" rx="2"/>
+      <text x="160" y="432" font-size="7" fill="#E8DFD0" font-family="Inter" text-anchor="middle">Lifts/stairs</text>
+    </svg>`
+  };
+  return plans[floor] || `<div style="color:#888;padding:2rem;text-align:center">Plan not available</div>`;
+}
+
+// ═══════════════════════════════════════════
+// INTERACTIVITY
+// ═══════════════════════════════════════════
+let currentFloor = 'basement';
+
+function switchFloor(floor, btn) {
+  currentFloor = floor;
+  document.querySelectorAll('.floor-tab').forEach(t => t.classList.remove('active'));
+  btn.classList.add('active');
+  const d = FLOORS[floor];
+  document.getElementById('floorTitle').textContent = d.title;
+  document.getElementById('floorMeta').innerHTML = d.meta;
+  document.getElementById('planArea').innerHTML = makeSVG(floor);
+  document.getElementById('zoneInfo').innerHTML = '<div class="zone-default">Click any shaded zone on the plan to see analysis and recommendations.</div>';
+}
+
+function showZone(floor, zoneId) {
+  const z = FLOORS[floor]?.zones?.[zoneId];
+  if (!z) return;
+  const priorityMap = {high:'<span class="priority high">High priority</span>',med:'<span class="priority med">Medium priority</span>',low:'<span class="priority low">Low priority</span>'};
+  const tagClass = z.tag || 'warn';
+  const tagText = z.tagText || '';
+  document.getElementById('zoneInfo').innerHTML = `
+    <div class="zone-card">
+      <div class="zone-name">${z.name}</div>
+      <span class="zone-tag ${tagClass}">${tagText}</span>
+      <div class="info-block">
+        <div class="info-label">What the drawing shows</div>
+        <div class="info-text">${z.what}</div>
+      </div>
+      <div class="info-block">
+        <div class="info-label">What works</div>
+        <div class="info-text">${z.works}</div>
+      </div>
+      <div class="info-block">
+        <div class="info-label">What feels weak</div>
+        <div class="info-text">${z.weak}</div>
+      </div>
+      <div class="info-block">
+        <div class="info-label">Recommended upgrade</div>
+        <div class="info-text">${z.upgrade}</div>
+      </div>
+      <div style="margin-top:0.5rem">${priorityMap[z.priority] || ''}</div>
+    </div>`;
+}
+
+function switchRoom(room, btn) {
+  document.querySelectorAll('.room-tab').forEach(t => t.classList.remove('active'));
+  document.querySelectorAll('.room-panel').forEach(p => p.classList.remove('active'));
+  btn.classList.add('active');
+  document.getElementById('room-'+room).classList.add('active');
+}
+
+function switchJourney(step, btn) {
+  document.querySelectorAll('.journey-step-btn').forEach(b => b.classList.remove('active'));
+  document.querySelectorAll('.journey-content').forEach(c => c.classList.remove('active'));
+  btn.classList.add('active');
+  document.getElementById('journey-'+step).classList.add('active');
+}
+
+// Init
+document.getElementById('planArea').innerHTML = makeSVG('basement');
+
+
+function toggleNav(){
+  var nav=document.getElementById('sideNav');
+  var tog=document.getElementById('navToggle');
+  var main=document.getElementById('mainWrap');
+  nav.classList.toggle('hidden');
+  tog.classList.toggle('at-edge');
+  if(main) main.classList.toggle('full-width');
+}
+function scrollTo(id){
+  var el=document.getElementById(id);
+  if(el) el.scrollIntoView({behavior:'smooth',block:'start'});
+  // update active nav
+  document.querySelectorAll('.nav-link').forEach(function(l){l.classList.remove('active')});
+  event.currentTarget.classList.add('active');
+}
+function switchMockup(which,btn){
+  document.querySelectorAll('.mockup-tab').forEach(function(t){t.classList.remove('active')});
+  document.querySelectorAll('.mockup-panel').forEach(function(p){p.classList.remove('active')});
+  btn.classList.add('active');
+  document.getElementById('mockup-'+which).classList.add('active');
+}
+// init nav toggle state for mobile
+if(window.innerWidth<=900){
+  document.getElementById('sideNav').classList.add('hidden');
+  document.getElementById('navToggle').classList.add('at-edge');
+}
+
+</script>
+</body>
+</html>
